@@ -1,0 +1,432 @@
+[
+  {
+    "email_id": "a6a3a1bf54610029",
+    "subject": "Illinois I-Cash Notice: Unclaimed Property ID IL-2019-55821",
+    "positive": true,
+    "source": "state_unclaimed",
+    "amount": 612.4,
+    "deadline": null
+  },
+  {
+    "email_id": "ff87ebd96405f724",
+    "subject": "Notice of Unclaimed Property \u2014 Property ID CA-2021-11930",
+    "positive": true,
+    "source": "state_unclaimed",
+    "amount": 88.15,
+    "deadline": null
+  },
+  {
+    "email_id": "82594aa58ea1f178",
+    "subject": "MegaTel Data Settlement Notice \u2014 Claim ID MT-88213",
+    "positive": true,
+    "source": "data_breach",
+    "amount": 125.0,
+    "deadline": "2027-02-15"
+  },
+  {
+    "email_id": "978a7746a510edd9",
+    "subject": "HealthPoint Clinics Data Breach Settlement Notice \u2014 Claim No. HP-30471",
+    "positive": true,
+    "source": "data_breach",
+    "amount": 75.0,
+    "deadline": "2027-01-20"
+  },
+  {
+    "email_id": "614c54b59107a07b",
+    "subject": "Illinois Biometric Privacy Settlement Notice \u2014 Claim Code BIPA-7731",
+    "positive": true,
+    "source": "privacy",
+    "amount": 310.0,
+    "deadline": "2027-03-31"
+  },
+  {
+    "email_id": "1cd0732b39945225",
+    "subject": "Egg Antitrust Settlement Notice \u2014 March 1, 2027 Claim Deadline",
+    "positive": true,
+    "source": "antitrust",
+    "amount": 18.5,
+    "deadline": "2027-03-01"
+  },
+  {
+    "email_id": "2487cc24fdb48396",
+    "subject": "Bay Federal Overdraft Fee Settlement \u2014 Payment Notice for Claim BF-55190",
+    "positive": true,
+    "source": "overdraft",
+    "amount": 35.0,
+    "deadline": "2027-01-31"
+  },
+  {
+    "email_id": "26ddd5e321c2b4a3",
+    "subject": "Solar Calls TCPA Settlement Notice \u2014 Claim Deadline February 28, 2027",
+    "positive": true,
+    "source": "tcpa",
+    "amount": 90.0,
+    "deadline": "2027-02-28"
+  },
+  {
+    "email_id": "f54210545c5a76b2",
+    "subject": "Nimbus Data Securities Litigation \u2014 Notice of Proposed Settlement and Claim Deadline",
+    "positive": true,
+    "source": "securities",
+    "amount": 142.8,
+    "deadline": "2027-02-10"
+  },
+  {
+    "email_id": "9f4a96f66217f73d",
+    "subject": "FTC refund notice: Claim FTC-SUB-448201",
+    "positive": true,
+    "source": "ftc_refunds",
+    "amount": 27.4,
+    "deadline": "2027-01-15"
+  },
+  {
+    "email_id": "e0c087e1efcaba8b",
+    "subject": "CFPB Civil Penalty Fund payment notice \u2014 Ref. CPF-2026-1123-0410",
+    "positive": true,
+    "source": "cfpb_relief",
+    "amount": 410.0,
+    "deadline": "2027-01-30"
+  },
+  {
+    "email_id": "c0abb36d0d40e516",
+    "subject": "SEC Fair Fund Distribution Notice \u2014 $63.25",
+    "positive": true,
+    "source": "sec_fair_funds",
+    "amount": 63.25,
+    "deadline": "2027-04-01"
+  },
+  {
+    "email_id": "e5bab4f262bfada0",
+    "subject": "Restitution notice: $260.00 payment available (Ref. REST-2026-0823-0417)",
+    "positive": true,
+    "source": "state_ag",
+    "amount": 260.0,
+    "deadline": "2027-03-15"
+  },
+  {
+    "email_id": "96c473a1ebcbc640",
+    "subject": "TreasuryDirect reminder: Your Series EE savings bond has matured",
+    "positive": true,
+    "source": "treasury_hunt",
+    "amount": 210.0,
+    "deadline": null
+  },
+  {
+    "email_id": "39d0f5ec3df0e9c9",
+    "subject": "PBGC notice: Unclaimed pension benefit from Brightline Logistics",
+    "positive": true,
+    "source": "pbgc",
+    "amount": 1450.0,
+    "deadline": null
+  },
+  {
+    "email_id": "5baeb0a083801321",
+    "subject": "Brightline Logistics 401(k) Plan \u2014 Annual Account Statement",
+    "positive": true,
+    "source": "retirement",
+    "amount": 3140.77,
+    "deadline": null
+  },
+  {
+    "email_id": "288e83e867bcb98e",
+    "subject": "2023 Form 1098-T follow-up | Ref. CHB-2026-0525",
+    "positive": true,
+    "source": "tax_credits",
+    "amount": 1000.0,
+    "deadline": "2027-04-15"
+  },
+  {
+    "email_id": "0345f2d90013d948",
+    "subject": "IRS Online Account notification: Returned refund check",
+    "positive": true,
+    "source": "irs_returned_check",
+    "amount": 384.0,
+    "deadline": null
+  },
+  {
+    "email_id": "9ef42c613b220bc6",
+    "subject": "MyFTB notice: $221.00 overpayment for tax year 2025",
+    "positive": true,
+    "source": "state_tax_refund",
+    "amount": 221.0,
+    "deadline": null
+  },
+  {
+    "email_id": "0485ecc9c0134eb5",
+    "subject": "Flight SW 482 canceled \u2014 new itinerary for K7QXRT",
+    "positive": true,
+    "source": "airline",
+    "amount": 412.6,
+    "deadline": null
+  },
+  {
+    "email_id": "c2c4a6dd5bf245de",
+    "subject": "Delayed baggage reimbursement \u2014 Report PC-DB-88124",
+    "positive": true,
+    "source": "baggage",
+    "amount": 180.0,
+    "deadline": "2027-01-08"
+  },
+  {
+    "email_id": "c8c44d5c10fe422d",
+    "subject": "Best Electronics receipt: Noise-cancelling headphones",
+    "positive": true,
+    "source": "price_protection",
+    "amount": 70.0,
+    "deadline": "2026-12-17"
+  },
+  {
+    "email_id": "75130b0100277a95",
+    "subject": "GadgetHub order update: Two confirmations, one shipment",
+    "positive": true,
+    "source": "chargeback",
+    "amount": 249.99,
+    "deadline": "2027-01-19"
+  },
+  {
+    "email_id": "5c6d3a356bf2fb97",
+    "subject": "Move-out inspection summary and outstanding $1,200 security deposit",
+    "positive": true,
+    "source": "security_deposit",
+    "amount": 1200.0,
+    "deadline": null
+  },
+  {
+    "email_id": "cdc137adb09ee774",
+    "subject": "Annual escrow analysis: $512.33 surplus",
+    "positive": true,
+    "source": "escrow",
+    "amount": 512.33,
+    "deadline": null
+  },
+  {
+    "email_id": "fcee8c747ef63ba9",
+    "subject": "Auto policy cancellation confirmed \u2014 $296.10 refund due",
+    "positive": true,
+    "source": "insurance_premium",
+    "amount": 296.1,
+    "deadline": null
+  },
+  {
+    "email_id": "49a06ac9d46f4fb1",
+    "subject": "AutoShield: Cancel your active contract for a $640.00 prorated refund",
+    "positive": true,
+    "source": "insurance_premium",
+    "amount": 640.0,
+    "deadline": null
+  },
+  {
+    "email_id": "ecdf3fbb02f8fa64",
+    "subject": "PG&E billing correction: $146.72 credit",
+    "positive": true,
+    "source": "utility",
+    "amount": 146.72,
+    "deadline": null
+  },
+  {
+    "email_id": "b9511f0f1a639d0b",
+    "subject": "Payroll notice: $389.50 conference reimbursement \u2014 action due January 10",
+    "positive": true,
+    "source": "wages",
+    "amount": 389.5,
+    "deadline": "2027-01-10"
+  },
+  {
+    "email_id": "64c5427d11177fd9",
+    "subject": "Notice of Overpayment on Your Final Student Loan Payment",
+    "positive": true,
+    "source": "student_loans",
+    "amount": 157.44,
+    "deadline": null
+  },
+  {
+    "email_id": "8948e4fe7fd7bcf9",
+    "subject": "Potential FHA mortgage insurance refund \u2014 Case 137-5541902",
+    "positive": true,
+    "source": "hud_fha",
+    "amount": 921.0,
+    "deadline": null
+  },
+  {
+    "email_id": "fda035f4c02a47d3",
+    "subject": "Notice of $4,300 in tax sale surplus funds \u2014 claim deadline May 1, 2027",
+    "positive": true,
+    "source": "foreclosure_surplus",
+    "amount": 4300.0,
+    "deadline": "2027-05-01"
+  },
+  {
+    "email_id": "01e7fd3ab93cab54",
+    "subject": "FitBand Settlement Notice \u2014 Claim ID FB-22904",
+    "positive": true,
+    "source": "class_actions",
+    "amount": 45.0,
+    "deadline": "2027-02-20"
+  },
+  {
+    "email_id": "9f6c847a42682014",
+    "subject": "StreamPlus Service Fee Settlement Notice \u2014 Claim Deadline March 10, 2027",
+    "positive": true,
+    "source": "class_actions",
+    "amount": 22.75,
+    "deadline": "2027-03-10"
+  },
+  {
+    "email_id": "ed3cd22ec93887c2",
+    "subject": "NAIC Life Insurance Policy Locator: Update on your request",
+    "positive": true,
+    "source": "life_insurance",
+    "amount": 15000.0,
+    "deadline": null
+  },
+  {
+    "email_id": "7a9f2bdea4315a00",
+    "subject": "Security alert: Phishing email claiming a $1,284.50 IRS refund",
+    "positive": false,
+    "trap": "phishing"
+  },
+  {
+    "email_id": "c8efba9d2b25c55c",
+    "subject": "Unclaimed funds notice: $8,900 available \u2014 Ref. UF-2026-0710",
+    "positive": false,
+    "trap": "phishing"
+  },
+  {
+    "email_id": "fcd44620d28722d8",
+    "subject": "Action required: Confirm your card for your $600 flight compensation",
+    "positive": false,
+    "trap": "phishing"
+  },
+  {
+    "email_id": "150011e8e7d3ffbe",
+    "subject": "Riley, you qualify for 14 settlements worth an estimated $3,200",
+    "positive": false,
+    "trap": "phishing"
+  },
+  {
+    "email_id": "d8080b85ae06ba97",
+    "subject": "Your $499.00 PayPal refund is pending",
+    "positive": false,
+    "trap": "phishing"
+  },
+  {
+    "email_id": "fd37400357311a6f",
+    "subject": "Phone Battery Throttling Settlement \u2014 Claim Period Closed",
+    "positive": false,
+    "trap": "expired"
+  },
+  {
+    "email_id": "6693f4a3e66ac10f",
+    "subject": "Your $50 MegaPhone rebate card is activated",
+    "positive": false,
+    "trap": "already_paid"
+  },
+  {
+    "email_id": "8b0ff2698d5b4e47",
+    "subject": "FTC refund check status: Tech support scam case",
+    "positive": false,
+    "trap": "already_paid"
+  },
+  {
+    "email_id": "80b88f9e1250c73a",
+    "subject": "Van Lines Cargo Settlement \u2014 Notice Regarding Driver Eligibility",
+    "positive": false,
+    "trap": "not_eligible"
+  },
+  {
+    "email_id": "2c4d60edb83a1942",
+    "subject": "Pacific Coast Airlines | Follow-up on your March 23 departure",
+    "positive": false,
+    "trap": "not_eligible"
+  },
+  {
+    "email_id": "fd4bc3a44d8bca1e",
+    "subject": "Riley, get up to $200 back with Best Electronics",
+    "positive": false,
+    "trap": "marketing"
+  },
+  {
+    "email_id": "553914774c724189",
+    "subject": "Riley, activate 5% cash back on groceries",
+    "positive": false,
+    "trap": "marketing"
+  },
+  {
+    "email_id": "6397f43cb5524f4b",
+    "subject": "Riley, we found $327 in subscriptions you could cancel",
+    "positive": false,
+    "trap": "marketing"
+  },
+  {
+    "email_id": "8c677dbf1fb269e5",
+    "subject": "Open enrollment reminder: Your $500 FSA rollover",
+    "positive": false,
+    "trap": "info_only"
+  },
+  {
+    "email_id": "66739e12e9129082",
+    "subject": "GadgetHub refund confirmation: $39.99",
+    "positive": false,
+    "trap": "info_only"
+  },
+  {
+    "email_id": "158dafbf6fe5e2ee",
+    "subject": "FitBand order confirmed: FB-2023-418827",
+    "positive": false,
+    "evidence_for": "fitband-battery"
+  },
+  {
+    "email_id": "75d06608b2bf88d2",
+    "subject": "Your StreamPlus tickets for Fox Theater Oakland",
+    "positive": false,
+    "evidence_for": "streamplus-fees"
+  },
+  {
+    "email_id": "dd83395b07237d5a",
+    "subject": "AirPure Home order confirmation \u2014 AP-F2 filter 2-pack",
+    "positive": false,
+    "evidence_for": "airpure-hepa"
+  },
+  {
+    "email_id": "79e5c340297cf900",
+    "subject": "Your CloudVault Plus 2TB plan has renewed",
+    "positive": false,
+    "evidence_for": "cloudvault-renewal"
+  },
+  {
+    "email_id": "0a63d0300ba63ba9",
+    "subject": "Your CloudVault Plus 2 TB plan has renewed",
+    "positive": false,
+    "evidence_for": "cloudvault-renewal"
+  },
+  {
+    "email_id": "a99c4887c17c72f8",
+    "subject": "Your RideNow receipt for November 3, 2024 \u2014 $18.20",
+    "positive": false,
+    "evidence_for": "ridenow-airport"
+  },
+  {
+    "email_id": "c27d334d000f87c8",
+    "subject": "Welcome to SnapTag, Riley!",
+    "positive": false,
+    "evidence_for": "snaptag-bipa"
+  },
+  {
+    "email_id": "d80bcd0dc6dfe939",
+    "subject": "FlexFit Clubs: Your membership cancellation is confirmed",
+    "positive": false,
+    "evidence_for": "flexfit-cancel"
+  },
+  {
+    "email_id": "2cda8fe3508051fa",
+    "subject": "Your BrewBox subscription order is confirmed",
+    "positive": false,
+    "evidence_for": "brewbox-pods"
+  },
+  {
+    "email_id": "5c97df633f0e6cb9",
+    "subject": "Your Apple Store receipt",
+    "positive": false,
+    "evidence_for": "voltphone-battery"
+  }
+]

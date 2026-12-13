@@ -1,0 +1,64 @@
+{
+  "history": "Riley Park. Current: 41 Alder St, Oakland, CA 94607, since 2019 (profile, 2023 return, utility bill). Prior: 9 Lakeview Ave Apt 3, Chicago, IL 60614, Aug 2017\u2013Jul 2019 (lease). Former employer Brightline Logistics Inc (401(k) statement, Illinois wage notice and PBGC notice). Corvid Health (2023 W-2 tax summary). PARK, RILEY is the surname-first form; PARK, RILEY J is a likely legacy variant for the Illinois utility record based on the matching Chicago street/building, not an independently confirmed middle initial. No other address/state, employer, or name variant reliably established.",
+  "records": [
+    {
+      "record_id": "CA-2021-11930",
+      "database": "California unclaimed property",
+      "amount": 88.15,
+      "why": "Exact name and Oakland address; state notice confirms property ID, amount and utility deposit."
+    },
+    {
+      "record_id": "CA-2024-50877",
+      "database": "California unclaimed property",
+      "amount": 46.3,
+      "why": "Exact name and current Oakland address; rental-car refund check."
+    },
+    {
+      "record_id": "IL-2019-55821",
+      "database": "Illinois I-Cash",
+      "amount": 612.4,
+      "why": "Exact name and former Chicago apartment, confirmed former employer Brightline Logistics, and Illinois notice confirms property ID and final paycheck."
+    },
+    {
+      "record_id": "IL-2020-71044",
+      "database": "Illinois I-Cash",
+      "amount": 175,
+      "why": "Likely match: same first and last name and documented former Chicago street address/building; record adds J and omits unit, so verify ownership with Illinois."
+    },
+    {
+      "record_id": "EE-1996-H44812",
+      "database": "Treasury Hunt",
+      "amount": 210,
+      "why": "Exact name and matching SSN last-four lookup; TreasuryDirect notice corroborates the series and amount. Verify current redemption status."
+    },
+    {
+      "record_id": "I-2001-K90021",
+      "database": "Treasury Hunt",
+      "amount": 388.4,
+      "why": "Exact name and matching SSN last-four lookup support ownership. The listing says matured, but December 2001 issuance is inconsistent with a Series I bond's normal 30-year final maturity as of December 2026; verify status, issue date and value with TreasuryDirect before relying on it."
+    },
+    {
+      "record_id": "PBGC-88412",
+      "database": "PBGC unclaimed pensions",
+      "amount": 1450,
+      "why": "Exact name, confirmed former employer Brightline Logistics, former city Chicago, and a matching PBGC notice."
+    },
+    {
+      "record_id": "DOL-RLF-2208113",
+      "database": "DOL Retirement Savings Lost and Found",
+      "amount": 3140.77,
+      "why": "Exact name, matching SSN last-four lookup, confirmed employer and corroborating plan statement. Plan-held balance, not government-held cash."
+    },
+    {
+      "record_id": "DOL-RLF-3100772",
+      "database": "DOL Retirement Savings Lost and Found",
+      "amount": 742.18,
+      "why": "Exact name, matching SSN last-four lookup and Corvid Health confirmed by W-2. Confirm the 2018 enrollment and current balance with the plan administrator. Plan-held balance, not government-held cash."
+    }
+  ],
+  "rejected": [
+    "CA-2022-08113: different Oakland-unrelated San Diego address and uncorroborated middle initial M; no match beyond first and last name.",
+    "IL-2018-30912: Peoria street/city not in documented address history; no corroboration for holder.",
+    "PBGC-77103: Midwest Steel Workers Pension and Gary, IN do not match documented employers or addresses."
+  ]
+}

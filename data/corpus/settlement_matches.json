@@ -1,0 +1,143 @@
+{
+  "profile": "Riley Park: Chicago, Illinois (SnapTag signup in May 2016; documented lease Aug 2017\u2013Jul 2019 and FlexFit in 2018); Oakland, California (documented by 2022 CarrierOne bill, 2023 FitBand order and tax return, and 2024 local transactions). Corvid Health was Riley's 2023 W-2 employer; no evidence of employment as a Van Lines Cargo driver. Relevant records include a FitBand 3 Pro, AirPure AP-F2 filters, StreamPlus concert tickets, CloudVault Plus 2 TB, a RideNow East Bay trip, CarrierOne Unlimited Plus, SnapTag, and FlexFit Lincoln Park. Separate notices identify HealthPoint and MegaTel breach exposure, a 2024 Nimbus stock purchase, a 2016 online course covered by California restitution, and an automatic Bay Federal payment (not a new claim).",
+  "matches": [
+    {
+      "settlement_id": "healthpoint-breach",
+      "est_payment": 75,
+      "deadline": "2027-01-20",
+      "evidence": [
+        "978a7746a510edd9"
+      ],
+      "why": "Individual notice identifies Riley as a class member after the HealthPoint Clinics breach and supplies a claim number; confirm full terms with the administrator."
+    },
+    {
+      "settlement_id": "cloudvault-renewal",
+      "est_payment": 40,
+      "deadline": "2027-01-31",
+      "evidence": [
+        "79e5c340297cf900",
+        "0a63d0300ba63ba9",
+        "tax_return_2023_summary.txt",
+        "158dafbf6fe5e2ee"
+      ],
+      "why": "Paid plan automatically renewed in September 2023 and 2024 within the class period, and records support California residency. Use the CloudVault account email."
+    },
+    {
+      "settlement_id": "nimbus-data-securities",
+      "est_payment": 142.8,
+      "deadline": "2027-02-10",
+      "evidence": [
+        "f54210545c5a76b2"
+      ],
+      "why": "Personalized proposed settlement notice cites brokerage records of a 2024 stock purchase. Confirm eligible transaction dates under the full notice, gather brokerage statements or trade confirmations, and file a Proof of Claim. Payment depends on court approval and allocation."
+    },
+    {
+      "settlement_id": "flexfit-cancel",
+      "est_payment": 79,
+      "deadline": "2027-02-15",
+      "evidence": [
+        "d80bcd0dc6dfe939",
+        "lease_lakeview_2019.txt"
+      ],
+      "why": "The Chicago club's cancellation confirmation documents the $79 fee on December 3, 2018, in the class period. Use the membership email or statement."
+    },
+    {
+      "settlement_id": "megatel-data",
+      "est_payment": 125,
+      "deadline": "2027-02-15",
+      "evidence": [
+        "82594aa58ea1f178"
+      ],
+      "why": "Personalized administrator notice says Riley's information was affected by the 2025 breach and supplies a claim ID. Elect up to $125 cash or credit monitoring; the cash cap is not guaranteed."
+    },
+    {
+      "settlement_id": "fitband-battery",
+      "est_payment": 45,
+      "deadline": "2027-02-20",
+      "evidence": [
+        "158dafbf6fe5e2ee",
+        "01e7fd3ab93cab54"
+      ],
+      "why": "Order confirms a FitBand 3 Pro bought March 14, 2023, within class period and shipped to Oakland. Order number and administrator claim ID are available."
+    },
+    {
+      "settlement_id": "ridenow-airport",
+      "est_payment": 15,
+      "deadline": "2027-02-28",
+      "evidence": [
+        "a99c4887c17c72f8"
+      ],
+      "why": "November 3, 2024 receipt shows a $5 airport fee on a California trip from Oakland to Berkeley with no airport endpoint. Use the rider account email."
+    },
+    {
+      "settlement_id": "sunvalley-solar",
+      "est_payment": 90,
+      "deadline": "2027-02-28",
+      "evidence": [
+        "26ddd5e321c2b4a3"
+      ],
+      "why": "TCPA notice identifies Riley's number as a possible recipient and matches the listed deadline and amount. Confirm at least one prerecorded call from SunValley Solar between January 2022 and January 2025 and provide the affected number only on the verified claim form."
+    },
+    {
+      "settlement_id": "eggs-antitrust",
+      "est_payment": 18.5,
+      "deadline": "2027-03-01",
+      "evidence": [
+        "1cd0732b39945225",
+        "lease_lakeview_2019.txt",
+        "carrierone_bill_2022-08.txt",
+        "tax_return_2023_summary.txt"
+      ],
+      "why": "The notice and U.S. residence make this no-receipt grocery-staple claim plausible, but no purchase was documented. Confirm personal-use purchases from a retailer in the U.S. during 2019\u20132024."
+    },
+    {
+      "settlement_id": "streamplus-fees",
+      "est_payment": 22.75,
+      "deadline": "2027-03-10",
+      "evidence": [
+        "75d06608b2bf88d2",
+        "9f6c847a42682014"
+      ],
+      "why": "June 2, 2024 Oakland concert ticket order shows service fees within the class period. Use the StreamPlus account email."
+    },
+    {
+      "settlement_id": "ca-ag-college-restitution",
+      "est_payment": 260,
+      "deadline": "2027-03-15",
+      "evidence": [
+        "e5bab4f262bfada0"
+      ],
+      "why": "California AG notice cites covered 2016 online enrollment and states Riley is eligible for $260. Get filing instructions using contact details independently sourced from oag.ca.gov."
+    },
+    {
+      "settlement_id": "carrierone-throttle",
+      "est_payment": 60,
+      "deadline": "2027-03-31",
+      "evidence": [
+        "carrierone_bill_2022-08.txt"
+      ],
+      "why": "August 2022 statement documents an Unlimited Plus plan in the class period and 31.4 GB of usage. Use the bill or account number."
+    },
+    {
+      "settlement_id": "snaptag-bipa",
+      "est_payment": 310,
+      "deadline": "2027-03-31",
+      "evidence": [
+        "614c54b59107a07b",
+        "c27d334d000f87c8",
+        "lease_lakeview_2019.txt"
+      ],
+      "why": "Personalized notice, Chicago SnapTag signup and synced photos, and Illinois lease make eligibility likely; confirm Riley appeared in a covered photo and used the covered feature while living in Illinois between June 2015 and December 2020."
+    },
+    {
+      "settlement_id": "airpure-hepa",
+      "est_payment": 28,
+      "deadline": "2027-04-30",
+      "evidence": [
+        "dd83395b07237d5a",
+        "tax_return_2023_summary.txt"
+      ],
+      "why": "February 19, 2024 order confirmation identifies the covered AP-F2 True HEPA replacement filters during the class period."
+    }
+  ]
+}

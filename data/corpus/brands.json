@@ -1,0 +1,10724 @@
+[
+ {
+  "brand": "BestBuy Online",
+  "domain": "bestbuy.com",
+  "kind": "receipt",
+  "count": 250
+ },
+ {
+  "brand": "Mr. FoRK",
+  "domain": "hotmail.com",
+  "kind": "list",
+  "count": 41
+ },
+ {
+  "brand": "USAA",
+  "domain": "approject.com",
+  "kind": "phishing",
+  "count": 26
+ },
+ {
+  "brand": "Ville Skytt\u00e4",
+  "domain": "iki.fi",
+  "kind": "list",
+  "count": 18
+ },
+ {
+  "brand": "Editorial",
+  "domain": "editorial.com",
+  "kind": "list",
+  "count": 14
+ },
+ {
+  "brand": "BrightNest",
+  "domain": "brightnest.com",
+  "kind": "receipt",
+  "count": 12
+ },
+ {
+  "brand": "CNET News.com Daily Dispatch",
+  "domain": "newsletter.online.com",
+  "kind": "promo",
+  "count": 11
+ },
+ {
+  "brand": "USAA",
+  "domain": "mailsender.com",
+  "kind": "phishing",
+  "count": 11
+ },
+ {
+  "brand": "UrbanGroove",
+  "domain": "urbangroove.com",
+  "kind": "receipt",
+  "count": 11
+ },
+ {
+  "brand": "GoGreenStore",
+  "domain": "gogreenstore.com",
+  "kind": "receipt",
+  "count": 10
+ },
+ {
+  "brand": "BrightHome",
+  "domain": "brighthome.com",
+  "kind": "receipt",
+  "count": 10
+ },
+ {
+  "brand": "NeoTech",
+  "domain": "neotech.com",
+  "kind": "receipt",
+  "count": 10
+ },
+ {
+  "brand": "UrbanEssence",
+  "domain": "urbanessence.com",
+  "kind": "receipt",
+  "count": 10
+ },
+ {
+  "brand": "Waider",
+  "domain": "waider.ie",
+  "kind": "list",
+  "count": 9
+ },
+ {
+  "brand": "Lockergnome Windows Daily",
+  "domain": "lockergnome.com",
+  "kind": "list",
+  "count": 9
+ },
+ {
+  "brand": "Daily Dilbert",
+  "domain": "ummail4.unitedmedia.com",
+  "kind": "promo",
+  "count": 9
+ },
+ {
+  "brand": "ZDNet Tech Update Today",
+  "domain": "newsletter.online.com",
+  "kind": "promo",
+  "count": 9
+ },
+ {
+  "brand": "WeTransfer",
+  "domain": "wetransfer.com",
+  "kind": "phishing",
+  "count": 9
+ },
+ {
+  "brand": "Standard Bank",
+  "domain": "standardbank.co.za",
+  "kind": "phishing",
+  "count": 9
+ },
+ {
+  "brand": "UrbanTech",
+  "domain": "urbantech.com",
+  "kind": "receipt",
+  "count": 9
+ },
+ {
+  "brand": "SmartLiving",
+  "domain": "smartliving.com",
+  "kind": "receipt",
+  "count": 9
+ },
+ {
+  "brand": "CNET News.com Investor",
+  "domain": "newsletter.online.com",
+  "kind": "promo",
+  "count": 8
+ },
+ {
+  "brand": "Great Offers",
+  "domain": "sendgreatoffers.com",
+  "kind": "spam",
+  "count": 8
+ },
+ {
+  "brand": "ZenTech",
+  "domain": "zentech.com",
+  "kind": "receipt",
+  "count": 8
+ },
+ {
+  "brand": "HealthyChoice",
+  "domain": "healthychoice.com",
+  "kind": "receipt",
+  "count": 8
+ },
+ {
+  "brand": "DailyPick",
+  "domain": "dailypick.com",
+  "kind": "receipt",
+  "count": 8
+ },
+ {
+  "brand": "FreshTech",
+  "domain": "freshtech.com",
+  "kind": "receipt",
+  "count": 8
+ },
+ {
+  "brand": "PulseShop",
+  "domain": "pulseshop.com",
+  "kind": "receipt",
+  "count": 8
+ },
+ {
+  "brand": "EcoEssence",
+  "domain": "ecoessence.com",
+  "kind": "receipt",
+  "count": 8
+ },
+ {
+  "brand": "ZenGears",
+  "domain": "zengears.com",
+  "kind": "receipt",
+  "count": 8
+ },
+ {
+  "brand": "Zimbra Alert",
+  "domain": "zimbra.com",
+  "kind": "phishing",
+  "count": 7
+ },
+ {
+  "brand": "TechZen",
+  "domain": "techzen.com",
+  "kind": "receipt",
+  "count": 7
+ },
+ {
+  "brand": "GadgetWave",
+  "domain": "gadgetwave.com",
+  "kind": "receipt",
+  "count": 7
+ },
+ {
+  "brand": "GreenBasket",
+  "domain": "greenbasket.com",
+  "kind": "receipt",
+  "count": 7
+ },
+ {
+  "brand": "SmartPlanet",
+  "domain": "smartplanet.com",
+  "kind": "receipt",
+  "count": 7
+ },
+ {
+  "brand": "DailyBloom",
+  "domain": "dailybloom.com",
+  "kind": "receipt",
+  "count": 7
+ },
+ {
+  "brand": "CoolStuff",
+  "domain": "coolstuff.com",
+  "kind": "receipt",
+  "count": 7
+ },
+ {
+  "brand": "BrightBox",
+  "domain": "brightbox.com",
+  "kind": "receipt",
+  "count": 7
+ },
+ {
+  "brand": "PureEssentials",
+  "domain": "pureessentials.com",
+  "kind": "receipt",
+  "count": 7
+ },
+ {
+  "brand": "HushTech",
+  "domain": "hushtech.com",
+  "kind": "receipt",
+  "count": 7
+ },
+ {
+  "brand": "UrbanEase",
+  "domain": "urbanease.com",
+  "kind": "receipt",
+  "count": 7
+ },
+ {
+  "brand": "Media Unspun",
+  "domain": "mediaunspun.imakenews.net",
+  "kind": "promo",
+  "count": 6
+ },
+ {
+  "brand": "Mail Delivery System",
+  "domain": "gmail.com",
+  "kind": "phishing",
+  "count": 6
+ },
+ {
+  "brand": "PayPal",
+  "domain": "paypal.com",
+  "kind": "phishing",
+  "count": 6
+ },
+ {
+  "brand": "WellnessPro",
+  "domain": "wellnesspro.com",
+  "kind": "receipt",
+  "count": 6
+ },
+ {
+  "brand": "EcoTech",
+  "domain": "ecotech.com",
+  "kind": "receipt",
+  "count": 6
+ },
+ {
+  "brand": "QuickTech",
+  "domain": "quicktech.com",
+  "kind": "receipt",
+  "count": 6
+ },
+ {
+  "brand": "ZenSupply",
+  "domain": "zensupply.com",
+  "kind": "receipt",
+  "count": 6
+ },
+ {
+  "brand": "NovaGoods",
+  "domain": "novagoods.com",
+  "kind": "receipt",
+  "count": 6
+ },
+ {
+  "brand": "NanoGear",
+  "domain": "nanogear.com",
+  "kind": "receipt",
+  "count": 6
+ },
+ {
+  "brand": "PowerUpTech",
+  "domain": "poweruptech.com",
+  "kind": "receipt",
+  "count": 6
+ },
+ {
+  "brand": "BrightGear",
+  "domain": "brightgear.com",
+  "kind": "receipt",
+  "count": 6
+ },
+ {
+  "brand": "BrightSupply",
+  "domain": "brightsupply.com",
+  "kind": "receipt",
+  "count": 6
+ },
+ {
+  "brand": "EcoSmartStore",
+  "domain": "ecosmartstore.com",
+  "kind": "receipt",
+  "count": 6
+ },
+ {
+  "brand": "DailyGear",
+  "domain": "dailygear.com",
+  "kind": "receipt",
+  "count": 6
+ },
+ {
+  "brand": "HealthPlus",
+  "domain": "healthplus.com",
+  "kind": "receipt",
+  "count": 6
+ },
+ {
+  "brand": "EcoHive",
+  "domain": "ecohive.com",
+  "kind": "receipt",
+  "count": 6
+ },
+ {
+  "brand": "NeoSupply",
+  "domain": "neosupply.com",
+  "kind": "receipt",
+  "count": 6
+ },
+ {
+  "brand": "EcoStore",
+  "domain": "ecostore.com",
+  "kind": "receipt",
+  "count": 6
+ },
+ {
+  "brand": "NextEssentials",
+  "domain": "nextessentials.com",
+  "kind": "receipt",
+  "count": 6
+ },
+ {
+  "brand": "ComfortNest",
+  "domain": "comfortnest.com",
+  "kind": "receipt",
+  "count": 6
+ },
+ {
+  "brand": "Albert White - SUN Ireland",
+  "domain": "ireland.sun.com",
+  "kind": "list",
+  "count": 5
+ },
+ {
+  "brand": "Colm MacC\u00e1rthaigh",
+  "domain": "redbrick.dcu.ie",
+  "kind": "list",
+  "count": 5
+ },
+ {
+  "brand": "Special Deals",
+  "domain": "b.verticalresponse.com",
+  "kind": "spam",
+  "count": 5
+ },
+ {
+  "brand": "USAA",
+  "domain": "ubagroup.com",
+  "kind": "phishing",
+  "count": 5
+ },
+ {
+  "brand": "service@paypal.com",
+  "domain": "paypal.com",
+  "kind": "phishing",
+  "count": 5
+ },
+ {
+  "brand": "NovaEssentials",
+  "domain": "novaessentials.com",
+  "kind": "receipt",
+  "count": 5
+ },
+ {
+  "brand": "GlowGadget",
+  "domain": "glowgadget.com",
+  "kind": "receipt",
+  "count": 5
+ },
+ {
+  "brand": "VitalStore",
+  "domain": "vitalstore.com",
+  "kind": "receipt",
+  "count": 5
+ },
+ {
+  "brand": "FitLab",
+  "domain": "fitlab.com",
+  "kind": "receipt",
+  "count": 5
+ },
+ {
+  "brand": "TechNova",
+  "domain": "technova.com",
+  "kind": "receipt",
+  "count": 5
+ },
+ {
+  "brand": "GlowEssentials",
+  "domain": "glowessentials.com",
+  "kind": "receipt",
+  "count": 5
+ },
+ {
+  "brand": "FutureGadgets",
+  "domain": "futuregadgets.com",
+  "kind": "receipt",
+  "count": 5
+ },
+ {
+  "brand": "CleanLiving",
+  "domain": "cleanliving.com",
+  "kind": "receipt",
+  "count": 5
+ },
+ {
+  "brand": "EcoGadget",
+  "domain": "ecogadget.com",
+  "kind": "receipt",
+  "count": 5
+ },
+ {
+  "brand": "CleanTech",
+  "domain": "cleantech.com",
+  "kind": "receipt",
+  "count": 5
+ },
+ {
+  "brand": "ZenithMart",
+  "domain": "zenithmart.com",
+  "kind": "receipt",
+  "count": 5
+ },
+ {
+  "brand": "EcoPulse",
+  "domain": "ecopulse.com",
+  "kind": "receipt",
+  "count": 5
+ },
+ {
+  "brand": "CozyCorner",
+  "domain": "cozycorner.com",
+  "kind": "receipt",
+  "count": 5
+ },
+ {
+  "brand": "SmartWay",
+  "domain": "smartway.com",
+  "kind": "receipt",
+  "count": 5
+ },
+ {
+  "brand": "PureLiving",
+  "domain": "pureliving.com",
+  "kind": "receipt",
+  "count": 5
+ },
+ {
+  "brand": "ModernNook",
+  "domain": "modernnook.com",
+  "kind": "receipt",
+  "count": 5
+ },
+ {
+  "brand": "EcoDaily",
+  "domain": "ecodaily.com",
+  "kind": "receipt",
+  "count": 5
+ },
+ {
+  "brand": "EarthCare",
+  "domain": "earthcare.com",
+  "kind": "receipt",
+  "count": 5
+ },
+ {
+  "brand": "SmartChoice",
+  "domain": "smartchoice.com",
+  "kind": "receipt",
+  "count": 5
+ },
+ {
+  "brand": "NextLevelTech",
+  "domain": "nextleveltech.com",
+  "kind": "receipt",
+  "count": 5
+ },
+ {
+  "brand": "GlowBox",
+  "domain": "glowbox.com",
+  "kind": "receipt",
+  "count": 5
+ },
+ {
+  "brand": "TechSavvy",
+  "domain": "techsavvy.com",
+  "kind": "receipt",
+  "count": 5
+ },
+ {
+  "brand": "PulseGears",
+  "domain": "pulsegears.com",
+  "kind": "receipt",
+  "count": 5
+ },
+ {
+  "brand": "NovaEssence",
+  "domain": "novaessence.com",
+  "kind": "receipt",
+  "count": 5
+ },
+ {
+  "brand": "UrbanBeam",
+  "domain": "urbanbeam.com",
+  "kind": "receipt",
+  "count": 5
+ },
+ {
+  "brand": "CareEssentials",
+  "domain": "careessentials.com",
+  "kind": "receipt",
+  "count": 5
+ },
+ {
+  "brand": "EcoFriendlyHub",
+  "domain": "ecofriendlyhub.com",
+  "kind": "receipt",
+  "count": 5
+ },
+ {
+  "brand": "SmartDeals",
+  "domain": "smartdeals.com",
+  "kind": "receipt",
+  "count": 5
+ },
+ {
+  "brand": "UrbanGlow",
+  "domain": "urbanglow.com",
+  "kind": "receipt",
+  "count": 5
+ },
+ {
+  "brand": "UtilityZone",
+  "domain": "utilityzone.com",
+  "kind": "receipt",
+  "count": 5
+ },
+ {
+  "brand": "GreenGadget",
+  "domain": "greengadget.com",
+  "kind": "receipt",
+  "count": 5
+ },
+ {
+  "brand": "TechBreeze",
+  "domain": "techbreeze.com",
+  "kind": "receipt",
+  "count": 5
+ },
+ {
+  "brand": "GreenPack",
+  "domain": "greenpack.com",
+  "kind": "receipt",
+  "count": 5
+ },
+ {
+  "brand": "HAMILTON,DAVID (HP-Ireland,ex2)",
+  "domain": "hp.com",
+  "kind": "list",
+  "count": 4
+ },
+ {
+  "brand": "Craig R.Hughes",
+  "domain": "deersoft.com",
+  "kind": "promo",
+  "count": 4
+ },
+ {
+  "brand": "CNET Shopper Newsletter Alerts",
+  "domain": "newsletter.online.com",
+  "kind": "promo",
+  "count": 4
+ },
+ {
+  "brand": "Lockergnome Digital Media",
+  "domain": "lockergnome.com",
+  "kind": "list",
+  "count": 4
+ },
+ {
+  "brand": "Effector List",
+  "domain": "action.eff.org",
+  "kind": "promo",
+  "count": 4
+ },
+ {
+  "brand": "'Your Membership' Editor",
+  "domain": "aeopublishing.com",
+  "kind": "spam",
+  "count": 4
+ },
+ {
+  "brand": "Your Membership Newsletter",
+  "domain": "freelinksnetwork.com",
+  "kind": "spam",
+  "count": 4
+ },
+ {
+  "brand": "Monkey",
+  "domain": "elitehealthgroupllc.com",
+  "kind": "phishing",
+  "count": 4
+ },
+ {
+  "brand": "USAA",
+  "domain": "mail.mil",
+  "kind": "phishing",
+  "count": 4
+ },
+ {
+  "brand": "USAA",
+  "domain": "nuvox.net",
+  "kind": "phishing",
+  "count": 4
+ },
+ {
+  "brand": "SmartShopper",
+  "domain": "smartshopper.com",
+  "kind": "receipt",
+  "count": 4
+ },
+ {
+  "brand": "NovaPick",
+  "domain": "novapick.com",
+  "kind": "receipt",
+  "count": 4
+ },
+ {
+  "brand": "ZenStore",
+  "domain": "zenstore.com",
+  "kind": "receipt",
+  "count": 4
+ },
+ {
+  "brand": "UrbanSupply",
+  "domain": "urbansupply.com",
+  "kind": "receipt",
+  "count": 4
+ },
+ {
+  "brand": "BrightEssentials",
+  "domain": "brightessentials.com",
+  "kind": "receipt",
+  "count": 4
+ },
+ {
+  "brand": "ModernLife",
+  "domain": "modernlife.com",
+  "kind": "receipt",
+  "count": 4
+ },
+ {
+  "brand": "GlowNest",
+  "domain": "glownest.com",
+  "kind": "receipt",
+  "count": 4
+ },
+ {
+  "brand": "GadgetFlow",
+  "domain": "gadgetflow.com",
+  "kind": "receipt",
+  "count": 4
+ },
+ {
+  "brand": "SmartCart",
+  "domain": "smartcart.com",
+  "kind": "receipt",
+  "count": 4
+ },
+ {
+  "brand": "HomeWise",
+  "domain": "homewise.com",
+  "kind": "receipt",
+  "count": 4
+ },
+ {
+  "brand": "SimpleHut",
+  "domain": "simplehut.com",
+  "kind": "receipt",
+  "count": 4
+ },
+ {
+  "brand": "SimpleWish",
+  "domain": "simplewish.com",
+  "kind": "receipt",
+  "count": 4
+ },
+ {
+  "brand": "DailyTech",
+  "domain": "dailytech.com",
+  "kind": "receipt",
+  "count": 4
+ },
+ {
+  "brand": "EcoNest",
+  "domain": "econest.com",
+  "kind": "receipt",
+  "count": 4
+ },
+ {
+  "brand": "BrightBin",
+  "domain": "brightbin.com",
+  "kind": "receipt",
+  "count": 4
+ },
+ {
+  "brand": "SmartNest",
+  "domain": "smartnest.com",
+  "kind": "receipt",
+  "count": 4
+ },
+ {
+  "brand": "DailyEssentials",
+  "domain": "dailyessentials.com",
+  "kind": "receipt",
+  "count": 4
+ },
+ {
+  "brand": "EcoBeam",
+  "domain": "ecobeam.com",
+  "kind": "receipt",
+  "count": 4
+ },
+ {
+  "brand": "UrbanBox",
+  "domain": "urbanbox.com",
+  "kind": "receipt",
+  "count": 4
+ },
+ {
+  "brand": "Ximian GNOME Security Team",
+  "domain": "ximian.com",
+  "kind": "list",
+  "count": 3
+ },
+ {
+  "brand": "Webmaster",
+  "domain": "bestirishmusic.com",
+  "kind": "list",
+  "count": 3
+ },
+ {
+  "brand": "Mich\u00e8l Alexandre Salim",
+  "domain": "yahoo.co.uk",
+  "kind": "list",
+  "count": 3
+ },
+ {
+  "brand": "Smith, Graham - Computing Technician",
+  "domain": "it-tallaght.ie",
+  "kind": "list",
+  "count": 3
+ },
+ {
+  "brand": "Sales Department",
+  "domain": "cheapsmoking.com",
+  "kind": "spam",
+  "count": 3
+ },
+ {
+  "brand": "Sales Department",
+  "domain": "terra.es",
+  "kind": "spam",
+  "count": 3
+ },
+ {
+  "brand": "K1-Sexkontaktmagazin",
+  "domain": "k1-web.com",
+  "kind": "spam",
+  "count": 3
+ },
+ {
+  "brand": "Free Phone Calls!",
+  "domain": "netzero.net",
+  "kind": "spam",
+  "count": 3
+ },
+ {
+  "brand": "IQ - M & O Marketing",
+  "domain": "insurancemail.net",
+  "kind": "spam",
+  "count": 3
+ },
+ {
+  "brand": "Account Update",
+  "domain": "automotiveiconinc.com",
+  "kind": "phishing",
+  "count": 3
+ },
+ {
+  "brand": "USAA",
+  "domain": "customermail.com",
+  "kind": "phishing",
+  "count": 3
+ },
+ {
+  "brand": "jose",
+  "domain": "newlineevent.com",
+  "kind": "phishing",
+  "count": 3
+ },
+ {
+  "brand": "cPanel Protection Team",
+  "domain": "ppldmn.xyz",
+  "kind": "phishing",
+  "count": 3
+ },
+ {
+  "brand": "Postmaster",
+  "domain": "medianetitalia.net",
+  "kind": "phishing",
+  "count": 3
+ },
+ {
+  "brand": "American Express",
+  "domain": "wsu.edu",
+  "kind": "phishing",
+  "count": 3
+ },
+ {
+  "brand": "EcoTrend",
+  "domain": "ecotrend.com",
+  "kind": "receipt",
+  "count": 3
+ },
+ {
+  "brand": "Learning Circles Collective",
+  "domain": "learningcirclescollective.com",
+  "kind": "list",
+  "count": 3
+ },
+ {
+  "brand": "Outreach & Engagement",
+  "domain": "outreachengagement.com",
+  "kind": "list",
+  "count": 3
+ },
+ {
+  "brand": "Collective Futures",
+  "domain": "collectivefutures.com",
+  "kind": "list",
+  "count": 3
+ },
+ {
+  "brand": "TechLoop",
+  "domain": "techloop.com",
+  "kind": "receipt",
+  "count": 3
+ },
+ {
+  "brand": "FlexEssentials",
+  "domain": "flexessentials.com",
+  "kind": "receipt",
+  "count": 3
+ },
+ {
+  "brand": "Youth Learning Exchange",
+  "domain": "youthlearningexchange.com",
+  "kind": "list",
+  "count": 3
+ },
+ {
+  "brand": "Voices for Learning",
+  "domain": "voicesforlearning.com",
+  "kind": "list",
+  "count": 3
+ },
+ {
+  "brand": "Knowledge Collective",
+  "domain": "knowledgecollective.com",
+  "kind": "list",
+  "count": 3
+ },
+ {
+  "brand": "Community Outreach",
+  "domain": "communityoutreach.com",
+  "kind": "list",
+  "count": 3
+ },
+ {
+  "brand": "SmartBundle",
+  "domain": "smartbundle.com",
+  "kind": "receipt",
+  "count": 3
+ },
+ {
+  "brand": "SmartEcoStore",
+  "domain": "smartecostore.com",
+  "kind": "receipt",
+  "count": 3
+ },
+ {
+  "brand": "EchoCart",
+  "domain": "echocart.com",
+  "kind": "receipt",
+  "count": 3
+ },
+ {
+  "brand": "Global Exchange Collective",
+  "domain": "globalexchangecollective.com",
+  "kind": "list",
+  "count": 3
+ },
+ {
+  "brand": "ZenHub",
+  "domain": "zenhub.com",
+  "kind": "receipt",
+  "count": 3
+ },
+ {
+  "brand": "GlowHome",
+  "domain": "glowhome.com",
+  "kind": "receipt",
+  "count": 3
+ },
+ {
+  "brand": "CozyBasics",
+  "domain": "cozybasics.com",
+  "kind": "receipt",
+  "count": 3
+ },
+ {
+  "brand": "SmartSupply",
+  "domain": "smartsupply.com",
+  "kind": "receipt",
+  "count": 3
+ },
+ {
+  "brand": "Ulysees",
+  "domain": "ulysees.com",
+  "kind": "list",
+  "count": 2
+ },
+ {
+  "brand": "C.Lee Taylor",
+  "domain": "leenx.co.za",
+  "kind": "list",
+  "count": 2
+ },
+ {
+  "brand": "D.McMann",
+  "domain": "btinternet.com",
+  "kind": "list",
+  "count": 2
+ },
+ {
+  "brand": "William Harrison - Protocol",
+  "domain": "pro.ie",
+  "kind": "list",
+  "count": 2
+ },
+ {
+  "brand": "Nils O. Sel\ufffdsdal",
+  "domain": "utel.no",
+  "kind": "list",
+  "count": 2
+ },
+ {
+  "brand": "jobfair24",
+  "domain": "jobfair24.de",
+  "kind": "promo",
+  "count": 2
+ },
+ {
+  "brand": "CNET Download.com for Mac",
+  "domain": "newsletter.online.com",
+  "kind": "promo",
+  "count": 2
+ },
+ {
+  "brand": "CNET Download.com for PC",
+  "domain": "newsletter.online.com",
+  "kind": "promo",
+  "count": 2
+ },
+ {
+  "brand": "CNET Hardware Newsletter",
+  "domain": "newsletter.online.com",
+  "kind": "promo",
+  "count": 2
+ },
+ {
+  "brand": "CNET: Tools for Software Developers",
+  "domain": "newsletter.online.com",
+  "kind": "promo",
+  "count": 2
+ },
+ {
+  "brand": "CNET News.com",
+  "domain": "newsletter.online.com",
+  "kind": "promo",
+  "count": 2
+ },
+ {
+  "brand": "CNET Cell Phone Weekly Newsletter",
+  "domain": "newsletter.online.com",
+  "kind": "promo",
+  "count": 2
+ },
+ {
+  "brand": "CNET Internet Services",
+  "domain": "newsletter.online.com",
+  "kind": "promo",
+  "count": 2
+ },
+ {
+  "brand": "Lockergnome Webmaster Weekly",
+  "domain": "lockergnome.com",
+  "kind": "list",
+  "count": 2
+ },
+ {
+  "brand": "ZDNet Buyer's Alert",
+  "domain": "newsletter.online.com",
+  "kind": "promo",
+  "count": 2
+ },
+ {
+  "brand": "DivX News",
+  "domain": "divx.at.krieger.mailshell.com",
+  "kind": "list",
+  "count": 2
+ },
+ {
+  "brand": "David&TomGardner@fooladvisor.com",
+  "domain": "fooladvisor.com",
+  "kind": "promo",
+  "count": 2
+ },
+ {
+  "brand": "iSilo",
+  "domain": "isilo.com",
+  "kind": "promo",
+  "count": 2
+ },
+ {
+  "brand": "Sales Department",
+  "domain": "smokesdirect.com",
+  "kind": "spam",
+  "count": 2
+ },
+ {
+  "brand": "IQ - M&O Marketing",
+  "domain": "insiq.us",
+  "kind": "spam",
+  "count": 2
+ },
+ {
+  "brand": "IQ - TBA",
+  "domain": "insiq.us",
+  "kind": "spam",
+  "count": 2
+ },
+ {
+  "brand": "TBA",
+  "domain": "insurancemail.net",
+  "kind": "spam",
+  "count": 2
+ },
+ {
+  "brand": "Joke-of-the-Day!",
+  "domain": "william.monsterjoke.com",
+  "kind": "spam",
+  "count": 2
+ },
+ {
+  "brand": "Marketing Manager",
+  "domain": "cmmail.com",
+  "kind": "spam",
+  "count": 2
+ },
+ {
+  "brand": "Web Offers",
+  "domain": "7a6a.net",
+  "kind": "spam",
+  "count": 2
+ },
+ {
+  "brand": "New & Exciting",
+  "domain": "aol.com",
+  "kind": "spam",
+  "count": 2
+ },
+ {
+  "brand": "IQ - AIG",
+  "domain": "insurancemail.net",
+  "kind": "spam",
+  "count": 2
+ },
+ {
+  "brand": "Administrator",
+  "domain": "webmail.net",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "PayPal Service",
+  "domain": "ail.com",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "Uber",
+  "domain": "uber.com",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "NoReply#PPL",
+  "domain": "inc.com",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "Help Center",
+  "domain": "eksam.id",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "Email Admin",
+  "domain": "pohangagent.co.kr",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "DHL EXPRESS",
+  "domain": "dhl.com",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "Pay-PaI_updates",
+  "domain": "user-service1up.site",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "Dropbox",
+  "domain": "dropbox.com",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "Account Warning",
+  "domain": "gobiernogalapagos.gob.ec",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "W\u0435llsf\u0430rg\u043e \u0412\u0430nk Access... (via Google Drive)",
+  "domain": "google.com",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "Admin",
+  "domain": "amadioha.info",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "Email Administrator 2018",
+  "domain": "iogs.org",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "USAA",
+  "domain": "usmail.com",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "ABSA",
+  "domain": "absa.co.za",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "USAA",
+  "domain": "usa.com",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "DHL",
+  "domain": "annarborymca.org",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "PayPal",
+  "domain": "metalat.com.tr",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "USAA",
+  "domain": "us.com",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "HR Department",
+  "domain": "johnmarshallank.info",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "Email-Admin",
+  "domain": "applawsuae.it.com",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "USAA",
+  "domain": "information.com",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "Help Center",
+  "domain": "davino.co.za",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "Webmail Administrator",
+  "domain": "mynewsg.com",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "Amazon.com",
+  "domain": "suddenlink.net",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "Email Alert",
+  "domain": "alert.com",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "Email Server Admin",
+  "domain": "servers.com",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "Ned Bank",
+  "domain": "nedbank.co.za",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "Mail Delivery System",
+  "domain": "host2.i4dots.com",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "Track.and.Trace",
+  "domain": "treattype2diabetes.services",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "D H L - Express",
+  "domain": "care.sprinklr.com",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "Microsoft account team",
+  "domain": "accountprotection.microsoft.com",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "Help Center",
+  "domain": "counsellingonline.org.au",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "Mailbox Admin",
+  "domain": "mail.com",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "Help Center",
+  "domain": "barcast.app",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "WellsFargo Bank Review (via Google Drive)",
+  "domain": "google.com",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "TSB Online Banking Team",
+  "domain": "tsb.co.uk",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "Mail Notification",
+  "domain": "compareremit.com",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "D1sc0ver C4rd.",
+  "domain": "vanderbilt.edu",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "Mail Service",
+  "domain": "accountupdate.com",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "Webmail Administrator",
+  "domain": "linkgrrid.com",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "NTFX",
+  "domain": "ntfix.clientportal.com",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "Support",
+  "domain": "baliyev.com",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "Help Center",
+  "domain": "em5269.xfund02.ml",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "Account Re-Activation",
+  "domain": "serversettings.com",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "Admin",
+  "domain": "secureserver.eu",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "jose service",
+  "domain": "incoe.cn",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "Account Support",
+  "domain": "aicamagento.webscience.it",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "ibsupport@standardbank.co.za",
+  "domain": "standardbank.co.za",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "Mail Administrator",
+  "domain": "internet.co.nz",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "Administrator Notification-(NoReply)",
+  "domain": "mselc.org",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "USAA",
+  "domain": "usaa.com",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "Absa",
+  "domain": "absa.co.za",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "MetaMask",
+  "domain": "eprints.dinus.ac.id",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "Docu_Sign",
+  "domain": "virtualdesigncrew.com",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "Email Administrator",
+  "domain": "emailadministrator.com",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "American Express",
+  "domain": "cox.net",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "DHL EXPRESS",
+  "domain": "dgtianyu-cn.com",
+  "kind": "phishing",
+  "count": 2
+ },
+ {
+  "brand": "RelaxEssentials",
+  "domain": "relaxessentials.com",
+  "kind": "receipt",
+  "count": 2
+ },
+ {
+  "brand": "GlowHive",
+  "domain": "glowhive.com",
+  "kind": "receipt",
+  "count": 2
+ },
+ {
+  "brand": "ZenLiving",
+  "domain": "zenliving.com",
+  "kind": "receipt",
+  "count": 2
+ },
+ {
+  "brand": "DailyNova",
+  "domain": "dailynova.com",
+  "kind": "receipt",
+  "count": 2
+ },
+ {
+  "brand": "BrightLife",
+  "domain": "brightlife.com",
+  "kind": "receipt",
+  "count": 2
+ },
+ {
+  "brand": "CasaCrate",
+  "domain": "casacrate.com",
+  "kind": "receipt",
+  "count": 2
+ },
+ {
+  "brand": "QuickBuy",
+  "domain": "quickbuy.com",
+  "kind": "receipt",
+  "count": 2
+ },
+ {
+  "brand": "GreenGoods",
+  "domain": "greengoods.com",
+  "kind": "receipt",
+  "count": 2
+ },
+ {
+  "brand": "GlowEase",
+  "domain": "glowease.com",
+  "kind": "receipt",
+  "count": 2
+ },
+ {
+  "brand": "unlisted",
+  "domain": "pobox.com",
+  "kind": "list",
+  "count": 1
+ },
+ {
+  "brand": "Helen & Mike",
+  "domain": "lineone.net",
+  "kind": "list",
+  "count": 1
+ },
+ {
+  "brand": "Aherne Peter-pahern02",
+  "domain": "motorola.com",
+  "kind": "list",
+  "count": 1
+ },
+ {
+  "brand": "UW Email Robot",
+  "domain": "docserver.cac.washington.edu",
+  "kind": "list",
+  "count": 1
+ },
+ {
+  "brand": "B.K. DeLong",
+  "domain": "pobox.com",
+  "kind": "list",
+  "count": 1
+ },
+ {
+  "brand": "David G.W. Birch",
+  "domain": "birches.org",
+  "kind": "list",
+  "count": 1
+ },
+ {
+  "brand": "PETAZZONI,THOMAS (Non-HP-Germany,ex1)",
+  "domain": "non.hp.com",
+  "kind": "list",
+  "count": 1
+ },
+ {
+  "brand": "jac1",
+  "domain": "student.cs.ucc.ie",
+  "kind": "list",
+  "count": 1
+ },
+ {
+  "brand": "FRLinux",
+  "domain": "frlinux.net",
+  "kind": "list",
+  "count": 1
+ },
+ {
+  "brand": "adam",
+  "domain": "spamfilter.cc",
+  "kind": "list",
+  "count": 1
+ },
+ {
+  "brand": "JTS - MCDLXXXVI",
+  "domain": "theworld.com",
+  "kind": "list",
+  "count": 1
+ },
+ {
+  "brand": "Nalin nal.sav Savara",
+  "domain": "vsnl.net",
+  "kind": "list",
+  "count": 1
+ },
+ {
+  "brand": "e-matters Security",
+  "domain": "e-matters.de",
+  "kind": "list",
+  "count": 1
+ },
+ {
+  "brand": "Conferences News",
+  "domain": "ora-info.ora.com",
+  "kind": "promo",
+  "count": 1
+ },
+ {
+  "brand": "Securiteinfo.com",
+  "domain": "securiteinfo.com",
+  "kind": "list",
+  "count": 1
+ },
+ {
+  "brand": "Derrick 'dman' Hudson",
+  "domain": "dman.ddts.net",
+  "kind": "list",
+  "count": 1
+ },
+ {
+  "brand": "FreeBSD Security Advisories",
+  "domain": "freebsd.org",
+  "kind": "list",
+  "count": 1
+ },
+ {
+  "brand": "Foundstone Labs",
+  "domain": "foundstone.com",
+  "kind": "list",
+  "count": 1
+ },
+ {
+  "brand": "Fax2Mail",
+  "domain": "xmr3.com",
+  "kind": "promo",
+  "count": 1
+ },
+ {
+  "brand": "CNET Handhelds Newsletter",
+  "domain": "newsletter.online.com",
+  "kind": "promo",
+  "count": 1
+ },
+ {
+  "brand": "\u4f0a\u6771\u3000\u4ec1",
+  "domain": "opentext.com",
+  "kind": "promo",
+  "count": 1
+ },
+ {
+  "brand": "Comics.com",
+  "domain": "ummail4.unitedmedia.com",
+  "kind": "promo",
+  "count": 1
+ },
+ {
+  "brand": "CNET Shopper Weekly Newsletter",
+  "domain": "newsletter.online.com",
+  "kind": "promo",
+  "count": 1
+ },
+ {
+  "brand": "CNET Shopper Newsletter: PDA Edition",
+  "domain": "newsletter.online.com",
+  "kind": "promo",
+  "count": 1
+ },
+ {
+  "brand": "CNET Virus Security Newsletter",
+  "domain": "newsletter.online.com",
+  "kind": "promo",
+  "count": 1
+ },
+ {
+  "brand": "WinXPnews",
+  "domain": "bounce.winxpnews.com",
+  "kind": "promo",
+  "count": 1
+ },
+ {
+  "brand": "Matrox In-the-Loop newsletter",
+  "domain": "matrox.com",
+  "kind": "promo",
+  "count": 1
+ },
+ {
+  "brand": "DesktopEngineer.com",
+  "domain": "desktopengineer.com",
+  "kind": "promo",
+  "count": 1
+ },
+ {
+  "brand": "Slang of the Day!",
+  "domain": "dli.com",
+  "kind": "promo",
+  "count": 1
+ },
+ {
+  "brand": "Ayn Rand Institute Media",
+  "domain": "aynrand.org",
+  "kind": "promo",
+  "count": 1
+ },
+ {
+  "brand": "sdowns@snet.net",
+  "domain": "snet.net",
+  "kind": "list",
+  "count": 1
+ },
+ {
+  "brand": "QuickTime News",
+  "domain": "applenews.lists.apple.com",
+  "kind": "list",
+  "count": 1
+ },
+ {
+  "brand": "ISC Mailing List Manager",
+  "domain": "isc.org",
+  "kind": "list",
+  "count": 1
+ },
+ {
+  "brand": "GameSpot's Daily PC Games News",
+  "domain": "newsletter.online.com",
+  "kind": "promo",
+  "count": 1
+ },
+ {
+  "brand": "Mailer",
+  "domain": "sourceforge.net",
+  "kind": "promo",
+  "count": 1
+ },
+ {
+  "brand": "AuthorTracker@harpercollins.com [mothlight/harpercollins]",
+  "domain": "sneakemail.com",
+  "kind": "promo",
+  "count": 1
+ },
+ {
+  "brand": "dELiA*s",
+  "domain": "email.iturf.com",
+  "kind": "promo",
+  "count": 1
+ },
+ {
+  "brand": "Tribute Movie Mail",
+  "domain": "tribute.ca",
+  "kind": "list",
+  "count": 1
+ },
+ {
+  "brand": "All Things New England - Movie Trivia",
+  "domain": "allthingsnewengland.com",
+  "kind": "promo",
+  "count": 1
+ },
+ {
+  "brand": "Netscape",
+  "domain": "dms.netscape.com",
+  "kind": "promo",
+  "count": 1
+ },
+ {
+  "brand": "TheServerSide Connectionnewsletter@theserverside.com [mothlight/serverside.com]",
+  "domain": "sneakemail.com",
+  "kind": "promo",
+  "count": 1
+ },
+ {
+  "brand": "Michael Moore's Mailing List",
+  "domain": "michaelmoore.com",
+  "kind": "promo",
+  "count": 1
+ },
+ {
+  "brand": "Digestifier",
+  "domain": "senator-bedfellow.mit.edu",
+  "kind": "list",
+  "count": 1
+ },
+ {
+  "brand": "DayTips.com",
+  "domain": "daytips.com",
+  "kind": "list",
+  "count": 1
+ },
+ {
+  "brand": "Yahoo!News",
+  "domain": "reply.yahoo.com",
+  "kind": "list",
+  "count": 1
+ },
+ {
+  "brand": "Tesco .ie",
+  "domain": "crrvja.cjsias.uhbeqs.reply.12hs.com",
+  "kind": "promo",
+  "count": 1
+ },
+ {
+  "brand": "O'Reilly & Assoc.",
+  "domain": "oreillynet.com",
+  "kind": "list",
+  "count": 1
+ },
+ {
+  "brand": "Espial News",
+  "domain": "espial.com",
+  "kind": "promo",
+  "count": 1
+ },
+ {
+  "brand": "GlobalSCAPE",
+  "domain": "mail3.globalscape.com",
+  "kind": "promo",
+  "count": 1
+ },
+ {
+  "brand": "Tesco .ie",
+  "domain": "cteyyyyi.cjsias.bwmmxq.reply.12hs.com",
+  "kind": "promo",
+  "count": 1
+ },
+ {
+  "brand": "Apple Store eNews",
+  "domain": "euromailer.lists.apple.com",
+  "kind": "promo",
+  "count": 1
+ },
+ {
+  "brand": "The Makers of CuteFTP!",
+  "domain": "ntls1.digitalriver.com",
+  "kind": "promo",
+  "count": 1
+ },
+ {
+  "brand": "The ISO17799 Newsletter",
+  "domain": "securityrisk.co.uk",
+  "kind": "promo",
+  "count": 1
+ },
+ {
+  "brand": "Account Services",
+  "domain": "playful.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "E-Business Update",
+  "domain": "bibsam.kb.se",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "MR.Johnson S. Abu",
+  "domain": "mail.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "RankMyPix.com",
+  "domain": "s3.serveimage.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "RankMyPix.com",
+  "domain": "email2.qves.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd",
+  "domain": "ibd.pe.kr",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Reports You Need To Make Cash!",
+  "domain": "abigclick.zzn.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Date.com",
+  "domain": "emailrewardz.email-publisher.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "FotoJunction.com",
+  "domain": "mx3.1premio.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "good4u",
+  "domain": "hotmail.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "CHAE",
+  "domain": "imail.ru",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Membership Adult Club",
+  "domain": "newafrica.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - DUS",
+  "domain": "insurancemail.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "jh hk",
+  "domain": "caramail.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Customer Support Group",
+  "domain": "hh.hosp.dk",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Dr.James Ologun",
+  "domain": "mail.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "BILSAG",
+  "domain": "yahoo.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - LSI",
+  "domain": "insiq.us",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "zzzz8969",
+  "domain": "freeuk.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - National Travelers",
+  "domain": "insiq.us",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "EIN News",
+  "domain": "europeaninternet.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "U.S. Conference Service",
+  "domain": "ant.eupvg.upc.es",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - Financial Brokerage",
+  "domain": "insiq.us",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "UK PRANK CALLS",
+  "domain": "excite.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "DR SAMUEL EBOKA",
+  "domain": "yahoo.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "MR.IKE  EJOH",
+  "domain": "yahoo.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Support Engineers",
+  "domain": "qpas.co.uk",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - Reduce Your Mortgage",
+  "domain": "insiq.us",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - Roster Financial",
+  "domain": "insiq.us",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "<Karen Duarte",
+  "domain": "emailaccount.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - PMG",
+  "domain": "insiq.us",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Eseimoku K.Anderson(Chief)",
+  "domain": "consultant.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ",
+  "domain": "insiq.us",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "EIN Media",
+  "domain": "europeaninternet.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "MRS. M. SESE SEKO",
+  "domain": "37.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "LAURENT MPETI KABILA",
+  "domain": "mail.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - AFM",
+  "domain": "insiq.us",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Industry Forum Hosted by CPI, LLC",
+  "domain": "cpillc.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - TWG",
+  "domain": "insiq.us",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "GREENCARD T\ufffdRK\ufffdYE SERV\ufffdS\ufffd",
+  "domain": "ttnet.net.tr",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - Four Seasons",
+  "domain": "insiq.us",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - DBS",
+  "domain": "insiq.us",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Mr. EDWARD MULETE",
+  "domain": "netscape.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - NBC",
+  "domain": "insiq.us",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "CAPT. JOHN OKELE",
+  "domain": "truthmail.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - Jefferson Pilot",
+  "domain": "insiq.us",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "lncw..The Secret Reporter../.m.911tu44",
+  "domain": "flashmail.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Dont waste your Time!!! Why?",
+  "domain": "freeuk.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - Fairlane",
+  "domain": "insiq.us",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Service Center",
+  "domain": "bacalhau.com.br",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "peterson@easyadpost.com",
+  "domain": "easyadpost.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - TPS",
+  "domain": "insiq.us",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Vip-mail",
+  "domain": "99-81.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Adverting Department",
+  "domain": "cs.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "COL. MICHAEL BUNDU",
+  "domain": "rediffmail.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "WALL STREET BULLETIN..47331",
+  "domain": "att.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - GE Financial",
+  "domain": "insiq.us",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Adult Club Services",
+  "domain": "post.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "hdwr.Rui Santos",
+  "domain": "bigpond.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - DUS",
+  "domain": "insiq.us",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "You$25 GiftCard",
+  "domain": "reply2.azoogle.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - Safe Harbor",
+  "domain": "insiq.us",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "SE Systems Ltd",
+  "domain": "sesystems.co.uk",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "$$$$SAVE$$$$$",
+  "domain": "hottmail.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "\u5168\u7403EMAIL\u5730\u5740\u9500\u552e\u7f51",
+  "domain": "chinaemail.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "ufu_adv@hellerwhirligigs.com",
+  "domain": "hellerwhirligigs.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Mrs. W",
+  "domain": "actionsports.co.uk",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "GREENCARD 2004 \ufffdEK\ufffdL\ufffd\ufffd\ufffdN\ufffd KA\ufffdIRMAYIN",
+  "domain": "kolaymail.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Robert@home-based-business.de",
+  "domain": "home-based-business.de",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "iaic_adv@hellerwhirligigs.com",
+  "domain": "hellerwhirligigs.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Looking for property in SPAIN?",
+  "domain": "freeuk.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - Flynn Associates",
+  "domain": "insiq.us",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Visa for Bad Credit",
+  "domain": "reply2.azoogle.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "WALL STREET BULLETIN..47717",
+  "domain": "juno.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - AIG",
+  "domain": "insiq.us",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Benefits Department",
+  "domain": "sendgreatoffers.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "MR.VINCENT NNAJI.",
+  "domain": "mail.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Customer Service",
+  "domain": "sendgreatoffers.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - Life Pros",
+  "domain": "insiq.us",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "VICTOR SANKOH",
+  "domain": "mail.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "\u7b2c\u5341\u4e00\u5c4a\u7535\u5b50\u5c55\u7ec4\u59d4\u4f1a",
+  "domain": "szdrx.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - CNA",
+  "domain": "insiq.us",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "CallBack Centre",
+  "domain": "excite.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "manueloko1000@netscape.net",
+  "domain": "netscape.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "DESMOND STEVENS.",
+  "domain": "name.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Mary's Store",
+  "domain": "marysstore.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IOLA HENDRIX",
+  "domain": "msn.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "MRS. REGINA ROSSMAN.",
+  "domain": "yahoo.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "RegisterNewExtensions.net",
+  "domain": "hotmail.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "adfer@yahoo.com",
+  "domain": "yahoo.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "greatcasino@afv.se",
+  "domain": "afv.se",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "SolariseXpert",
+  "domain": "solarisexpert.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "System Administrator",
+  "domain": "tfi.kpn.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Free Phone Calls!",
+  "domain": "internationalfreecall.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "DR MARKUS PHILLIPS",
+  "domain": "management.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IPOGEA",
+  "domain": "ipogea.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "VBI",
+  "domain": "insurancemail.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Offers",
+  "domain": "allbestcheapstuff.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Appellemoi !",
+  "domain": "litou.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "howell@mercadobr.com",
+  "domain": "mercadobr.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "The Financial News",
+  "domain": "the-financial-news.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Signature Financial",
+  "domain": "insurancemail.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Joke-Of -The- Day",
+  "domain": "william.monsterjoke.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Rex Huffman & Associates",
+  "domain": "insurancemail.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IMM",
+  "domain": "core.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "atlanta_hosiery@fuse.net",
+  "domain": "ecis.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Medical Center",
+  "domain": "mail24.inb-mail.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Gaming Center",
+  "domain": "mail9.inb-productions.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "S\ufffdbastien Pochic",
+  "domain": "aol.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Roster Financial",
+  "domain": "insurancemail.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Psychic Center",
+  "domain": "mail5.inb-productions.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "JOSEPH EDWARD",
+  "domain": "mail.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Four Seasons Financial Group",
+  "domain": "insurancemail.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "CopyMyDVD.com",
+  "domain": "permissionpass.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Market_Research@spcu.spb.su",
+  "domain": "spcu.spb.su",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Customer Service",
+  "domain": "art.alcatel.fr",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "EMC",
+  "domain": "insurancemail.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "M&O Marketing",
+  "domain": "insurancemail.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "GREATHOST",
+  "domain": "techie.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Online Investigation",
+  "domain": "offer888.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "PermissionPass.com",
+  "domain": "permissionpass.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Joke-of-the-Day!",
+  "domain": "william.free4all.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Online prescriptionist",
+  "domain": "hotmail.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Garry Barcoe, Net Nation IT",
+  "domain": "netnation.ie",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "American Financial",
+  "domain": "insurancemail.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "hetfTurn $5 into $20k Pay Pal",
+  "domain": "yahoo.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "E-Business News",
+  "domain": "airfrance.fr",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "FTT Fulfillment Center",
+  "domain": "famtriptours.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Producers Financial Network",
+  "domain": "insurancemail.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Telcom center",
+  "domain": "easycall.net.ph",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "BARBARA",
+  "domain": "thk.jtb.co.jp",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Diversified Underwriting Services",
+  "domain": "insurancemail.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "FreeERISA.com",
+  "domain": "insurancemail.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Telcom Services",
+  "domain": "carmen.se",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Telcom Services",
+  "domain": "dt.co.kr",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "USA Financial",
+  "domain": "insurancemail.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "GEORGIANA",
+  "domain": "post.sk",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "yovizopprus@excite.com",
+  "domain": "excite.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "JobGalleries.com",
+  "domain": "adsini.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "ResumeValet",
+  "domain": "resumevalet.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "gwvizopprus@excite.com",
+  "domain": "excite.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Tesco.ie",
+  "domain": "emv2.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "dec0IQtF",
+  "domain": "emarketinggurus.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "GreatStockOpportunity@itera.ru",
+  "domain": "itera.ru",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "research_package@nan.ne.jp",
+  "domain": "nan.ne.jp",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "KRYSTIN",
+  "domain": "post.sk",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - LTC Consultants",
+  "domain": "insurancemail.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "jonas.greutert",
+  "domain": "netmodule.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "TORE AKESSON",
+  "domain": "up369.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - The Milner Group",
+  "domain": "insurancemail.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Tan E.G.Tan E.G.",
+  "domain": "yahoo.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "ENGR TONY ANENIH",
+  "domain": "mail.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Sales",
+  "domain": "hotmail.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - Blease",
+  "domain": "insurancemail.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Customer Service",
+  "domain": "aviareps.co.ru",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "U.S. Conference Service",
+  "domain": "cbs.dk",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - Asset Marketing",
+  "domain": "insurancemail.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "opminee123123@yahoo.com",
+  "domain": "yahoo.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "New Age Technologies",
+  "domain": "bording.dk",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "E-Business Update",
+  "domain": "ananzi.co.za",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "ROM KABILA",
+  "domain": "justice.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - Professional Planners Marketing Group",
+  "domain": "insurancemail.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "GILDA HOOPER",
+  "domain": "msn.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Web Deals",
+  "domain": "7a6a.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "ROMELIA",
+  "domain": "post.sk",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "creditors will give you money!",
+  "domain": "cyabadcredit.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "marty66@aol.com",
+  "domain": "ecis.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - GSL",
+  "domain": "insurancemail.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "DAVE FRAMO",
+  "domain": "writeme.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - CEU",
+  "domain": "insurancemail.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "The Networkers Mail Center",
+  "domain": "yahoo.co.uk",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "JEN",
+  "domain": "mla.nifty.ne.jp",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "URGENT NOTICE",
+  "domain": "sciofw.scio.co.jp",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Membership Adult",
+  "domain": "playful.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Marketing Manager",
+  "domain": "up369.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - Standard Life Insurance",
+  "domain": "insurancemail.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "BidsToGo",
+  "domain": "bidstogo.biz",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Success Team 2002",
+  "domain": "btamail.net.cn",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Videos&DVDs",
+  "domain": "pitching.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Looking4Money",
+  "domain": "imkit.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "DVD Services",
+  "domain": "tomgreen.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "mdp__Web-Biz-no-LTD",
+  "domain": "mail.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "any__Web-Biz-no-LTD",
+  "domain": "mail.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "fwpadaves ink-price1",
+  "domain": "yahoo.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "kypdlinux4oems",
+  "domain": "sixnet-io.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "NTM - MailPound",
+  "domain": "mailpound.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "JERRY LEE",
+  "domain": "wjjzzs.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - Ann Arbor",
+  "domain": "insurancemail.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Quality Training de M\u00e9xico",
+  "domain": "rebackee.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "RONARD TONY.",
+  "domain": "mail.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Sao Viet Consulting Co., Ltd",
+  "domain": "saoviet.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "NELL",
+  "domain": "hotmail.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - InsurMark",
+  "domain": "insurancemail.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "KIMBERLIE",
+  "domain": "aol.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "AUTOMATED MAIL FOR LIFE!",
+  "domain": "prontomail.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "zoufu@yangg.net",
+  "domain": "yangg.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Videos&DVDs",
+  "domain": "thefragile.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "SponsorClick News",
+  "domain": "sponsorclick.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "vvjvag@freemail.ru",
+  "domain": "freemail.ru",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "DVD Services",
+  "domain": "movieland.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "BARRISTER JOHNSON AKERELE",
+  "domain": "mail.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - Safe Harbor",
+  "domain": "insurancemail.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "DR.OLUFEMI COKER",
+  "domain": "mail.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "E-Business Services",
+  "domain": "goldenbay.com.cy",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Mr.Kenneth Uba",
+  "domain": "mail.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd",
+  "domain": "snine.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Customer Support Group",
+  "domain": "carrier.co.at",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "europe info",
+  "domain": "lycos.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Artprice.com",
+  "domain": "artmarket.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "promos@famtriptravel.com",
+  "domain": "famtriptravel.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - DNA Brokerage",
+  "domain": "insurancemail.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "STAR",
+  "domain": "milepost1.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "ALLISON",
+  "domain": "hotmail.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd",
+  "domain": "hiart.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - Achievement Group",
+  "domain": "insurancemail.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Important Message!",
+  "domain": "freeuk.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Opt In News LAXPress.com",
+  "domain": "laxpress.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "OBI WILLIAMS",
+  "domain": "accountant.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - NLV",
+  "domain": "insurancemail.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "webmaster@163.com",
+  "domain": "163.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Online Drugs",
+  "domain": "cliffhanger.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "LINUS",
+  "domain": "idt.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "9 to 6 Postmaster",
+  "domain": "9to6.ie",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "FACIALS",
+  "domain": "froma2z.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "JULIET PICKETT",
+  "domain": "msn.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - Allmerica",
+  "domain": "insurancemail.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "SQLCare, Inc.",
+  "domain": "sqlcare.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "ISSAC",
+  "domain": "earthlink.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - National Travelers",
+  "domain": "insurancemail.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "BRIDGET",
+  "domain": "mailme.dk",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Customer Care Center",
+  "domain": "arla.se",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "gu@163.com",
+  "domain": "163.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - National Financial Group",
+  "domain": "insurancemail.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "CWC02-HZ Office",
+  "domain": "mail.hz.zj.cn",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Bulk Email Lists",
+  "domain": "yahoo.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - First Penn",
+  "domain": "insurancemail.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "gholy_45@hotmail.com",
+  "domain": "xx.cc",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "aykHotBabe69",
+  "domain": "rogers.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "HILARIA CHUNG",
+  "domain": "msn.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "mrhealth@btamail.net.cn",
+  "domain": "btamail.net.cn",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "P. C.",
+  "domain": "yahoo.ca",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Maragret Daily",
+  "domain": "webmail.co.za",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - USA Financial",
+  "domain": "insurancemail.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Financial Freedom",
+  "domain": "mydebtsite.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "customerservice@chaseff.com",
+  "domain": "chaseff.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - Roster",
+  "domain": "insurancemail.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "info@chinabusinesstravel.com",
+  "domain": "chinabusinesstravel.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "_Ricardo_",
+  "domain": "bol.com.br",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "J.T. Morgan",
+  "domain": "eng.tau.ac.il",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "MALORIE HOGUE",
+  "domain": "msn.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "PHIL SWANN",
+  "domain": "tvpredictions.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "MILF HUNTER",
+  "domain": "froma2z.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Soleil",
+  "domain": "thesoleilgroup.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "FREE Software Offer",
+  "domain": "yahoo.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "USA BUSINESSES SEARCH",
+  "domain": "btamail.net.cn",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "IQ - Indianapolis Life",
+  "domain": "insurancemail.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Ms.Huang (Sales Manager)",
+  "domain": "qinghecq.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "GiftCD Alert",
+  "domain": "giftcd.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "1st Dental Plans",
+  "domain": "hotmail.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "BIG TITS",
+  "domain": "froma2z.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "PARQUIEJO DII TROYA",
+  "domain": "ibest.com.br",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "4544032@mcimail.com",
+  "domain": "mcimail.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "wilsonkamela400@netscape.net",
+  "domain": "netscape.net",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Outsource Sales",
+  "domain": "outsrc-em.com",
+  "kind": "spam",
+  "count": 1
+ },
+ {
+  "brand": "Webmaster",
+  "domain": "ult.edu.cu",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "HSBC Global Transaction Solutions",
+  "domain": "cebucity.gov.ph",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Standard Bank",
+  "domain": "aps-associate.co.uk",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "sales@unfgroup-ae.com",
+  "domain": "unfgroup-ae.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Account Payable Alpha Ventures",
+  "domain": "1114x-5sxq-11.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "enotary@moj.gov.ae",
+  "domain": "moj.gov.ae",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey.via Messenger 07/22/2024 08:41:40 pm",
+  "domain": "lotusbali.co.jp",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Chase\u00ae Services",
+  "domain": "fastandfuriousnotary.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Apple",
+  "domain": "me.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Netflix",
+  "domain": "netflix.qmmsophjd.ularepublica.cl",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Admin",
+  "domain": "giemme-stile.it",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Navy Federal Credit Union",
+  "domain": "fortlewis.edu",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Support",
+  "domain": "wizwww.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "gsu.edu",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Help Center",
+  "domain": "bestoutfitdeals.com.capslockclothes.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Support - Team",
+  "domain": "xn--52-8kc5aak0bh9d.xn--p1ai",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Administrator",
+  "domain": "eramsazeh.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "URGENT NOTICE WEBMAIL USER",
+  "domain": "mail.med.upenn.edu",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Security Alert",
+  "domain": "stand.org.au",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Administrator",
+  "domain": "message.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Service",
+  "domain": "framework360.it",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Team",
+  "domain": "tonai.info",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "jhayes1107",
+  "domain": "mscc.edu",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "MetaMask",
+  "domain": "nucleuspos.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Admin",
+  "domain": "transservis.az",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Apple Support",
+  "domain": "venturepact.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "MAIL ADMIN",
+  "domain": "mailadmin.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Notification - via Docusign",
+  "domain": "docusign.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Navy Federal Credit Union",
+  "domain": "navy.mil",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Chase. Online.",
+  "domain": "mjboyle.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Administrator",
+  "domain": "qq.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "American Express",
+  "domain": "apmex.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "ABSA ONLINE",
+  "domain": "bulpost.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "American Express",
+  "domain": "manx.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Wellsfargo Online",
+  "domain": "online.wells.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "\u00dcgyf\u00e9lszolg\u00e1lat !",
+  "domain": "chrismtas2026.freshworksmail.io",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "BDO Online Banking",
+  "domain": "sarawveg.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "IT Report",
+  "domain": "yingzeconsultancy.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "WeTransfer",
+  "domain": "startriphike.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Account Update",
+  "domain": "telecomitalia.it",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail-Service",
+  "domain": "office.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "W\u0435llsF\u0430rg\u043e B\u0430nk Busine... (via Google Drive)",
+  "domain": "google.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Wells Fargo Online",
+  "domain": "heavenlybeautyco.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "\u00dcgyf\u00e9lszolg\u00e1lat \u00b0",
+  "domain": "updatewokr.freshworksmail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Customer relations",
+  "domain": "clawking.in",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Support@PayPaL",
+  "domain": "gmail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Help Center",
+  "domain": "alert.instacover.ae",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Server Administrator",
+  "domain": "hobartrestaurants.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Help Center",
+  "domain": "em8375.magazinetopten.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey",
+  "domain": "atpchips.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Upgrade",
+  "domain": "chitraventures.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Huntington Bank",
+  "domain": "huntinton.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Pay Pal Support",
+  "domain": "gmail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Bank of America",
+  "domain": "comcats.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Barclays Bank Plc",
+  "domain": "outlook.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "SF_ \u7535\u5b50\u53d1\u7968",
+  "domain": "forwardingchile.cl",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "ATT",
+  "domain": "study.coastalbend.edu",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Services",
+  "domain": "telus.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Notification Account",
+  "domain": "notification.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Admin",
+  "domain": "guongdenled.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "\u4e09\u4e95\u4f4f\u53cb\u9280\u884c",
+  "domain": "wvbflyh.cn",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "HSBC Advising Service",
+  "domain": "mail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Navy Federal .",
+  "domain": "sbt.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "HR Admin",
+  "domain": "doraldentalstudio.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "eChase Center",
+  "domain": "dfact.xyz",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Live Service",
+  "domain": "ledgr-service.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Account Notifications",
+  "domain": "resolutioncenter.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "webmailsupport",
+  "domain": "cpanel.de",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "American Express",
+  "domain": "singnet.com.sg",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Account",
+  "domain": "luckytex.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Track & Trace",
+  "domain": "fatburncombo.services",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "eChase\u00ae Customer",
+  "domain": "bsli.com.my",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Apple Inc.",
+  "domain": "post.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Service Inc",
+  "domain": "inc",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "racetomillis.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Admin",
+  "domain": "c15cxhuh.mwprem.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Admin",
+  "domain": "mailserver.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "cPanel.Monkey",
+  "domain": "nakheeil.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "customermail.usaa.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Nicole",
+  "domain": "pxsend.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Amazon",
+  "domain": "burkert.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Administrator",
+  "domain": "mymail.trcc.edu",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DHL-Express",
+  "domain": "deccanplastic.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Apple",
+  "domain": "security.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "usaa-security.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Apple",
+  "domain": "kalanika.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Wells F\u0105rgo",
+  "domain": "t-online.de",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Service",
+  "domain": "message.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "EMAIL ACCOUNT ADMIN",
+  "domain": "c-chats.life",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "icici bank",
+  "domain": "fidrec.com.sg",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Charles Schwab Alerts.",
+  "domain": "pacificfirst.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Fastway",
+  "domain": "em5269.xfund02.ml",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "TNT Express",
+  "domain": "tnt.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA.Web.Services",
+  "domain": "norep.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Help Center",
+  "domain": "nomu.tokyo",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "SherePo!nt",
+  "domain": "post.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Webmail Admin",
+  "domain": "apacinvoicehuntsnan.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "American Express",
+  "domain": "al.gov",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "PayPal.com",
+  "domain": "hitechenglish.com.br",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Admin",
+  "domain": "nimc.gov.ng",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "GOULD Diane * OGEC",
+  "domain": "oregon.gov",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey",
+  "domain": "gmail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "PayPal",
+  "domain": "payee.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Help Center",
+  "domain": "tornado.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Prime Notification",
+  "domain": "brewskingg77.holaquetal.tur.br",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DHL DISPATCH",
+  "domain": "mail-item.top",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Huntington Online Banking",
+  "domain": "huntington.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Administrator",
+  "domain": "all.biz",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Service",
+  "domain": "email-service.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Administrator",
+  "domain": "isec.ac.in",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Service Provider",
+  "domain": "emailadministrator.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "monkey Security Gateway eNotification",
+  "domain": "afigroups.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Support Center",
+  "domain": "templategeniustime.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Geek<>Squad\u00ae Support-Team +1-813-776-1410 via DocuSign",
+  "domain": "docusign.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "ING",
+  "domain": "mail276live__ing.es",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "S.F. Service",
+  "domain": "lowcostwindows.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Admin",
+  "domain": "philrice.gov.ph",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "IT Support",
+  "domain": "tukachinamt.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "1",
+  "domain": "help-cs.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Netflix",
+  "domain": "em3223.gavamedia.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "banking2.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Administrative Dept.",
+  "domain": "comcast.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "service",
+  "domain": "hospitaleltunal.gov.co",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Smart-Security",
+  "domain": "isnet.net.tr",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "PayPal - Customer Service",
+  "domain": "gmail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Service",
+  "domain": "ordnungswelt.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Administrator",
+  "domain": "mat.uab.cat",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Prime Notification",
+  "domain": "xakemtpermcate.biz.id",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "WeIIsf\u0430rg\u043e B\u0430nk Entrance (via Google Drive)",
+  "domain": "google.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "WELLS FARGO BANK",
+  "domain": "financier.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Term Service",
+  "domain": "mail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Ourtime.com",
+  "domain": "uga.edu",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "CIBC BANK",
+  "domain": "org.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Webmail Inc",
+  "domain": "el-nacional.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Admin IT HelpDesk",
+  "domain": "s1serv00431.cc",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Service",
+  "domain": "afd.gov.bd",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "SUPPORT CENTER",
+  "domain": "lifecellfarma.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Account Officer",
+  "domain": "nakkas.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Dispatching center",
+  "domain": "adiradu.ro",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Info",
+  "domain": "reply.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DPD Group",
+  "domain": "fuji-kico.co.jp",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "FedEx Express",
+  "domain": "service.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "eChase Customer\u00ae",
+  "domain": "rdbrothers.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Truist Alerts",
+  "domain": "message.truist-com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Wetransfer",
+  "domain": "mpi-ae.co",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Accounts Payable",
+  "domain": "ariniselbiseleri.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey Phone Service",
+  "domain": "umzugsportal.de",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Package Notification",
+  "domain": "baiovanish.best",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Support Team\u00ae",
+  "domain": "adultseo.co",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Netflix Support",
+  "domain": "crypto-haven.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email service",
+  "domain": "cottonink.co.id",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "feedback@service.alibaba.com",
+  "domain": "sujatashah.nazwa.pl",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Support",
+  "domain": "mypostoffice.co.uk",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "maine.rr.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "c.Panel Online Team.",
+  "domain": "telia.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Tech Team",
+  "domain": "controlsanitario.gob.ec",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Admin Center",
+  "domain": "charrua.com.br",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Wells Fargo Online",
+  "domain": "online.wellsfargo.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "IT Desk Support",
+  "domain": "helpdesksupports.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Help Center",
+  "domain": "em559.cnetbbs.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Security Update",
+  "domain": "vivianaloflorist.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Admin! Admin!!",
+  "domain": "reagan.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Service",
+  "domain": "eamazon.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Administrator",
+  "domain": "emailsecure.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "PayPal",
+  "domain": "paypvrfinc.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Parcel Delivery Services",
+  "domain": "mgsbuildersllc.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "noreply",
+  "domain": "very.co.uk",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "PARGO",
+  "domain": "keepingitoutsidejobs.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Jose.ShareFile.Portal-HajrOKxGsCgO5X1BAWRFEYelgXX2OMVfT1YMPS0jn3gN6un0Vr",
+  "domain": "aydfhsuks.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "HR Department",
+  "domain": "hyundal-electric.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "admin",
+  "domain": "webmail.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "TNT | SfExpress",
+  "domain": "excellentsistemas.com.br",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "monkey-CentraI Administrator",
+  "domain": "williams-br.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Paypal service",
+  "domain": "outlook.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Service",
+  "domain": "serversettings.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Support Mail",
+  "domain": "ecoremailing.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Administrator",
+  "domain": "wp410369.dreamhostps.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Autowini.com",
+  "domain": "autowini.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "American Express",
+  "domain": "amexp.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "eChase Center\u00ae",
+  "domain": "montroiz.com.br",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "\uff1cIntercative Brokers Client Services\uff1e",
+  "domain": "xiu5.cc",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "BBVA",
+  "domain": "approject.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Assitance Connie\u00ae",
+  "domain": "miningyourhealth.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "E-MAIL UPDATE TEAM",
+  "domain": "choicelunch.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "IT Support",
+  "domain": "gmail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "tradeservices@trade.gov <tradeservices@trade.gov>",
+  "domain": "elgarnig.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Service",
+  "domain": "mailsyncr.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "PARGO",
+  "domain": "quacareer.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "CEO",
+  "domain": "elhanouf.ae",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "NETFLIX Team",
+  "domain": "paul-idier.fr",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "no-reply@ssa\u200b.gov",
+  "domain": "app15.portal-ssa-gov.es",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Account Payable",
+  "domain": "virginia.edu",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Team support",
+  "domain": "support.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DHL EXPRESS",
+  "domain": "gmail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Administrator",
+  "domain": "applawsuae.it.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "E-Mail Support",
+  "domain": "onemail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Admin",
+  "domain": "admin.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Apple",
+  "domain": "baldoriabyannies.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Standard Bank",
+  "domain": "bears.unco.edu",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "cPanel",
+  "domain": "miyazaki-cma.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DHL",
+  "domain": "casinu.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "service@intl.paypal.com",
+  "domain": "outlook.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Outlook.com",
+  "domain": "hotmail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Dropbox",
+  "domain": "fengwende.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DHL",
+  "domain": "atcyork.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Account Payable",
+  "domain": "globalupside.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Account Team",
+  "domain": "siddhalepa.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Order Shipment",
+  "domain": "amazn-usshipment2.co",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email administrator",
+  "domain": "danawallboard.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Service",
+  "domain": "dwsd.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "usaa.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey Docu.Scanned",
+  "domain": "ticketingorder.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Delivery Subsystem",
+  "domain": "enib.fr",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Barclays Customer Service",
+  "domain": "lightworld.co.jp",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Web Administrator",
+  "domain": "youremail.in",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Service",
+  "domain": "d.pratikkapak.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Citi Bank",
+  "domain": "customers.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "navy.mil",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "HR/Executive",
+  "domain": "zetaw-eb.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Delivery System",
+  "domain": "emu.alicehosting.com.au",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Wellsfargo Update",
+  "domain": "siciabitare.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "HR Department-Monkey",
+  "domain": "maxilimamall.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Account Service",
+  "domain": "resolution-accesss.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Postmaster",
+  "domain": "admin.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Administrator",
+  "domain": "unitedwash.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "South African post office",
+  "domain": "em8487.neurodiversenutritionrd.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Fifth Third Bank",
+  "domain": "mail.oyostate.gov.ng",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "American Express",
+  "domain": "wowrack.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "WebMail Administrator",
+  "domain": "webmaster.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DHL EXpress",
+  "domain": "service.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Customer ID",
+  "domain": "update.informacion.co.uk",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Admin Server",
+  "domain": "dealers.marya.ru",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Administrator",
+  "domain": "free.fr",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Team",
+  "domain": "t-users.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Account Service Team",
+  "domain": "mailmanager.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Amex Card",
+  "domain": "shipland.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Apple Support",
+  "domain": "id-applesupport.company",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey HelpDesk",
+  "domain": "76713v.info",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Admin Update",
+  "domain": "s1serv00431.cc",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Apple Pay jose",
+  "domain": "mikecordle.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "virginia.edu",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Accounts payable",
+  "domain": "asiavel.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Admin Email",
+  "domain": "studybridge.co.in",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DHL Courier Service",
+  "domain": "gmail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "jose",
+  "domain": "addidonservice.live",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "NoReply S.S.A",
+  "domain": "fypttapp.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey Notification",
+  "domain": "bauyer.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Support",
+  "domain": "ml.clubmember.eu",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Ms.Tee",
+  "domain": "thaiair.co.jp",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "IT Support",
+  "domain": "mabblecroppinginfo.bond",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Support Center",
+  "domain": "jp10.cl",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "IT Administrator",
+  "domain": "php.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "sccu4u.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Domain Manager",
+  "domain": "mailmanager.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "WeTransfer",
+  "domain": "eprints.dinus.ac.id",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Support",
+  "domain": "support.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "cmn.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Apple",
+  "domain": "idmsa.apple.com.79969.secure-amazon.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DHL Express",
+  "domain": "noreply.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "chase.com",
+  "domain": "email.chase.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Superadmin",
+  "domain": "apm.org.ar",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "outlook365",
+  "domain": "o365.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Apple Inc.",
+  "domain": "app-le.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Webmail Administrator",
+  "domain": "nwebsupport.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Chase",
+  "domain": "adminserver.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "eOnline Signatures on Documents Services inc.",
+  "domain": "pmz.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Account Service",
+  "domain": "connoisseurcatering.com.ph",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Account Service",
+  "domain": "frabelle.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Wells Fargo. Online Alerts.",
+  "domain": "mwt.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Service",
+  "domain": "assunta.com.my",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "PNC Alerts",
+  "domain": "windstream.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Amazon.com",
+  "domain": "croydonpodiatrygroup.com.au",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Administrator",
+  "domain": "domain.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "SiriusXM Customer Support Team",
+  "domain": "septifix.best",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Blockchain.com",
+  "domain": "goldenmall.com.br",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Help Center Netflix",
+  "domain": "f-s-c.it",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "D.W. Taylor",
+  "domain": "gmail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "WeTransfer",
+  "domain": "pcapservices.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "jose.",
+  "domain": "ma5zoon.shop",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "PNC Alerts",
+  "domain": "pnc.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Administrator",
+  "domain": "mdl.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Administrator",
+  "domain": "danica.com.br",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Apple",
+  "domain": "shop.erbaquest.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Kapit\u00e1\u0148ov\u00e1, Zuzana",
+  "domain": "nou.sk",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Bank Of America",
+  "domain": "goldinalsincz.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Help Center",
+  "domain": "blubberbee.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Bank of America Alert",
+  "domain": "werbung-schenken.de",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "shoot.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "IT Ref#9168181314",
+  "domain": "alphanet.jp",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "E-mail Server Message",
+  "domain": "cgacaldara.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Netflix Inc",
+  "domain": "wordpresswebsites.biz",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "E-mail Admin",
+  "domain": "accounts.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "New Fax Alert",
+  "domain": "b-engage.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "management.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Security",
+  "domain": "mailsecurity.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Service.",
+  "domain": "service.alibaba.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "PAYPAL",
+  "domain": "outlook.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Al Attiyah Group LLC",
+  "domain": "ict-kontum.gov.vn",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Chase Online",
+  "domain": "wellsfargo.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey Via Messenger 07/25/2024 05:36:16 am",
+  "domain": "lotusbali.co.jp",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Pay Pal .lnc",
+  "domain": "salisburysappliances.co.uk",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Help Center",
+  "domain": "netflix.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "WEB SECURITY",
+  "domain": "fundacionnarvaez.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "P.Support",
+  "domain": "2015p.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Webmail Admin",
+  "domain": "bmzltd.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "secureserver.us.uk",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Apple Secure.inc",
+  "domain": "251882-web1.netshiftmedia.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "CPanel\u00ae Support Team",
+  "domain": "crudodesign.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "WellsFargo Online",
+  "domain": "carteramirxxdeal.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "SBB CFF FFS",
+  "domain": "order.info.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Navy Federal Credit Union",
+  "domain": "nfcu.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "inContact@fnb.co.za",
+  "domain": "fnb.co.za",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DocuSign",
+  "domain": "server8901.cc",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Admin Support",
+  "domain": "vh31.0fees.us",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "outlook.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Help Center",
+  "domain": "magdalamatrimony.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "seedandspark.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Support:04/09/2022 04:39:51 pm",
+  "domain": "grandengltd.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Apple",
+  "domain": "mail.appie.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Admin",
+  "domain": "gela.ru",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Help Center",
+  "domain": "em7031.perbudi.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "restriction.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Bank of America",
+  "domain": "nwea.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Localhost",
+  "domain": "localhost.comm",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "ING",
+  "domain": "mail4495es__ing.es",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Webmail Security",
+  "domain": "daxy.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Administrator",
+  "domain": "greymail1.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "American Express",
+  "domain": "amex.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "ONE-DRIVE MAIL NOTIFICATION",
+  "domain": "zonasurgical.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "WeTransfer",
+  "domain": "xoiprow.cfd",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Admin Mailbox",
+  "domain": "accountprotection.mailbox",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "INFO",
+  "domain": "cefilni.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Security Notification",
+  "domain": "nb9grid.theworkpc.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey Registrar - ICANN",
+  "domain": "sickdisco.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DHL EXpress",
+  "domain": "htm.co.id",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Webmail Administrator - Support Monkey PortalNotification",
+  "domain": "al-beker.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Operations Support",
+  "domain": "s2serv04731.cc",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Swiss Post AG",
+  "domain": "alphafrau.de",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Report",
+  "domain": "voyageairguitar.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Help Center",
+  "domain": "netflix.findshop.co",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Account Notify Team",
+  "domain": "administrato.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "PPL - Alert",
+  "domain": "services.support.intl.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "WeTransfer",
+  "domain": "softsourc.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "E-mail Support",
+  "domain": "erincwiklikb.nazwa.pl",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Administrator",
+  "domain": "tnt.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "D.H.L (Express)",
+  "domain": "palmachine.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "inbox.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "E-mail Service",
+  "domain": "mail.ru",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "PP Support",
+  "domain": "ebay.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Katz-Lacabe v. Oracle Settlement Administrator",
+  "domain": "katzprivacysettlement.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Webmaster",
+  "domain": "staff.admin.us",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Wells Fargo Online",
+  "domain": "wellsfargo.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Charles",
+  "domain": "iyftv.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "The MetaMask Team",
+  "domain": "candymail.ch",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Apple Store",
+  "domain": "iprovault.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Admin Portal",
+  "domain": "utm.edu.ec",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Bank Of America",
+  "domain": "localhost.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "SiriusXM Membership Services",
+  "domain": "cleansckin.shop",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Support",
+  "domain": "torx.com.au",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Prime\u034f",
+  "domain": "intl.propaganda-src5.pashululangat.my",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "TSB BANK",
+  "domain": "lvdl.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Absa Bank Limited",
+  "domain": "absa.co.za",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DIE POST AG",
+  "domain": "gmx.de",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DHL Express",
+  "domain": "judiciary.com.co",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Administrator",
+  "domain": "account.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Service",
+  "domain": "sup.co",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "UPS\u00ae",
+  "domain": "journalsnj.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Globalsources.com",
+  "domain": "news-herald.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Administrator",
+  "domain": "simpolo.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "SendBigFiles",
+  "domain": "uklmis.in",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "\u200b\u200bMonkey-Service",
+  "domain": "schubert-cz.riddler.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey 07/31/2024 09:23:23 pm",
+  "domain": "lotusbali.co.jp",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Finance & Accounts Dept",
+  "domain": "johnmarshallank.info",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Customer Care",
+  "domain": "gmail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Soporte_Neft\u00cdlx",
+  "domain": "kemistrysounds.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "PayPal",
+  "domain": "husband.digital",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "EMAIL ALERT",
+  "domain": "techspoon.co",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "service",
+  "domain": "service.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey.Email_Notification",
+  "domain": "v133-18-229-1.vir.kagoya.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Amazon.co.jp",
+  "domain": "amazon.co.jp",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Netflix",
+  "domain": "come-in-vr.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Help Center",
+  "domain": "cobblestone-cottage.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DEWA",
+  "domain": "applawsuae.it.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "United States Postal Service Package Exception",
+  "domain": "outlook.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "cox.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "cPanel Platform Team",
+  "domain": "college-de-france.fr",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Admin",
+  "domain": "cseworldwide.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Order Shipments",
+  "domain": "amazn-usshipping11.co",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Administrator",
+  "domain": "mumshaven.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "ACCOUNT VERIFICATION",
+  "domain": "emailservices.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "CapitalOne 360",
+  "domain": "capitalone360.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "security.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DHL Express",
+  "domain": "webcontrolempresas.com.br",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "247Customer Service",
+  "domain": "ajhcs.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "RoundCube Support",
+  "domain": "enalia.com.co",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Domain Manager",
+  "domain": "mailservice.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Support Center\u00ae",
+  "domain": "majorityview.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "American Express \u00ae",
+  "domain": "wclive.westminster.edu",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Netflix",
+  "domain": "tanimachi.art",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Support",
+  "domain": "ml.ussnews.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "America Express",
+  "domain": "secure.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey Notification",
+  "domain": "eramajusejahtera.co.id",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "hpu.edu",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "HR-Department",
+  "domain": "feliciapinkney.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "FedEx Customer Care Line",
+  "domain": "yandex.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "System Administrator",
+  "domain": "awoc.ca",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Chase Bank",
+  "domain": "xmail.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Order Shipping",
+  "domain": "amazn-usshipping2.co",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Web Admin",
+  "domain": "comporium.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Administrator.",
+  "domain": "norton.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Administrator",
+  "domain": "pocketdice.io",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Webmail Administrator",
+  "domain": "digitechitsupport.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Center",
+  "domain": "jayaone.com.my",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Wellsfargo.",
+  "domain": "cargoholdinc.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Administrator",
+  "domain": "aclcargo.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "info",
+  "domain": "icionvend.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "PayPal.com",
+  "domain": "interestsmart.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DHL Express",
+  "domain": "gmcassurances.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "ING",
+  "domain": "mail371live__ing.es",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Amazon",
+  "domain": "j-mains.asia",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey - Support",
+  "domain": "gmail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "American Express",
+  "domain": "acm.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "OptusTelecommunications Company",
+  "domain": "alice.it",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Notice!",
+  "domain": "support.co.us",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Server Administrator",
+  "domain": "gmail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "American Express",
+  "domain": "yahoo.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "E-mail Security",
+  "domain": "oceanshipforafrica.xyz",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Account Storage",
+  "domain": "tech-center.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail-Box",
+  "domain": "myhealthyhindustanis.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mailbox Alert",
+  "domain": "jialifucn.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "umoncton.ca",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "WEBMAIL UPDATE",
+  "domain": "webmaster.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "E-mail Admin",
+  "domain": "mail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Notification",
+  "domain": "fchoicep.co",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "WeTransfer",
+  "domain": "we-transfer.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Team",
+  "domain": "pickering.cz",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Webmail Security Team",
+  "domain": "server.lym-mx.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail | Support",
+  "domain": "medelite.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "IT ADMIN",
+  "domain": "ded2992.inmotionhosting.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "'Postmaster'",
+  "domain": "tmset.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "no-reply",
+  "domain": "mail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Admin",
+  "domain": "webmail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Wells Fargo Online",
+  "domain": "hw.ac.uk",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "PayPal Inc",
+  "domain": "paypale.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "eCustom Manuel\u00ae",
+  "domain": "voreclub.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "pankaj.lohia@gdgoenka.ac.in",
+  "domain": "gdgoenka.ac.in",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Administrator",
+  "domain": "transnet.ne.jp",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Support",
+  "domain": "supportmss-online.space",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "feedback@service.alibaba.com",
+  "domain": "alltrading.nazwa.pl",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "servi.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Netfllx",
+  "domain": "halliganandco.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Wells Fargo Online Bank",
+  "domain": "bank.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Update",
+  "domain": "fd6a162ya0cpg16.gq",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Suntrust Bank Online",
+  "domain": "ka-international.ro",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "America Express",
+  "domain": "huawei.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "RBC Royal Bank",
+  "domain": "ibanking.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DHL",
+  "domain": "gmail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey Service Provider",
+  "domain": "luxelane.ink",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "APPLE",
+  "domain": "grr.la",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Server Administrator",
+  "domain": "uac.co.nz",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "ACCOUNT SERVICE",
+  "domain": "noreply.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Apple Inc",
+  "domain": "dedibox.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "mailer.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mononinja.com",
+  "domain": "mononinja.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey Self-Service",
+  "domain": "366274.co",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Support",
+  "domain": "rosy-griffin-475216-c7.firebaseapp.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey I.T  - Desk",
+  "domain": "pentaleon.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "cPanel E-mail Administrator",
+  "domain": "roundcube.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Help Center",
+  "domain": "asroma.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Server Administrator",
+  "domain": "lightermood.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Order update",
+  "domain": "gmail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "service@intl.paypal.com",
+  "domain": "mucamboproject.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Admin Update",
+  "domain": "service4943.cc",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Ministerio del Interior 775657",
+  "domain": "comunicacion19.souzldop.es",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "E*TRADE Support",
+  "domain": "charpmanshippingfoodllc.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Microsoft Admin",
+  "domain": "outlook.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "EMAIL SERVER",
+  "domain": "contifibre.cc",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "\u200b\u200bRoundcube Support",
+  "domain": "cmc-electrical.uk",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Wellsfargo, Service.",
+  "domain": "pacific.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "American Express",
+  "domain": "welcome.americanexpress.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "M&T Bank",
+  "domain": "mtbline.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA ...",
+  "domain": "mentree.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Bill.Walczak",
+  "domain": "waterloocsd.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Lloyds Bank",
+  "domain": "iloydsbank.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Webmail Team",
+  "domain": "wk.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DHL Express",
+  "domain": "mahceramtile.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "service",
+  "domain": "ctw2.claimtheweb.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Social Security Administration",
+  "domain": "supereva.it",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "serviceteam-noreply",
+  "domain": "accountislimited.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Linkedin Inc",
+  "domain": "nmt.edu",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Service",
+  "domain": "infinumhost.us",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "PayPal Security",
+  "domain": "protective.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "EMAIL BLOCKED",
+  "domain": "dalvry.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey_Group HR_Department",
+  "domain": "diasorins.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "E-Mail Notice",
+  "domain": "kab.be",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "lcIoud Support",
+  "domain": "wemakinglegend.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "noreply",
+  "domain": "pali.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Order Confirmation",
+  "domain": "no-reply.dripemail3.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Accs Payable AED3479",
+  "domain": "cefilni.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Finance & Accounts Dept",
+  "domain": "tyhnjiresourc.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Service!",
+  "domain": "choicelunch.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "accounts.payable.ae",
+  "domain": "applawsuae.it.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Update",
+  "domain": "dealer.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Navy Federal Credit Union",
+  "domain": "mynfcu.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Team",
+  "domain": "email.crowdconnect-tickets.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Adminstrator",
+  "domain": "adv-intt.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Blockchain.com",
+  "domain": "zotec.cl",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Administrator",
+  "domain": "dimanregional.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Help Center",
+  "domain": "tanimachi.art",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "PSECU",
+  "domain": "psecu.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "info",
+  "domain": "emiratespost.ae",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "LINKEDIN",
+  "domain": "i-titan.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "OneDrive",
+  "domain": "analyticstress.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DHL Team",
+  "domain": "customerservice.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "IT Support",
+  "domain": "bslcap.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Postmaster",
+  "domain": "gmail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Prime Notification",
+  "domain": "recovv89-pymnts.chacaradosossego.com.br",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "American Express Cards",
+  "domain": "amerex.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "whosay.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Customer Support - PayPal",
+  "domain": "support.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "JOAO PEREIRA",
+  "domain": "rapattoni.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Staples",
+  "domain": "orders.staples.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Sasfin Online Banking",
+  "domain": "sasfins.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Help Center",
+  "domain": "help.nuren.co",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DHL delivery service",
+  "domain": "hotmail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Postmaster",
+  "domain": "deactivation.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "RAKUTENN",
+  "domain": "terra.com.br",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "\u0421h\u0430s\u0435 \u0412\u0430nk MethodAccou... (via Google Drive)",
+  "domain": "google.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Spam Mail Summary",
+  "domain": "besd.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "PayPal.security",
+  "domain": "e.paypai.co.uk",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "WELLS-FARG0 0NLINE",
+  "domain": "inf090404904l.c090944",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "yourpoints | Customer Loyalty",
+  "domain": "uaa.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey Administrator",
+  "domain": "kec-kw.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Support Center",
+  "domain": "charisiadi.gr",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "support",
+  "domain": "mahaonline.gov.in",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Nedbank Credit Card monthly eStatement",
+  "domain": "nedbankstatment.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Delivery Message",
+  "domain": "brassroyale.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Absa Bank",
+  "domain": "mweb.co.za",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DocuSign.com",
+  "domain": "04.ds.doucsign.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Doe Financial Services",
+  "domain": "newlineevent.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Paypal Service",
+  "domain": "inttl.pypal.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Admin",
+  "domain": "gmail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "secure@paypal.com",
+  "domain": "ypl.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey_ShareFile.Portal",
+  "domain": "mctilibya.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Your Order #6548721",
+  "domain": "gmail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Support",
+  "domain": "ocprecisionsproducts.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Service Updates",
+  "domain": "geek-squadservices106.co",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Usaa.com",
+  "domain": "inil.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Failure Mail",
+  "domain": "retailmenot.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "service@intI.paypaI.co",
+  "domain": "inti.paypai.co-notif.aktivity.preview.mail.live.bussines",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Prime Notification",
+  "domain": "a7.waraxe5.biz.id",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey Notification",
+  "domain": "al-mousa-sa.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "khaled276",
+  "domain": "pharm.bsu.edu.eg",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Security",
+  "domain": "cumulativeventures.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Alibaba trade Centre",
+  "domain": "kbss.sk",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Prime Notification",
+  "domain": "a24.ironman1.biz.id",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Administrator",
+  "domain": "admin.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Admin",
+  "domain": "synergymedialtd.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "IT DEPT.",
+  "domain": "brandmeadv.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "IT SUPPORT",
+  "domain": "email.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "NFCU",
+  "domain": "semo.edu",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Automatic - Email",
+  "domain": "service-appleid.international",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Bed Bath & Beyond Customer Support",
+  "domain": "krogersurvey.today",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Info",
+  "domain": "amsports.it",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "support reliantspraysystems.com",
+  "domain": "reliantspraysystems.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Systems Administrator",
+  "domain": "sernanp.gob.pe",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "PayPal",
+  "domain": "yahoo-inc.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Prime Notification",
+  "domain": "reworkgreats9.kncparty.or.ke",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "U.S. Bank",
+  "domain": "monitor.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "8047, Speedy",
+  "domain": "belroncanada.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "abdullahis@hotmail.com",
+  "domain": "mail.ru",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Prime Team",
+  "domain": "servit-0991.mailsmarketing.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Support Team",
+  "domain": "inc.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Admin",
+  "domain": "mfm.net.pk",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "cPanel E-mail Administrator",
+  "domain": "onlineaviso.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "\uff1cPayPay\u9280\u884c\uff1e",
+  "domain": "srqxcjd.cn",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "jose Inc",
+  "domain": "cnchroma.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Your Enjoin #5698722",
+  "domain": "gmail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Support",
+  "domain": "intl.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "usaaa.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Apple",
+  "domain": "safeo.fr",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Management team",
+  "domain": "linksmba.com.my",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "CPanel Alerts.",
+  "domain": "telia.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "customer relation",
+  "domain": "goemt.org.br",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Administrator",
+  "domain": "admin.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "EMAIL SERVICE",
+  "domain": "rstc.co.ir",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Internal Revenue Service",
+  "domain": "irs.gov",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Wells Fa\u0155go",
+  "domain": "t-online.de",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DHL EXPRESS",
+  "domain": "blueain.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Administrator",
+  "domain": "ashleyindonesia.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "E-Mail Administrator",
+  "domain": "el-nacional.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "jbonar0802",
+  "domain": "mscc.edu",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Delivary Subsystem",
+  "domain": "mailserver.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Netflix",
+  "domain": "vhost134.aamranetworks.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Services",
+  "domain": "accountupdate.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "24/7 Customer Care",
+  "domain": "80eloa543qyui62w.ga",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "ServicePayPal",
+  "domain": "goeuro.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "NUR AZURA BT ZAKARIA",
+  "domain": "arb.com.my",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Notificados.com",
+  "domain": "notificados.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Web Admin",
+  "domain": "hn.vnn.vn",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Amazon",
+  "domain": "eircom.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Congratulations UPS Customer!",
+  "domain": "3gg6260q66z.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "yorku.ca",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "contentcreationnepal.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Accounting",
+  "domain": "qoalsearchers.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey HelpDesk",
+  "domain": "mt10.com.br",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "AVAST",
+  "domain": "t-online.de",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "M&T Alerts",
+  "domain": "94loveyou.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Administrator",
+  "domain": "evice.co.in",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "eChase Services\u00ae",
+  "domain": "rundmc.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Notification",
+  "domain": "customerservice.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Info",
+  "domain": "horizonhomecarellc.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Rabobank",
+  "domain": "rabobank.wytskepostma.nl",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Bank of America Alerts",
+  "domain": "telia.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Emails Update",
+  "domain": "pronatura.bydgoszcz.pl",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Admin",
+  "domain": "mxtoolbox.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Kate",
+  "domain": "galizx.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Help Center",
+  "domain": "pokecollect.fr",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Cpanel Client Alerts..",
+  "domain": "mwt.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Support",
+  "domain": "emiratesbd.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "HM Revenue & Customs",
+  "domain": "specialistfinance.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "WeTransfer",
+  "domain": "britefamilydental.com.au",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Postmaster",
+  "domain": "mail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "HELVEY Adam L * DAS",
+  "domain": "oregon.gov",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Administrator",
+  "domain": "ywcaofstpaul.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Dropbox",
+  "domain": "test.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Service",
+  "domain": "hanmail.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Isaacs : Mindy",
+  "domain": "paps.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "AppleID",
+  "domain": "mail.applemail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "service@paypal",
+  "domain": "pp.accounts.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DROPBOX",
+  "domain": "dropbox.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "EMAIL ADMINISTRATOR",
+  "domain": "chowking.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Standard Bank",
+  "domain": "ged.ro",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "NETFLIX",
+  "domain": "blubberbee.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Delivery System",
+  "domain": "apsfl.co.in",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Info",
+  "domain": "paysandu.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "NETlFL\u0406X",
+  "domain": "rnatlika-deliy.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "HR Dept",
+  "domain": "surnise-sh.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Alert",
+  "domain": "screendrive.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "ACCOUNT SERVICE",
+  "domain": "mvlhotel.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "American Express",
+  "domain": "win.dtu.dk",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Administrator",
+  "domain": "vmholdins.cc",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "service.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "OLIVIER SERY",
+  "domain": "education.gouv.fr",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA.Web.Services",
+  "domain": "ntt.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "E-Mail Support",
+  "domain": "cargoforceinc.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "supports@paypal.be",
+  "domain": "imperialhonda.com.br",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "eChase.Services\u00ae",
+  "domain": "bsli.com.my",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Accounts Payable Team",
+  "domain": "ak.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Account Payable",
+  "domain": "zhuoyetex.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "PayPal.com",
+  "domain": "outlook.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Capital One 360",
+  "domain": "capitalone.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "win1332@hotmail.com",
+  "domain": "hotmail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Support",
+  "domain": "arabian-dev.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Chase",
+  "domain": "customer-support.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "FedEx Team",
+  "domain": "eragnarok.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Customer Service",
+  "domain": "hubelo.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Security",
+  "domain": "touchofoils.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA / Quick Alert",
+  "domain": "u_aa.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "info advantageapartments.com",
+  "domain": "advantageapartments.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Chase 0nline",
+  "domain": "t-online.de",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "WeTransfer",
+  "domain": "freflainte.world",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "W\u0435llsf\u0430rgo B\u0430nk Review... (via Google Drive)",
+  "domain": "google.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Bank of America",
+  "domain": "akwm.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "POST MASTER",
+  "domain": "postmaster.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "csecuritycentre.usaalert.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA-Customer Service",
+  "domain": "rit.edu",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "WeIIsf\u0430rgo B\u0430nk Help A... (via Google Drive)",
+  "domain": "google.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Admin Center",
+  "domain": "kalbefarma.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "RTT",
+  "domain": "aospterni.it",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DHL",
+  "domain": "p2.lt",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DocuSign",
+  "domain": "bitshop.tk",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "CHASE BANK",
+  "domain": "ed.gov",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Dhl Cargo Service",
+  "domain": "suddenlink.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Domain IT Support",
+  "domain": "contifibre.cc",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "WebAdminSector",
+  "domain": "el-nacional.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Delivery Message",
+  "domain": "johnslavin.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "PayPal Support",
+  "domain": "service.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail ADmin",
+  "domain": "itechdevices.co",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Paypal Inc.",
+  "domain": "support.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "IT Report",
+  "domain": "zentralelectric.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "cPanel E-mail Administrator",
+  "domain": "gestao.robsonhost.com.br",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Optus-Service Support",
+  "domain": "optusnet.com.au",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "System Administrator",
+  "domain": "hioly.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Webmail Support",
+  "domain": "sujatashahh.nazwa.pl",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "admin",
+  "domain": "bgindustry.shop",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "usaa.customersecurity.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Netflix",
+  "domain": "c-dedie.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Paypal",
+  "domain": "service.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "jose",
+  "domain": "wellpointhomecare.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Administrator",
+  "domain": "mailserver.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Help Center",
+  "domain": "mydomain.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Security Team email",
+  "domain": "efox-shop.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Department Activity_Monkey",
+  "domain": "zerounit.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Chase Online",
+  "domain": "dealer.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Apple",
+  "domain": "palmwineromania.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Support i-Tunes",
+  "domain": "yahoo.ie",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Administrator",
+  "domain": "internationalin.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Binance",
+  "domain": "hale.itsahappyclient.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "WeTransfer",
+  "domain": "islam-zwart.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "WeTransfer",
+  "domain": "slimexo.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Apple Store",
+  "domain": "kontlo-mailservs.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Information",
+  "domain": "alvmedia.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Server System",
+  "domain": "migenetika.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "\u0106itize\u0144s \" Ba\u0144k",
+  "domain": "t-online.de",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "MAIL CLIENT",
+  "domain": "acculex.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "PayPal Service",
+  "domain": "newsletter.com.au",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "PayPal@support.com",
+  "domain": "support.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "I.T Helpdesk",
+  "domain": "aimsshop.com.np",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "noreply",
+  "domain": "ims.vast.ac.vn",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "eChase Customer\u00ae",
+  "domain": "bsli.com.my",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Server",
+  "domain": "staygold.com.hk",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey Team",
+  "domain": "mhra.gov.uk",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "WeTransfer",
+  "domain": "giardinoperfetto.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Admin",
+  "domain": "yandex.ru",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Help Center",
+  "domain": "coeintsbase.me",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Webmail Admin",
+  "domain": "sofiakimolos.gr",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA.Web.Services",
+  "domain": "westbrooklawfirm.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Wellsfargo Update",
+  "domain": "goliat.eik.time.hu",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA Web Service",
+  "domain": "usaaservice.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "American Express",
+  "domain": "hmdnsgroup.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Aaron R. Connor - connorar",
+  "domain": "clarkson.edu",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey HR Dept. <Monkey Benefit Scheme>",
+  "domain": "gullivair.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "IT'S HELPDESK",
+  "domain": "web.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "VIEWCARD",
+  "domain": "v9527.cn",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "RingCentral",
+  "domain": "well-beingalliance.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Office 365",
+  "domain": "server.it",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Amazon.co.jp",
+  "domain": "lptaoyou.cn",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Exporters.SG.",
+  "domain": "el-nacional.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DHL Express",
+  "domain": "intl-dhl.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Help Center  Netflix  5/26/2022 9:40:13 PM",
+  "domain": "volvocarsmataro.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "IT HelpDesk",
+  "domain": "sani.lat",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Support",
+  "domain": "int-app.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "@Paypal Service",
+  "domain": "ebay.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "OpenSea Support Team",
+  "domain": "sfr.fr",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Chase B\u0430nk BusinessAcc... (via Google Drive)",
+  "domain": "google.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Navy Federal Credit Union",
+  "domain": "sccu4u.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Team (C) 2017",
+  "domain": "indiaretailnews.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Postmaster < check@mailserver.com>",
+  "domain": "chioscobaraipini.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Pending Messages Notification",
+  "domain": "rosasdodesertoespeciais.com.br",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "IT. Helpdesk",
+  "domain": "kke.biglobe.ne.jp",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Support",
+  "domain": "pc-pc.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "E-mail Admin Service",
+  "domain": "mail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Administrator",
+  "domain": "emailupdate.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Alibaba Trade Center",
+  "domain": "noreply.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "HR",
+  "domain": "onpointeriskanalyzer.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "MAIL-TEAM",
+  "domain": "du.edu",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Navy Federal Credit Union",
+  "domain": "navyfederal.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Service Account",
+  "domain": "fajarbenua.co.id",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail administrator",
+  "domain": "denimkumas.com.tr",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Sharefile.net",
+  "domain": "virtuity.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Service",
+  "domain": "server.cc",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "ITAU",
+  "domain": "vaqexokz.shop",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "KEVIN ESTEBAN RODRIGUEZ G\ufffdIJO",
+  "domain": "sp148.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Paypal",
+  "domain": "e.paypal.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "HR",
+  "domain": "waventuress-ng.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Navy.Federal",
+  "domain": "mit.edu",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Chase B\u0430nk Notificatio... (via Google Drive)",
+  "domain": "google.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "HR",
+  "domain": "finearts-il.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "WETRANSFER",
+  "domain": "chengai.online",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Customer Support\u00ae",
+  "domain": "azeeenbarbie.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Administrator",
+  "domain": "feedbackservice.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Netflix",
+  "domain": "account.netflix.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "HSBC Bank",
+  "domain": "hsbc.com.cn",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DHL Express",
+  "domain": "dhl.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Account Service",
+  "domain": "inc.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Webmail Administrator",
+  "domain": "mailhostbox.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "IT REPORTS",
+  "domain": "mail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Account Service",
+  "domain": "ebitlogix.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Prime Notification",
+  "domain": "c53.teal-consulting.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "E-mail Administrator",
+  "domain": "kiara9.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "\u0392ank o\u03dd \u0391merica",
+  "domain": "cox.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey CPanel Support",
+  "domain": "magnesium-fertillzer.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Help Center",
+  "domain": "vccedge.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "kent.edu",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Citi Bank",
+  "domain": "payment.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Dhl_Express",
+  "domain": "web.de",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Customer Care",
+  "domain": "noreply.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "eAlert M&T Bank",
+  "domain": "1.stoporgo.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "AmericanExpress Customer Center",
+  "domain": "kwikom.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "service",
+  "domain": "gnosoft.com.co",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Wells Fargo Online Banking",
+  "domain": "notify.wellsfargo.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "serviciodeseguridad@davivienda.com",
+  "domain": "gnvexpress.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey Administrator",
+  "domain": "bit.com.do",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "access.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "chelsea.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "GeekBilling-TEAM-901",
+  "domain": "dru.ac.th",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "valin.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "home.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "SF\u53d1\u7968 1",
+  "domain": "po2.synapse.ne.jp",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Direct Pay",
+  "domain": "officialpayments.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "LinkedIn\u5546\u4e1a",
+  "domain": "naveco.com.cn",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Alert",
+  "domain": "justdial.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Noah#283Ref132@absa.co.za",
+  "domain": "absa.co.za",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Express delivery",
+  "domain": "whoochieenterprise.eu",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "@OpenSea_Offer",
+  "domain": "prodesert.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "American Express",
+  "domain": "eizem.co.id",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "HostedMail Support",
+  "domain": "urbanwritingpros.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "W\u0435llsF\u0430rg\u043e B\u0430nk Verifi... (via Google Drive)",
+  "domain": "google.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "U\u0420\u0405",
+  "domain": "kartenabrechnunganmeldung.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "W\u0435llsF\u0430rg\u043e B\u0430nk Review... (via Google Drive)",
+  "domain": "google.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "PayPal",
+  "domain": "webserver4.srv.vs4you.de",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DocuSign",
+  "domain": "xpressparcel.in",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail server",
+  "domain": "aripet.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Dhl service",
+  "domain": "t-online.de",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Admin",
+  "domain": "workspace.de",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Aviso Telecom 532",
+  "domain": "factura.personal.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Support",
+  "domain": "cox.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "American Express",
+  "domain": "atw.ne.jp",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Support-Inc",
+  "domain": "rafalrenovation.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Amazon.co.jp",
+  "domain": "cmdsxjy.cn",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "imail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Account Update",
+  "domain": "biz-feature.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Navy Federal Credit Union",
+  "domain": "fed.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "noreplay@intl.paypal.com",
+  "domain": "mailbox.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Help Center",
+  "domain": "atanahaeventcenter.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "CustomerOne\u00ae",
+  "domain": "snapgirls.tv",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey Roundcube_CPanel Server",
+  "domain": "dpp.gob.ar",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Alert",
+  "domain": "caebacau.ro",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Team",
+  "domain": "dilez.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Peacock Membership",
+  "domain": "medicinalgardenkit.za.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "ACTION REQUIRED",
+  "domain": "wipiro.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Support Team",
+  "domain": "support.ua",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Notification suspension",
+  "domain": "tele.fi",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Service",
+  "domain": "yescoindia.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "onlinesecure@capitalone360.com",
+  "domain": "capitalone360.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Absa Cheque Account",
+  "domain": "absa.co.za",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Webmail Administrator - Support Monkey PortalNotification",
+  "domain": "betaproccesos.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Human Resources - Industrial Relation & Occupational Safety and Health",
+  "domain": "aon.at",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "SANTANDER BANK MANAGER",
+  "domain": "tn.ac.th",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "ADP Payroll Services",
+  "domain": "uni-duisburg-essen.de",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "eCustom Patricia\u00ae",
+  "domain": "shoretechservice.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "IT ADMIN",
+  "domain": "it-admin.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "IT Helpdesk",
+  "domain": "lavillahospitality.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Customer Apple",
+  "domain": "hkbn.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "cPanel Email Admin",
+  "domain": "02fvvcz3.fail",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Deamon",
+  "domain": "muianhost.pw",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Account Verification",
+  "domain": "emailservices.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Service Provider",
+  "domain": "equatorenergypinoy.com.ph",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "HR Department",
+  "domain": "gmail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "supervisor@alreaaiaa.net",
+  "domain": "alreaaiaa.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "ApplelD",
+  "domain": "email-info-noreply.smartwatch.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DHL express",
+  "domain": "comcast.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Am\udb40\udd02\udb40\udd02az\udb40\udd02 on\udb40\udd02\udb40\udd02 Pr \udb40\udd02i\udb40\udd02me",
+  "domain": "realestate-digital.marocinvestigation.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Sales Team",
+  "domain": "applawsuae.it.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "PayPal",
+  "domain": "account.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "IT Admin Desk",
+  "domain": "redcross.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Sales_NetfIlx",
+  "domain": "sirui-direct.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Admin",
+  "domain": "accountadministrator.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "secure@centersecure.cam",
+  "domain": "centersecure.cam",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey - Welfare/H.R. Team-f6f591880acbc49904fd85b90978181b",
+  "domain": "aradacoss.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "HR Department",
+  "domain": "al-beker.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "CHASE ONLINE",
+  "domain": "chase.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Notification Fax_Report Center",
+  "domain": "asiatldes.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "eCustom Felicia\u00ae",
+  "domain": "mrclassic.com.ec",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Administrator",
+  "domain": "delivery.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DHL Express",
+  "domain": "regio-aviasi.co.id",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DHL Express",
+  "domain": "mgc1990.com.sg",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Pay.service",
+  "domain": "localhost.photogalerie.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "HSBC Bank (Hong Kong)",
+  "domain": "angel-kai.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "SunTrust.Online.",
+  "domain": "fuse.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey Accounts",
+  "domain": "lifesolitude.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Wellsf\u0430rg\u043e B\u0430nk Connec... (via Google Drive)",
+  "domain": "google.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DHL Express",
+  "domain": "automailmarketingworld.fun",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "AP Pinnacle Inc",
+  "domain": "fengwende.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Navy Federal Credit Union",
+  "domain": "asu.edu",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "\u0421\u043einb\u0430s\u0435 AccessID-99901 (via Google Drive)",
+  "domain": "google.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Roundcube",
+  "domain": "email-servers.ink",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "IT-SUPPORT",
+  "domain": "ksr-group.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "\ud83d\uded1no reply \u2122",
+  "domain": "jasasedotwcklaten.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "MAIL NOTIFICATION",
+  "domain": "i-titan.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Website Admin",
+  "domain": "timalls.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Postmaster",
+  "domain": "postmater.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "IT| Supports",
+  "domain": "verification-report-center.ga",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Post Master",
+  "domain": "sq-bd.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "MICROSOFT CORPORATION",
+  "domain": "talktalk.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Capital One 360",
+  "domain": "approject.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Administrator",
+  "domain": "vinumac.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Emma",
+  "domain": "askgigflick.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "E-mail Management Team",
+  "domain": "webmail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Tracking-Update",
+  "domain": "contact.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey Via Messenger:2024-07-26 15:24:pm",
+  "domain": "japantax-freeshop.jp",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Support",
+  "domain": "support.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "uusaa.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "MAIL SERVER",
+  "domain": "apsfl.co.in",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Wells Fargo Online",
+  "domain": "icondesignbd.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Membership Services",
+  "domain": "campaigntest.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "lTunes Account",
+  "domain": "livesupportaccount.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mailbox Service",
+  "domain": "macrolinkexpress.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Admin",
+  "domain": "dmgchemical.vn",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "New Fax Alert",
+  "domain": "lmecentral.com.au",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "PSECU",
+  "domain": "email.psecu.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "cPanel E-mail Administrator",
+  "domain": "addpac.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "American Express",
+  "domain": "ufl.edu",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "E-mail Postmaster",
+  "domain": "casdb.ro",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "MARIA FERNANDA GIRON URUE\ufffdA",
+  "domain": "sp148.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "ADMIN SUPPORT",
+  "domain": "i-titan.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "vnn.vn",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "C\u200bh\u200ba\u200br\u200bl\u200bes S\u200dchwa\u200bb &\u200d Co\u200b.\u200b",
+  "domain": "news-freak.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Accounts Department",
+  "domain": "issas.ac.cn",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "ONE DRIVE",
+  "domain": "email.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "ID EMAIL",
+  "domain": "e-sting.live",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey.via Messenger 07/21/2024 08:38:39 pm",
+  "domain": "lotusbali.co.jp",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Technical Team",
+  "domain": "renoarearealestate.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "E-Mail-Adminstrator-Services.Update.web..communication.Centre. Inc.Service.Secured. Update.Org.Inc-Inc.com",
+  "domain": "creatingpower.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "PayPal Inc.",
+  "domain": "membercare.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Web Admin",
+  "domain": "stek.pl.ua",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Customer Service",
+  "domain": "ulearntoday.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "LinkedIn",
+  "domain": "wetransfer.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Alibaba. com Sevrice Team",
+  "domain": "staging.designinternal.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DocuSign",
+  "domain": "plusleimong.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DHL Express",
+  "domain": "seznam.cz",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DEWA",
+  "domain": "enroutel.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "vm.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mails Service Inc",
+  "domain": "moto-albania.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "WEBMAIL ADMIN",
+  "domain": "mailservices.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "NetfIix",
+  "domain": "netfiix.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "ram.co.za",
+  "domain": "ram.co.za.popii.co.kr",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "American Express",
+  "domain": "aexpmil.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Spotify",
+  "domain": "spotify.hu",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Admin",
+  "domain": "notion.net.in",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "W\u0435llsf\u0430rgo B\u0430nk Online... (via Google Drive)",
+  "domain": "google.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "AFIP Revisiones Pendientes 459",
+  "domain": "afip.gob.ar",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DHL Express",
+  "domain": "glommn.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mailbox Security",
+  "domain": "ykpaoschool.cn",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Help Center",
+  "domain": "footballnetwork.com.au",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "NeIfl\u00edx",
+  "domain": "microbait.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "jasperegypt.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "CA Post",
+  "domain": "eu.hosting-webspace.io",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "MetaMask",
+  "domain": "sofamekar.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Chase Online",
+  "domain": "aquiss.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Server Alert",
+  "domain": "mailserver.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Administrator Team",
+  "domain": "guobad.pw",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Security Team",
+  "domain": "email-security.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Admin",
+  "domain": "caterpillarkids.in",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Apple Info Validation Data",
+  "domain": "approved-inf.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "epri.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Support Team\u00a9.",
+  "domain": "kindchars.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Webmail Service",
+  "domain": "worldmarketcorp.us",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "matsu.alaska.edu",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "HM & Customs",
+  "domain": "satkarfincorp.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Help Center",
+  "domain": "mirtrik.by",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "EMAIL SUSPENDED",
+  "domain": "gfbonline.ml",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Net-flix. Team",
+  "domain": "net.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "E-mail Admin",
+  "domain": "server.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey cPan\ud835\ude5al",
+  "domain": "s25.xrea.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Administrator",
+  "domain": "unknown.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Prime \u00ae",
+  "domain": "t.mk",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Administrator",
+  "domain": "merchminer.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "24H To Deactivate",
+  "domain": "eksportfinans.no",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Departamento de Facturaci\u00f3n",
+  "domain": "zkgvdgsp.webmaillservicio.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "service@paypal.com",
+  "domain": "kernsheriff.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Administradores de correo electr\u00f3nico",
+  "domain": "one.th",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Customer Service",
+  "domain": "lotoftees.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Server",
+  "domain": "sodtiecc.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "MICRO SOFT",
+  "domain": "live.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Webmail Care Team",
+  "domain": "yahoo.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Departement Service",
+  "domain": "gmail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "AppleID",
+  "domain": "mail.applecommunication.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "usm.edu",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "IT",
+  "domain": "minimanager.aetrcontrol.eu",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Bank Of America",
+  "domain": "kyla.fi",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "IT~Support",
+  "domain": "medicalpiste.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Help Center",
+  "domain": "qrmenu.cl",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "support",
+  "domain": "resolutions-actives.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Security Alert",
+  "domain": "hebei-packaging.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Administrator",
+  "domain": "webadmin.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Server Notification",
+  "domain": "ziranceylan.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Apple.com",
+  "domain": "netorgft4491929.mssend.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "postmaster_server-115",
+  "domain": "mail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "PayPal",
+  "domain": "2co.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Administrator",
+  "domain": "vietiso.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Customer service",
+  "domain": "trevonilaxentar.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "cPanel Support",
+  "domain": "swiftactivation.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Server Admin",
+  "domain": "charter.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey Mess\u0251g\u0275 Cent\u0275r",
+  "domain": "s4.hostup.gr",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Administator",
+  "domain": "katekarkg.nazwa.pl",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Facebook",
+  "domain": "sim.simeon.com.br",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Vanguard",
+  "domain": "sunseteveningsafari.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "RingCentral",
+  "domain": "legalart-centre.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Admin",
+  "domain": "iammarine.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "UBA PLC",
+  "domain": "yahoo.co.uk",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "HR Department",
+  "domain": "ninestarslntl.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey",
+  "domain": "secu-owacenterauthen-us.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "e-Mail Security",
+  "domain": "lemontengineering.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Amazon.com",
+  "domain": "amazon.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "ADT | Lider Mundial en Seguridad",
+  "domain": "e-adt.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Apple",
+  "domain": "kyowam.co.jp",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Current Account Statements",
+  "domain": "nedbank.co.za",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "PayPal",
+  "domain": "kplusinternational.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Human Resource Team",
+  "domain": "4barges.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Support",
+  "domain": "cn-email.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "AppleID",
+  "domain": "e.apple.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "noreplay@intl.paypal.com",
+  "domain": "resolution-supports.info",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "eChase Assistance\u00ae",
+  "domain": "iprotech.pt",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Account lTunes",
+  "domain": "devignlab.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "nyu.edu",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Admin",
+  "domain": "verifyid.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Webmail Service Support",
+  "domain": "varsteel.info",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Postmaster",
+  "domain": "account.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Administrator",
+  "domain": "aospine.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Administrator",
+  "domain": "idandwt.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "sa4u.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "NeftIix",
+  "domain": "hydeparkdeli.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "e-payment.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Chase Online",
+  "domain": "bt.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Support",
+  "domain": "multtiply.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Hr",
+  "domain": "lillypillycreations.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Wells Fargo Online \u00ae",
+  "domain": "mi-homes.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Box",
+  "domain": "greenrescue.tech",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Administrator",
+  "domain": "server.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey | Microsoft Teams",
+  "domain": "europefoodrecipes.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "eChase Center",
+  "domain": "everythingessential.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "postmaster",
+  "domain": "service.alibaba.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "E-mail Admin",
+  "domain": "webmaster.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "@Store.",
+  "domain": "lakeheadschools.ca",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Admin Security",
+  "domain": "account.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Roundcube / Horde Server",
+  "domain": "rgs.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Postmaster",
+  "domain": "rcentral509.webserversystems.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "The New York Times - URGENT",
+  "domain": "lsminsurance.ca",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Report Admin",
+  "domain": "flyglobalavaition.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Usaa",
+  "domain": "noner.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "secure@ever-tech.store",
+  "domain": "ever-tech.store",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA ..",
+  "domain": "usa.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Bank of America",
+  "domain": "zibtou.info",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Wells Fargo Online",
+  "domain": "gulumsekocaeli.com.tr",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "EMAIL ADMINISTRATOR",
+  "domain": "emailserver.domain.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Admin",
+  "domain": "atlants.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey IT_HelpDesk-Support",
+  "domain": "mawglf.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Bank of America. Online Alerts.",
+  "domain": "mwt.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Help Center",
+  "domain": "mcynr.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Support",
+  "domain": "care-center.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Netflix.",
+  "domain": "v0.meant4.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mailbox Administrator",
+  "domain": "wodoly.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "CapitalOne360",
+  "domain": "deutschland.de",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "\u0412\u0430nk \u043ef \u0410m\u0435ric\u0430 Suppor... (via Google Drive)",
+  "domain": "google.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Support",
+  "domain": "yul-tima.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Service Billing Team",
+  "domain": "morefreephone.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Accs Payable AED9218",
+  "domain": "cefilni.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "OneDrive",
+  "domain": "sovetnikpk.ru",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Chase Online",
+  "domain": "btconnect.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "\u00dcgyf\u00e9lszolg\u00e1lat K\u00f6zpont",
+  "domain": "updatewokr.freshworksmail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Account Payable",
+  "domain": "portbrowning.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Absa Bank",
+  "domain": "munimacul.cl",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey Mailserver \u2122\u00ae",
+  "domain": "clientconfigportal.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Delivery System",
+  "domain": "server.mra-sb.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email-Host Security Service",
+  "domain": "gail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "secure@intI-Iimited.com",
+  "domain": "sussess-paymentinfo.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Webmail Administrator - Support Monkey PortalNotification",
+  "domain": "watersbirdwtc.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Help Center",
+  "domain": "em872.ramnet.co.za",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "\u03a1\u0430\u0443\u03a1\u0430l Inc.",
+  "domain": "management-support-center.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey - Account Manager",
+  "domain": "byd.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Webmail",
+  "domain": "domainserver.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Wells Fargo Online",
+  "domain": "email.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Service Paypal",
+  "domain": "activity-secured.info",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "NOREPLY",
+  "domain": "adaluxuryempire.me",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "lTunes Support",
+  "domain": "ltunes.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Accounts Payable",
+  "domain": "candourtankers.ae",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Server Report",
+  "domain": "notifications.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Chase",
+  "domain": "securesuite.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "jose",
+  "domain": "cohnreznick.co",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Ch\u0430se Bank Validation (via Google Drive)",
+  "domain": "google.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Support",
+  "domain": "smokecartel.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "eCustom Darlene\u00ae",
+  "domain": "thanhthaonest.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "i.AppStore  lD",
+  "domain": "local.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Webmail Administrator",
+  "domain": "wodoly.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Admin",
+  "domain": "nanoxan.com.my",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey Support",
+  "domain": "sewbeeitembroidery.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "SSA-Admin",
+  "domain": "mailsprovidor.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Chase Bank Alert",
+  "domain": "estarr.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA.Web.Services",
+  "domain": "logicarga.com.br",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "CHASE ONLINE SUPPORT",
+  "domain": "help-servicees.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Apple Inc.",
+  "domain": "support.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Bank of America",
+  "domain": "niper.ac.in",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "ITHelpdeskDl7rD",
+  "domain": "otelco.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Support Paypal",
+  "domain": "gmail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Prime Notification",
+  "domain": "recov8.chacaradosossego.com.br",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Webmail Administrator - Support Monkey PortalNotification",
+  "domain": "arkenbm.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Admin",
+  "domain": "butlertownship.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "_NoReply",
+  "domain": "iati.ir",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Team",
+  "domain": "hrcigw.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey Support",
+  "domain": "perfectgoc.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "msg.acsalaska.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "\u260eMonkey e-Call",
+  "domain": "hattori-hamono.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Turbo Service",
+  "domain": "t-online.de",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "SECURITY ALERT",
+  "domain": "dip",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Accounts Payable",
+  "domain": "icionvend.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "USAA",
+  "domain": "vt.edu",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "noreply@pharrnazoneco.com",
+  "domain": "pharrnazoneco.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Icloud",
+  "domain": "icloud.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Administror",
+  "domain": "internationalin.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Chase Card Services",
+  "domain": "alertsp.chase.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Administrator",
+  "domain": "hostmail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey Support Notification",
+  "domain": "creditloiuse.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "American Express",
+  "domain": "usxchange.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Service",
+  "domain": "sketchstwenty3.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mailbox-Support Team",
+  "domain": "noreply.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Help Center",
+  "domain": "bmiinstitute.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Nedbank Credit Card monthly eStatement",
+  "domain": "nedbankestatements.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey Mail Notification",
+  "domain": "profilwerkstatt.de",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "HSBC Online Banking",
+  "domain": "us.hsbc.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Service Team",
+  "domain": "gmail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "SharePoint",
+  "domain": "allstreamslive24.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DOCUSIGN",
+  "domain": "inshieldnt.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DOMAIN SERVER",
+  "domain": "wanadoo.fr",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Netflix",
+  "domain": "chekin.ch",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DHL TEAM",
+  "domain": "customercare.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "MAIL TEAM",
+  "domain": "usqualitytransport.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Ch\u0430se \u0412\u0430nk Regain-Acce... (via Google Drive)",
+  "domain": "google.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Support",
+  "domain": "tekcivil.co.kr",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Notice",
+  "domain": "jmcpavi.com.br",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Support Center",
+  "domain": "kayzerinternet.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Accounts Department",
+  "domain": "grocerymanila.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Scotiabank",
+  "domain": "scotiabank.ca",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Admin security team",
+  "domain": "yandex.ru",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "System Administrator",
+  "domain": "gobiernogalapagos.gob.ec",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "iTunes.",
+  "domain": "ail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Service.Apple",
+  "domain": "support.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "WETRANSFER",
+  "domain": "chadass.site",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Help Center",
+  "domain": "em8487.neurodiversenutritionrd.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Discovery Bank",
+  "domain": "server.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "MetaMask Security",
+  "domain": "wallet-support.net",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Service",
+  "domain": "notion.net.in",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey Delivery System 20",
+  "domain": "sv7.wp.xdomain.ne.jp",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Server_ Security",
+  "domain": "goodbyme.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Paypal Inc.",
+  "domain": "sevr.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Account Support Inc",
+  "domain": "noreply",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Support",
+  "domain": "moneyman4business.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "jose",
+  "domain": "bacovvood.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Wellsfargo Bank",
+  "domain": "orcacom.co.nz",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Admin",
+  "domain": "scs-net.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DHL Express 1805| Center",
+  "domain": "allisgoodalways.info",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "nfcu.org",
+  "domain": "jhu.edu",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "System Administrator",
+  "domain": "maloryparkerconstruction.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Administrator",
+  "domain": "e7marketing.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "US-Bank",
+  "domain": "etransfer.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "G00GLE DOC!",
+  "domain": "arbor.edu",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "M\u0435taM\u0430sk",
+  "domain": "2fa.io",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Dear Customer",
+  "domain": "ppid.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "HSBC Bank Service",
+  "domain": "hsbc.com.hk",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "FedEX Express",
+  "domain": "icionvend.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Westpac",
+  "domain": "westpac.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DO075 Staff",
+  "domain": "pahousegop.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "HR Department",
+  "domain": "helismark.cc",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Billing Team",
+  "domain": "nspu.bitrix24.ru",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Prime Notification",
+  "domain": "blogspot07paymentts.visaoimobptu.com.br",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "CustomerOne\u00ae",
+  "domain": "terraventuresmediagroup.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Absa Credit Card Account",
+  "domain": "absa.co.za",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey Self-Service",
+  "domain": "tn869.exchange",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Wetransfer",
+  "domain": "glacierintl.biz",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Support",
+  "domain": "post.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Service.Paypal",
+  "domain": "intl.paypal.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Disney+",
+  "domain": "petloverschat.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "EMAIL SERVICE",
+  "domain": "domain.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Notification",
+  "domain": "522.smxrayon.skin",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "noreply",
+  "domain": "gmail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mailbox Admin",
+  "domain": "remax-taxi-ist.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Suport Team",
+  "domain": "shanbara.co.jp",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DocuSign Service",
+  "domain": "gmail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Team",
+  "domain": "vonholzhuasen.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Discover Customer Service",
+  "domain": "ac3distribution.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "ONE DRIVE",
+  "domain": "mail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Chase",
+  "domain": "mapmyindia.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "No-reply",
+  "domain": "boenoco.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Track & Trace",
+  "domain": "septifix.best",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "\uff1cPayPay\u9280\u884c\uff1e",
+  "domain": "smipomk.cn",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Ventas_Netfl\u00edx",
+  "domain": "mafuluxta.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "CapitalOne Bank",
+  "domain": "bioscan.co.ke",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Am\udb40\udd02\udb40\udd02az\udb40\udd02 on\udb40\udd02\udb40\udd02 Pr \udb40\udd02i\udb40\udd02me",
+  "domain": "shadibook2.e-drimer.pe",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Package Notification",
+  "domain": "selfsufficintbackyard.shop",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "WeIIsF\u0430rgo B\u0430nk Attention (via Google Drive)",
+  "domain": "google.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Account Notifier",
+  "domain": "gator3112.hostgator.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Microsoft Admin Service",
+  "domain": "server.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Online Banking",
+  "domain": "navy_customer.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Accounts",
+  "domain": "sales.co.za",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Server Notification",
+  "domain": "nmfll.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "DocuSign services",
+  "domain": "punchbowlers.us",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Bank of America",
+  "domain": "bankofamericansasjd.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "MonkeyWebmail-ref-#ID=cVFsmvZA1Vh2v53UmRjqcw7aUL6AAAPw2ON8D8oWGJkbEvFdKsTw5tAJagkxKnUB3kHOQTkP2HTbQ7tQ5dvcg525m6DKAEeUxDG0",
+  "domain": "gmail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Aldar Agency Support",
+  "domain": "ntc.net.np",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "EMAIL ADMIN",
+  "domain": "jmtmlocalcouriers.co.uk",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Roudcube E-Mail Hosting",
+  "domain": "riyueguo.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Service.PayPal",
+  "domain": "support.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Navy Federal Credit Union",
+  "domain": "navy.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "EMAIL ADMIN",
+  "domain": "tontransport.ga",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Help Center",
+  "domain": "em8042.wilms-ch.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "W\u0435llsf\u0430rgo B\u0430nk Commer... (via Google Drive)",
+  "domain": "google.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Account Paypal",
+  "domain": "familiasdeschoenstatt.org",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Chase Kathleen\u00ae",
+  "domain": "homesquare-maghribi.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Helpdesk",
+  "domain": "dragon-iec.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "update account",
+  "domain": "outlook.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Webmail Account Team",
+  "domain": "slwilliarnson.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email service",
+  "domain": "cipypolyurethane.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey Admin",
+  "domain": "dohahealthcare.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "eChase Custom\u00ae",
+  "domain": "shipjeannie.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Admin",
+  "domain": "autoaibe.lt",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Notification Team",
+  "domain": "hotmail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Zix Corp",
+  "domain": "scheaferrolls.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "PayPaI Service",
+  "domain": "bullu.lv",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Chase Online",
+  "domain": "wanderingspiders.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "PayPal Support Notification",
+  "domain": "support.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Monkey email team",
+  "domain": "thaiair.co.jp",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "EMAIL CENTER",
+  "domain": "septucoeus.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Postmaster",
+  "domain": "apsfl.co.in",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "American Express Security Team",
+  "domain": "tx.gov",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "\u0421\u043einb\u0430s\u0435 VerificationA... (via Google Drive)",
+  "domain": "google.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Apple Support",
+  "domain": "powercollecte.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Account Administrator",
+  "domain": "wikasa.co.id",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "cPanel",
+  "domain": "cpanel.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "monkey",
+  "domain": "sharefiledrivefoldertransfer.store",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Mail Support",
+  "domain": "gmail.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Email Admin",
+  "domain": "reedmanch.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "Administrator",
+  "domain": "cefilni.com",
+  "kind": "phishing",
+  "count": 1
+ },
+ {
+  "brand": "GreenHome",
+  "domain": "greenhome.com",
+  "kind": "receipt",
+  "count": 1
+ },
+ {
+  "brand": "VibeTech",
+  "domain": "vibetech.com",
+  "kind": "receipt",
+  "count": 1
+ }
+]

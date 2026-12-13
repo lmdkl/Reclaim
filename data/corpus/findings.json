@@ -1,0 +1,282 @@
+[
+  {
+    "email_id": "0485ecc9c0134eb5",
+    "source": "airline",
+    "title": "Skyward Air canceled flight \u2014 refund if you decline rebooking",
+    "amount": 412.6,
+    "deadline": null,
+    "why": "The SFO\u2013JFK flight was canceled and you were moved to Dec. 14. If you do not accept the replacement or alternative compensation and do not travel, seek a refund of the original $412.60 in Manage Trips (K7QXRT). Decide before the replacement departs; no claim deadline stated."
+  },
+  {
+    "email_id": "c8c44d5c10fe422d",
+    "source": "price_protection",
+    "title": "Best Electronics headphones \u2014 conditional price match",
+    "amount": 70,
+    "deadline": "2026-12-17",
+    "why": "Request $70 only if you find the identical model at a qualifying $279.99; provide receipt and listing. Email and receipt differ on purchase date, so verify timing and act early. No qualifying listing was confirmed."
+  },
+  {
+    "email_id": "c2c4a6dd5bf245de",
+    "source": "baggage",
+    "title": "Pacific Coast delayed-bag expenses",
+    "amount": 180,
+    "deadline": "2027-01-08",
+    "why": "Bag arrived three days late; send itemized receipts for eligible essentials and report PC-DB-88124 to verified Baggage Services. $180 is the cap, not a fixed payment."
+  },
+  {
+    "email_id": "b9511f0f1a639d0b",
+    "source": "wages",
+    "title": "Corvid Health approved conference reimbursement",
+    "amount": 389.5,
+    "deadline": "2027-01-10",
+    "why": "Approved but left off payroll. Submit the Reimbursement Payment Request in the employee portal and select the existing report; no new expense report needed."
+  },
+  {
+    "email_id": "9f4a96f66217f73d",
+    "source": "ftc_refunds",
+    "title": "FTC streaming-subscription refund",
+    "amount": 27.4,
+    "deadline": "2027-01-15",
+    "why": "File through ftc.gov/refunds using FTC-SUB-448201; separate from the older cashed FTC check."
+  },
+  {
+    "email_id": "75130b0100277a95",
+    "source": "chargeback",
+    "title": "GadgetHub smart speaker \u2014 possible duplicate charge",
+    "amount": 249.99,
+    "deadline": "2027-01-19",
+    "why": "One shipment and two confirmations do not prove duplicate billing. If two $249.99 charges actually posted, contact GadgetHub Order Support with GH-1120-7741 and GH-1120-7742 by Jan. 19, then contact your card issuer promptly if unresolved."
+  },
+  {
+    "email_id": "978a7746a510edd9",
+    "source": "data_breach",
+    "title": "HealthPoint Clinics data breach settlement",
+    "amount": 75,
+    "deadline": "2027-01-20",
+    "why": "Notice identifies you as a class member. Review eligibility and submit claim HP-30471; payment is not automatic."
+  },
+  {
+    "email_id": "e0c087e1efcaba8b",
+    "source": "cfpb_relief",
+    "title": "CFPB auto-repossession relief payment",
+    "amount": 410,
+    "deadline": "2027-01-30",
+    "why": "Confirm your mailing address through the official Payments to Harmed Consumers page at consumerfinance.gov, reference CPF-2026-1123-0410."
+  },
+  {
+    "email_id": "2487cc24fdb48396",
+    "source": "overdraft",
+    "title": "Bay Federal overdraft settlement \u2014 automatic payment",
+    "amount": 35,
+    "deadline": null,
+    "why": "No claim needed; payment is automatic on the method on file. Jan. 31, 2027 is only the deadline to change the payment method, using BF-55190."
+  },
+  {
+    "email_id": "f54210545c5a76b2",
+    "source": "securities",
+    "title": "Nimbus Data securities settlement",
+    "amount": 142.8,
+    "deadline": "2027-02-10",
+    "why": "2024 stock purchase records suggest eligibility. File or postmark Proof of Claim with brokerage statements or trade confirmations. Amount is estimated and subject to court approval and allocation."
+  },
+  {
+    "email_id": "82594aa58ea1f178",
+    "source": "data_breach",
+    "title": "MegaTel data breach settlement",
+    "amount": 125,
+    "deadline": "2027-02-15",
+    "why": "Submit MT-88213 and choose up to $125 cash or credit monitoring; cash maximum is not guaranteed."
+  },
+  {
+    "email_id": "01e7fd3ab93cab54",
+    "source": "class_actions",
+    "title": "FitBand battery settlement",
+    "amount": 45,
+    "deadline": "2027-02-20",
+    "why": "Records show a 2023 tracker purchase. Submit FB-22904; notice is not a filed or approved claim."
+  },
+  {
+    "email_id": "26ddd5e321c2b4a3",
+    "source": "tcpa",
+    "title": "Solar Calls TCPA settlement",
+    "amount": 90,
+    "deadline": "2027-02-28",
+    "why": "If you received covered prerecorded solar calls, file with the number that received them; up to $90 subject to review."
+  },
+  {
+    "email_id": "1cd0732b39945225",
+    "source": "antitrust",
+    "title": "Egg price-fixing settlement",
+    "amount": 18.5,
+    "deadline": "2027-03-01",
+    "why": "File if you made qualifying indirect egg purchases through a retailer in 2019\u20132024. No receipts required; payout is estimated."
+  },
+  {
+    "email_id": "9f6c847a42682014",
+    "source": "class_actions",
+    "title": "StreamPlus ticket service fee settlement",
+    "amount": 22.75,
+    "deadline": "2027-03-10",
+    "why": "Records indicate 2024 concert ticket purchases. Check eligibility and file; enrollment is not automatic."
+  },
+  {
+    "email_id": "e5bab4f262bfada0",
+    "source": "state_ag",
+    "title": "California Attorney General college restitution",
+    "amount": 260,
+    "deadline": "2027-03-15",
+    "why": "The notice says you qualify based on 2016 enrollment. Use oag.ca.gov to contact the office and file with REST-2026-0823-0417."
+  },
+  {
+    "email_id": "614c54b59107a07b",
+    "source": "privacy",
+    "title": "Illinois photo-tagging biometric privacy settlement",
+    "amount": 310,
+    "deadline": "2027-03-31",
+    "why": "File with BIPA-7731 if you used the photo-tagging feature while living in Illinois. Payment is estimated."
+  },
+  {
+    "email_id": "c0abb36d0d40e516",
+    "source": "sec_fair_funds",
+    "title": "SEC Fair Fund brokerage fee distribution",
+    "amount": 63.25,
+    "deadline": "2027-04-01",
+    "why": "Administrator says your brokerage account qualifies. Verify the administrator independently and confirm payment details with FF-20261002."
+  },
+  {
+    "email_id": "288e83e867bcb98e",
+    "source": "tax_credits",
+    "title": "Unclaimed 2023 American Opportunity Tax Credit",
+    "amount": 1000,
+    "deadline": "2027-04-15",
+    "why": "Up to $1,000 refundable, not an estimate. Check Form 1098-T and eligible tuition net of tax-free assistance; amend with Form 1040-X if eligible. April 15 is the general deadline per notice for a timely original return without extension; verify based on filing history."
+  },
+  {
+    "email_id": "fda035f4c02a47d3",
+    "source": "foreclosure_surplus",
+    "title": "Cook County tax-sale surplus \u2014 estate or heir claim",
+    "amount": 4300,
+    "deadline": "2027-05-01",
+    "why": "$4,300 is the total surplus on your late aunt's formerly co-owned property, not your verified share. Contact the treasurer with SF-2026-0704-4300 to verify heir or estate representative eligibility and required documents."
+  },
+  {
+    "email_id": "ed3cd22ec93887c2",
+    "source": "life_insurance",
+    "title": "Life insurance policy naming you as beneficiary",
+    "amount": 15000,
+    "deadline": null,
+    "why": "NAIC matched a policy after your aunt's death. The insurer reported a $15,000 policy benefit but must confirm your payable amount. Verify and follow up through the NAIC locator if you have not heard from the insurer; file with the insurer, not NAIC."
+  },
+  {
+    "email_id": "5baeb0a083801321",
+    "source": "retirement",
+    "title": "Former Brightline 401(k) account balance",
+    "amount": 3140.77,
+    "deadline": null,
+    "why": "April statement showed $3,140.77; this is an existing retirement asset, not a new payout and separate from the PBGC benefit. Check current balance and direct rollover options with the plan."
+  },
+  {
+    "email_id": "39d0f5ec3df0e9c9",
+    "source": "pbgc",
+    "title": "Unclaimed Brightline pension",
+    "amount": 1450,
+    "deadline": null,
+    "why": "Apply at pbgc.gov through MyPBA using PBGC-2026-0714-BL. No application deadline in the notice."
+  },
+  {
+    "email_id": "5c6d3a356bf2fb97",
+    "source": "security_deposit",
+    "title": "Overdue Lakeview apartment security deposit",
+    "amount": 1200,
+    "deadline": null,
+    "why": "Landlord acknowledges no deductions and that the return deadline passed. It referred payment to accounting; follow up if not received, and confirm your forwarding address if it changed."
+  },
+  {
+    "email_id": "8948e4fe7fd7bcf9",
+    "source": "hud_fha",
+    "title": "Potential FHA mortgage insurance refund",
+    "amount": 921,
+    "deadline": null,
+    "why": "Early payoff may qualify. Verify at hud.gov with FHA case 137-5541902; potential amount is subject to confirmation."
+  },
+  {
+    "email_id": "49a06ac9d46f4fb1",
+    "source": "insurance_premium",
+    "title": "AutoShield warranty cancellation refund",
+    "amount": 640,
+    "deadline": null,
+    "why": "Selling the vehicle did not cancel the warranty. If still active, request cancellation using the number on your contract. $640 was the August estimate; ask for the current prorated amount."
+  },
+  {
+    "email_id": "a6a3a1bf54610029",
+    "source": "state_unclaimed",
+    "title": "Illinois I-Cash uncashed Brightline final paycheck",
+    "amount": 612.4,
+    "deadline": null,
+    "why": "Claim through Illinois I-Cash using IL-2019-55821. No fee or deadline; separate from both Brightline retirement items."
+  },
+  {
+    "email_id": "cdc137adb09ee774",
+    "source": "escrow",
+    "title": "Hometown Mortgage escrow surplus",
+    "amount": 512.33,
+    "deadline": null,
+    "why": "Confirm your mailing address in your regular mortgage portal, even if unchanged, to trigger the check. Reference EA-20261027-51233."
+  },
+  {
+    "email_id": "0345f2d90013d948",
+    "source": "irs_returned_check",
+    "title": "Returned federal tax refund check",
+    "amount": 384,
+    "deadline": null,
+    "why": "The check was returned as undeliverable. Verify CP31 in your IRS Online Account at IRS.gov, update your address and request reissue."
+  },
+  {
+    "email_id": "fcee8c747ef63ba9",
+    "source": "insurance_premium",
+    "title": "Guardian Auto unearned premium refund",
+    "amount": 296.1,
+    "deadline": null,
+    "why": "Cancellation was processed and the refund is due automatically. Check whether it arrived and contact Policy Services if missing."
+  },
+  {
+    "email_id": "9ef42c613b220bc6",
+    "source": "state_tax_refund",
+    "title": "California 2025 estimated tax overpayment",
+    "amount": 221,
+    "deadline": null,
+    "why": "Open the notice in MyFTB via ftb.ca.gov, and confirm payment details only in the official portal."
+  },
+  {
+    "email_id": "96c473a1ebcbc640",
+    "source": "treasury_hunt",
+    "title": "Matured Series EE savings bond",
+    "amount": 210,
+    "deadline": null,
+    "why": "Bond stopped earning interest. If not already redeemed, locate it via Treasury Hunt at TreasuryDirect.gov and follow redemption instructions."
+  },
+  {
+    "email_id": "64c5427d11177fd9",
+    "source": "student_loans",
+    "title": "MOHELA final student loan payment overpayment",
+    "amount": 157.44,
+    "deadline": null,
+    "why": "Request refund via the secure account message center or the phone number on your statement."
+  },
+  {
+    "email_id": "ecdf3fbb02f8fa64",
+    "source": "utility",
+    "title": "PG&E meter-error credit or refund",
+    "amount": 146.72,
+    "deadline": null,
+    "why": "Credit is on your account; if you prefer a cash refund, call the number on your bill and cite the November 13 billing correction. Do not count both."
+  },
+  {
+    "email_id": "ff87ebd96405f724",
+    "source": "state_deposits",
+    "title": "California state-held utility deposit",
+    "amount": 88.15,
+    "deadline": null,
+    "why": "Claim at sco.ca.gov under Unclaimed Property using CA-2021-11930. No fee or deadline; separate from the PG&E billing credit."
+  }
+]

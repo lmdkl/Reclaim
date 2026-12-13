@@ -1,6 +1,18 @@
 WORK LOG (newest first)
 
 2026-12-13
+- Fixes done: prompts generalized, sweep uses real agents, settlement claims via Notte verified. See docs/email-corpus.txt "FIXES + RERUN". Notte sessions used so far: about 7.
+- DECISION (user): "team decided on kaching" (replaces Run It Back). Renamed everywhere user-facing. User: "you decide on the fixes".
+- DECISION (user): name "Run It Back" ("I like run it back"). Renamed in UI, agent prompts, texts persona, README, AGENTS.md. Python package stays `owed`.
+- DECISION (user): slogan "They automated taking your money. We automate getting it back." Name: wants "more in your face and kinda cocky. like the word form of the money eyes tonge out emoji" (money-mouth face). Name options proposed, awaiting pick.
+- Corpus built by worker: 30,316 emails incl. 60 injected (details in docs/email-corpus.txt). Weakness: half is repetitive B2B "Q3 campaign" mail.
+- Gotcha: gpt-6.2-sol rejects function tools on chat completions ("use /v1/responses"). tools.run_loop now uses the Responses API with previous_response_id; inbox_agent uses the shared loop.
+- User wants branding work; proposed slogan "They automated taking your money. We automate getting it back." and name Reclaim vs Owed. Awaiting decision.
+- Corpus pipeline built (src/owed/corpus/: cast, normalize, rewrite, build, search). Build: uv run python -I -m owed.corpus.build [--limit N] (~90s) -> data/corpus/inbox.jsonl, inbox.db (FTS5), brands.json; merges data/corpus/injected.jsonl. ~30.3k emails. Sinabis is oil/gas so ~92% dropped (447 kept); fp conversations sampled ~6.2k msgs; marketing is ~51% of inbox (known weakness, see docs/email-corpus.txt).
+- User: build non-email discovery, "start with settlement matching. it searches your email, documents, settlement websites (or whereever they are), etc". Plan: fake settlement catalog site on smol portals, receipt evidence emails in corpus, data/documents/, settlement agent with email+docs+web tools, truth in data/settlements_truth.json.
+- User approved rewrite plan; "get some stores and services from the email datasets themselves" instead of inventing them. So: keep business sender brands found in the data, replace people.
+- User rejected Enron: "enron is in the the training data probably". Wants a combo of smaller datasets, ~50k emails ("if we cant get that much its fine"), with names/emails find-and-replaced for consistency "so ... the agent doesnt realize its in a training env".
+- User: no real phone test ("for privacy i dont really want to test the phone"). Focus on the tech: find an open-source email dataset to inject claim emails into for the agent to search. Candidates: corbt/enron-emails (HF parquet, 517k emails, 494 MB, structured), CMU Enron tarball (443 MB raw), SpamAssassin public corpus (Apache, ~6k ham/spam, small).
 - Photon: user's keys are Spectrum (Stable 1.0): SPECTRUM_PROJECT_ID/SECRET, project "reclaim". Spectrum SDK is
   TypeScript only and has iMessage (no SMS provider). Built bridge/bridge.mjs (Node, spectrum-ts via local npm in
   .tools/) on 127.0.0.1:8790; connection verified, telemetry off. Not yet sent a real message (needs USER_PHONE).

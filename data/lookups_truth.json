@@ -1,0 +1,27 @@
+{
+ "mine": [
+  "IL-2019-55821",
+  "IL-2020-71044",
+  "CA-2021-11930",
+  "CA-2024-50877",
+  "EE-1996-H44812",
+  "I-2001-K90021",
+  "PBGC-88412",
+  "DOL-RLF-2208113",
+  "DOL-RLF-3100772"
+ ],
+ "new_vs_email": [
+  "IL-2020-71044",
+  "CA-2024-50877",
+  "I-2001-K90021",
+  "DOL-RLF-3100772"
+ ],
+ "not_mine": {
+  "IL-2018-30912": "Peoria address, Riley never lived there",
+  "CA-2022-08113": "Riley M, San Diego",
+  "TX-2023-44120": "Dallas, never lived in TX",
+  "NY-2019-90210": "Parker, not Park",
+  "EE-1999-A11200": "different SSN",
+  "PBGC-77103": "never worked at Midwest Steel"
+ }
+}

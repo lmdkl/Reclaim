@@ -80,9 +80,10 @@ def trigger_flight():
 
 
 @app.post("/api/sweep")
-def sweep():
+def sweep(live: bool = False):
+    """live=true reruns the inbox + settlement agents (minutes, costs tokens); default replays the last run."""
     def run():
-        new = _add(agent.sweep())
+        new = _add(agent.sweep(live=live))
         if new:
             sms.notify_sweep(new)
     return _bg("sweep: all sources", run)

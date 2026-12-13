@@ -1,6 +1,8 @@
 """Orchestrator: Live triage of incoming events and Sweep across every source."""
 import json
 import os
+from datetime import date
+from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 
 import traceroot
@@ -9,7 +11,7 @@ from openai import OpenAI
 
 from owed.models import ClaimResult, Finding, Urgency
 from owed.persona import Persona, load
-from owed.sources.catalog import all_sources
+from owed.sources.catalog import CATALOG, all_sources
 
 load_dotenv()
 traceroot.initialize(integrations=[traceroot.Integration.OPENAI])
@@ -46,12 +48,73 @@ def live_triage(email: dict, persona: Persona | None = None) -> list[Finding]:
             for f in out.get("findings", []) if f.get("source") in SOURCES]
 
 
+CORPUS = Path(__file__).resolve().parents[2] / "data" / "corpus"
+URGENCY = {row[0]: row[3] for row in CATALOG}
+USER_STEP = {row[0]: row[4] for row in CATALOG}
+
+
+def _from_inbox(f: dict) -> Finding:
+    ref = f.get("reference")
+    return Finding(source=f["source"], title=f["title"], amount_est=float(f["amount"]),
+                   urgency=URGENCY.get(f["source"], Urgency.SWEEP),
+                   deadline=_date(f.get("deadline")), user_step=USER_STEP.get(f["source"]),
+                   evidence={"email_id": f["email_id"], "why": f["why"], "reference": ref,
+                             "portal_id": ref, "claim_id": ref})
+
+
+def _from_settlement(m: dict, catalog: dict) -> Finding:
+    s = catalog.get(m["settlement_id"], {})
+    return Finding(source="class_actions", title=s.get("name", m["settlement_id"]),
+                   amount_est=float(m.get("est_payment") or s.get("est_payment") or 0), urgency=Urgency.SOON,
+                   deadline=_date(m.get("deadline") or s.get("claim_deadline")),
+                   evidence={"settlement_id": m["settlement_id"], "proof": m["evidence"], "why": m["why"]})
+
+
+DB_SOURCE = {"unclaimed": "state_unclaimed", "treasury": "treasury_hunt", "pbgc": "pbgc", "lostfound": "retirement"}
+
+
+def _from_lookup(r: dict) -> Finding:
+    src = DB_SOURCE.get(r["database"].split("/")[-1].split("?")[0], "state_unclaimed")
+    return Finding(source=src, title=f"{SOURCES[src].name}: record {r['record_id']}", amount_est=float(r["amount"]),
+                   urgency=Urgency.SWEEP, user_step=USER_STEP.get(src),
+                   evidence={"portal_id": r["record_id"], "reference": r["record_id"], "why": r["why"]})
+
+
+def _date(x):
+    try:
+        return date.fromisoformat(x[:10]) if x else None
+    except ValueError:
+        return None
+
+
 @traceroot.observe(name="sweep", type="agent")
-def sweep(persona: Persona | None = None) -> list[Finding]:
-    persona = persona or load()
-    with ThreadPoolExecutor(max_workers=16) as pool:
-        results = pool.map(lambda s: s.scan(persona), SOURCES.values())
-    return [f for found in results for f in found]
+def sweep(live: bool = False) -> list[Finding]:
+    """Inbox agent + settlement agent. live=False replays their last saved run (a full run takes minutes)."""
+    if live:
+        from owed import inbox_agent, lookup_agent, settlement_agent
+        with ThreadPoolExecutor(max_workers=3) as pool:
+            inbox = pool.submit(inbox_agent.scan)
+            settle = pool.submit(settlement_agent.match)
+            gov = pool.submit(lookup_agent.lookup)
+            found, matches, records = inbox.result(), settle.result().get("matches", []), gov.result().get("records", [])
+    else:
+        found = json.loads((CORPUS / "findings.json").read_text())
+        matches = json.loads((CORPUS / "settlement_matches.json").read_text()).get("matches", [])
+        lf = CORPUS / "lookup_matches.json"
+        records = json.loads(lf.read_text()).get("records", []) if lf.exists() else []
+    catalog = {s["id"]: s for s in json.loads((CORPUS.parent / "settlements.json").read_text())}
+    out = [_from_inbox(f) for f in found if f["source"] in SOURCES]
+    # a settlement that already mailed Riley a notice is found by both agents: keep the inbox one
+    notice_ids = {f["email_id"] for f in found}
+    out += [_from_settlement(m, catalog) for m in matches
+            if m["settlement_id"] in catalog and not notice_ids & set(m["evidence"])]
+    # a database record already announced by email (same reference id, or same source and amount) is a duplicate
+    known = {(f.evidence.get("reference") or "").upper() for f in out} | {(f.source, round(f.amount_est, 2)) for f in out}
+    for r in records:
+        f = _from_lookup(r)
+        if r["record_id"].upper() not in known and (f.source, round(f.amount_est, 2)) not in known:
+            out.append(f)
+    return out
 
 
 @traceroot.observe(name="claim_approved", type="agent")

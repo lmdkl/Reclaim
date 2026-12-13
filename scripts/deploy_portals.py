@@ -15,9 +15,11 @@ NAME = "owed-portals"
 load_dotenv()
 conn = ConnectOptions(target="cloud", api_key=os.environ["SMOL_CLOUD_TOKEN"])
 
+for old in Machine.list(conn):  # replace any previous deployment
+    if old.name == NAME:
+        Machine.connect(old.id, conn).delete()
+        print("deleted old", old.id)
 if "--down" in sys.argv:
-    Machine.delete_by_name(NAME, conn)
-    print("deleted", NAME)
     sys.exit()
 
 m = Machine.create(MachineConfig(
@@ -27,6 +29,8 @@ m = Machine.create(MachineConfig(
 ), conn)
 src = Path(__file__).resolve().parents[1] / "src/owed/portals/app.py"
 m.write_file("/workspace/app.py", src.read_text())
+for name in ("settlements.json", "lookups.json"):
+    m.write_file(f"/workspace/{name}", (src.parents[3] / "data" / name).read_text())
 r = m.exec(["pip", "install", "-q", "fastapi", "uvicorn", "python-multipart"])
 r.assert_success()
 m.exec(["sh", "-c", "cd /workspace && uvicorn app:app --host 0.0.0.0 --port 8000"], ExecOptions(background=True))

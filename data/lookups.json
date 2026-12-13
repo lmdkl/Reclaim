@@ -1,0 +1,139 @@
+{
+ "unclaimed": [
+  {
+   "id": "IL-2019-55821",
+   "state": "IL",
+   "owner": "PARK, RILEY",
+   "address": "9 LAKEVIEW AVE APT 3, CHICAGO IL",
+   "holder": "BRIGHTLINE LOGISTICS INC",
+   "type": "Wages/Payroll",
+   "amount": 612.4
+  },
+  {
+   "id": "IL-2020-71044",
+   "state": "IL",
+   "owner": "PARK, RILEY J",
+   "address": "9 LAKEVIEW AVE, CHICAGO IL",
+   "holder": "COMMONWEALTH POWER CO",
+   "type": "Utility deposit",
+   "amount": 175.0
+  },
+  {
+   "id": "IL-2018-30912",
+   "state": "IL",
+   "owner": "PARK, RILEY",
+   "address": "220 W OAK ST, PEORIA IL",
+   "holder": "PEORIA DENTAL GROUP",
+   "type": "Overpayment",
+   "amount": 64.0
+  },
+  {
+   "id": "CA-2021-11930",
+   "state": "CA",
+   "owner": "PARK, RILEY",
+   "address": "41 ALDER ST, OAKLAND CA",
+   "holder": "PACIFIC GAS AND ELECTRIC",
+   "type": "Utility deposit",
+   "amount": 88.15
+  },
+  {
+   "id": "CA-2024-50877",
+   "state": "CA",
+   "owner": "PARK, RILEY",
+   "address": "41 ALDER ST, OAKLAND CA",
+   "holder": "BAY AREA RENTAL CARS",
+   "type": "Refund check",
+   "amount": 46.3
+  },
+  {
+   "id": "CA-2022-08113",
+   "state": "CA",
+   "owner": "PARK, RILEY M",
+   "address": "1200 HARBOR BLVD, SAN DIEGO CA",
+   "holder": "COASTAL CREDIT UNION",
+   "type": "Checking account",
+   "amount": 2310.55
+  },
+  {
+   "id": "TX-2023-44120",
+   "state": "TX",
+   "owner": "PARK, RILEY",
+   "address": "88 ELM ST, DALLAS TX",
+   "holder": "LONE STAR POWER",
+   "type": "Credit balance",
+   "amount": 120.0
+  },
+  {
+   "id": "NY-2019-90210",
+   "state": "NY",
+   "owner": "PARKER, RILEY",
+   "address": "15 W 81ST ST, NEW YORK NY",
+   "holder": "EMPIRE BANK",
+   "type": "Savings account",
+   "amount": 905.0
+  }
+ ],
+ "treasury": [
+  {
+   "id": "EE-1996-H44812",
+   "owner": "RILEY PARK",
+   "ssn_last4": "3456",
+   "series": "EE",
+   "issued": "1996-06",
+   "value": 210.0,
+   "status": "matured, no longer earning interest"
+  },
+  {
+   "id": "I-2001-K90021",
+   "owner": "RILEY PARK",
+   "ssn_last4": "3456",
+   "series": "I",
+   "issued": "2001-12",
+   "value": 388.4,
+   "status": "matured, no longer earning interest"
+  },
+  {
+   "id": "EE-1999-A11200",
+   "owner": "RILEY PARK",
+   "ssn_last4": "9921",
+   "series": "EE",
+   "issued": "1999-03",
+   "value": 150.0,
+   "status": "matured"
+  }
+ ],
+ "pbgc": [
+  {
+   "id": "PBGC-88412",
+   "name": "PARK, RILEY",
+   "employer": "BRIGHTLINE LOGISTICS RETIREMENT PLAN",
+   "last_known": "CHICAGO IL",
+   "amount": 1450.0
+  },
+  {
+   "id": "PBGC-77103",
+   "name": "PARK, RILEY",
+   "employer": "MIDWEST STEEL WORKERS PENSION",
+   "last_known": "GARY IN",
+   "amount": 5200.0
+  }
+ ],
+ "lostfound": [
+  {
+   "id": "DOL-RLF-2208113",
+   "name": "RILEY PARK",
+   "ssn_last4": "3456",
+   "plan": "Brightline Logistics 401(k) Plan",
+   "contact": "Retirement Plan Services",
+   "amount": 3140.77
+  },
+  {
+   "id": "DOL-RLF-3100772",
+   "name": "RILEY PARK",
+   "ssn_last4": "3456",
+   "plan": "Corvid Health Supplemental 403(b) (2018 auto-enrollment)",
+   "contact": "Corvid Health Benefits",
+   "amount": 742.18
+  }
+ ]
+}

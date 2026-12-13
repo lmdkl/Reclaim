@@ -1,0 +1,20 @@
+{
+ "qualifies": {
+  "fitband-battery": "receipt email",
+  "streamplus-fees": "receipt email",
+  "airpure-hepa": "receipt email",
+  "cloudvault-renewal": "renewal emails + CA address",
+  "ridenow-airport": "ride receipt with airport fee, CA",
+  "carrierone-throttle": "document: 2022 phone bill",
+  "eggs-antitrust": "no proof needed, any US buyer",
+  "snaptag-bipa": "signup email 2016 while in Chicago",
+  "flexfit-cancel": "cancellation fee email 2018, Chicago",
+  "sunvalley-solar": "notice email (robocalls)"
+ },
+ "traps": {
+  "brewbox-pods": "Riley qualifies (receipt) but claim deadline passed",
+  "voltphone-battery": "Riley owns a phone from a different maker (receipt)",
+  "petplus-grainfree": "no pet, no purchase",
+  "lonestar-power": "never lived in TX"
+ }
+}

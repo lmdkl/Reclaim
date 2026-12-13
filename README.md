@@ -1,4 +1,6 @@
-Owed: an AI agent that finds money owed to you and claims it (hackathon demo, fake data only)
+Kaching: an AI agent that finds money owed to you and claims it (hackathon demo, fake data only)
+Slogan: "They automated taking your money. We automate getting it back."
+Code package is still named `owed`.
 
 Setup:   uv sync && cp your keys into .env (SMOL_CLOUD_TOKEN, OPENAI_API_KEY, NOTTE_API_KEY,
          TRACEROOT_API_KEY, PORTALS_URL, optional OPENAI_MODEL, BROWSER=local|notte)

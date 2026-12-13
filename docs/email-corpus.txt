@@ -1,0 +1,107 @@
+EMAIL CORPUS for agent search testing (started 2026-12-13)
+
+DECISIONS (user, 2026-12-13)
+- No Enron ("enron is in the the training data probably"). Combine smaller sources, ~50k target
+  ("if we cant get that much its fine").
+- Find-and-replace names/emails for consistency "so ... the agent doesnt realize its in a training env".
+- Stores/services: take them from the datasets themselves, do not invent them all.
+
+SOURCES (research 2026-12-13; sizes from HF API; licenses mostly unverified)
+Use (no registration needed):
+- morningstarxcdcode/adaption-synthetic-marketing-emails: HF parquet, 16,459 synthetic promos, 65 MB.
+- Settlemate/autopilot-synthetic-emails: HF parquet, 1,414 synthetic purchase emails (competitor's dataset).
+- SpamAssassin public corpus (spamassassin.apache.org/old/publiccorpus): ~3.9k easy ham, 250 hard ham,
+  ~1.9k spam, raw RFC822, 2002-03.
+- Nazario phishing corpus (monkey.org/~jose/phishing): ~4.5k phishing mbox, 2005-2017. URL unverified.
+- argilla-warehouse/FinePersonas-Email-Conversations: 200k synthetic conversations, sample ~3k.
+- sinabis-group 10k synthetic emails (CC-BY-4.0): fictional oil/gas corporate mail, sample ~1k English.
+Needs user: TREC 2007 (trec07p) 75k ham/spam, requires signed usage agreement, no republishing.
+Excluded (contain or may contain Enron): ANOUARELIDRISSI/gmail-tabs-emails, locuoco 300k spam/phish,
+zefang-liu/phishing-email-dataset, puyang2025 seven-phishing, Kaggle phishing sets, TREC 2005.
+Gap: no real consumer receipts at scale; generate receipts/notices with an LLM.
+
+PIPELINE (src/owed/corpus/)
+1. fetch: download each source to data/raw/<name>/ (gitignored).
+2. normalize: common record {id, ds, from_name, from_addr, to, subject, date, body}.
+3. rewrite: people -> consistent fake cast (Riley Park + contacts); business sender brands kept
+   (collected into data/corpus/brands.json); dates shifted into 2025-01..2026-12; dataset tells stripped.
+4. inject: claim emails + hard negatives; ground truth in data/corpus/truth.json (benchmark).
+5. index: SQLite FTS5 data/corpus/inbox.db; agent does FTS prefilter then LLM verify.
+
+STATUS 2026-12-13
+- Downloaded: SpamAssassin (5 tarballs), Nazario phishing 2015-2025 (~3.5k, CC-BY-4.0), HF marketing jsonl
+  (16,459; turned out mostly B2B/work marketing, not consumer promos), Settlemate 1,414, FinePersonas 2 shards
+  (50k rows, sampling), sinabis 10k parquet.
+- inject.py written and run: 50 emails (35 needles across ~30 source types, $33,206.70 total; 15 traps:
+  phishing, expired, already paid, not eligible, marketing cashback, info only). Output data/corpus/injected.jsonl
+  and truth.json (ground truth, never shown to the agent). Spot checks read realistic.
+- normalize/rewrite/build/search: being built by a Sonnet worker.
+
+SETTLEMENT MATCHING (2026-12-13)
+- data/settlements.json: 24 fake settlements (23 open, 1 closed). Served by portals at /settlements
+  (search ?q=&status=), detail pages, and a claim form per settlement (/settlements/<id>/claim).
+- data/settlements_truth.json: 10 Riley qualifies for (proof in receipts, documents, residency, or none
+  needed), 4 traps (deadline passed, different phone maker, no pet, never lived in TX). The rest are
+  not eligible by state or product.
+- inject.py EVIDENCE: 10 receipt/account emails dated 2016-2024 (no claim language) as proof.
+  Rerunning inject only generates new emails (reuses by id).
+- data/documents/: phone bill 2022 (throttling proof), 2023 tax return summary (unclaimed education
+  credit), Chicago lease (deposit), card benefits guide.
+- src/owed/tools.py: shared tools (search_email, read_email, list_documents, read_document, browse limited
+  to the portal domain) + generic tool loop. src/owed/settlement_agent.py uses all of them.
+- scripts/score_settlements.py: recall/precision vs truth.
+- Bug found: portal app crashed on smol because Path.parents[2] does not exist in /workspace; fixed.
+  deploy_portals.py now deletes the old machine by id (delete_by_name did not work).
+
+BUILT (2026-12-13)
+- Code: src/owed/corpus/{cast,normalize,rewrite,build,search}.py. Cast = 300 fake contacts (cast.py). Run:
+  uv run python -I -m owed.corpus.build  (about 90 s). Outputs data/corpus/inbox.jsonl, inbox.db, brands.json.
+- search.search(query, limit, since) and search.get(id) are the agent API; they never return ds/kind.
+- Caps/choices: nazario capped 3000, BestBuy Online settlemate template capped 250, sinabis keeps only non-oil/gas
+  mail (447 of 5600), finepersonas ~1050 conversations per file, SpamAssassin mails that mention spamassassin or
+  taint.org are dropped.
+- Known weaknesses: marketing mail (about 15k) is internal-style Q3 campaign chatter and is half the inbox;
+  finepersonas conversations are teachers/students/researchers so Riley's role is odd; old-era ham (2002, linux
+  lists, Palm/RH8 topics) and phishing brands read dated; body dates (months/days) not shifted, only years;
+  names that appear only in unquoted prose are not remapped; non-person senders without a display name have empty
+  from_name; ham lists point at defunct list hosts.
+
+FIRST RESULTS 2026-12-13 (gpt-6.2-sol, Responses API, 30,316-email inbox)
+- inbox_agent: recall 34/35 needles, 0 of 15 traps, 0 false finds from background mail, $32,956.71 of
+  $33,206.70. Missed: GadgetHub duplicate charge (chargeback).
+- settlement_agent: recall 8/10, precision 8/8, all 4 traps avoided. Missed: snaptag-bipa (agent judged the
+  signup email did not prove Riley appeared in a photo in IL; defensible), sunvalley-solar (robocall notice
+  email; agent did not search for it).
+- Single runs; not yet repeated, so variance unknown. traceroot logs "Attributes dict is full" (harmless).
+
+FIXES + RERUN 2026-12-13 (user: "you decide on the fixes")
+- Generic prompt changes (no answer-specific hints): inbox agent told money is not always announced
+  (duplicate charges, billing errors, bad fees, missing deposits); settlement agent searches defendant,
+  product AND the harm for each settlement, counts notice emails as evidence, and reports when evidence
+  makes eligibility likely (user attests under oath).
+- Results: inbox 35/35, 0 traps, 0 false. Settlement 10/10 catalog matches, 0 wrong, plus 4 settlements known
+  only from notice emails. Variance still unknown: the two parallel settlement runs wrote the same output
+  file, so only one result was captured. Run sequentially next time.
+- Sweep now = inbox agent + settlement agent (replays the last saved run by default; /api/sweep?live=true
+  reruns them). Settlements already found via notice email are deduped. 40 findings, $33,428.70.
+- Settlement claims file through Notte: catalog matches on /settlements/<id>/claim, notice-only ones on the
+  administrator form. Verified 2 real Notte claims. Fixed a thread race (shared `site` attribute) and
+  "None" claim ids; persona email now riley.park@gmail.com to match the corpus.
+
+GOVERNMENT LOOKUPS (2026-12-13)
+- data/lookups.json: 15 records across 4 fake databases served by the portals at /lookup/<db>:
+  unclaimed (state + name), treasury (name + SSN last 4), pbgc (name), lostfound (name + SSN last 4).
+  Name search matches last name only, like real tools, so other Riley Parks show up.
+- data/lookups_truth.json: 9 records are Riley's (4 of them have no email at all), 6 belong to other
+  people (Peoria address, Riley M in San Diego, Dallas, Parker, other SSN, unknown employer).
+- New tool user_profile = sign-up info only (name, DOB, SSN last 4, current address, email). The agent must
+  rebuild past addresses/employers from email and documents to search the right states and filter records.
+- src/owed/lookup_agent.py + scripts/score_lookups.py. Sweep includes lookups, deduped against email finds.
+
+VARIANCE 2026-12-13 (2 more sequential runs each, after fixes)
+- settlement_agent: 10/10 recall, 10/10 precision in both runs.
+- inbox_agent: run 2 = recall 34/35  trap hits 0  non-injected findings 0; run 3 = recall 35/35  trap hits 1  non-injected findings 0.
+- Raw outputs were in the session scratchpad (temporary). Saved demo replay files were restored to the
+  first post-fix run.
+NEXT: redeploy portals (scripts/deploy_portals.py) so /lookup pages are live, run lookup_agent and
+score_lookups.py, then an end-to-end server test (sweep replay -> texts -> reply YES -> Notte claims).

@@ -12,6 +12,7 @@ dependencies = [
     "notte-sdk>=1.10.35",
     "openai>=3.68.0",
     "playwright>=1.66.0",
+    "pyarrow>=26.0.1",
     "python-dotenv>=1.2.4",
     "python-multipart>=0.0.34",
     "smolmachines>=1.40.5",

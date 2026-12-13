@@ -22,11 +22,14 @@ class PortalSource(SimulatedSource):
     def form_values(self, finding: Finding, persona: Persona) -> dict:
         raise NotImplementedError
 
+    def path(self, finding: Finding) -> str:
+        return self.site
+
     @traceroot.observe(name="claim", type="tool")
     def claim(self, finding: Finding, approved: bool) -> ClaimResult:
         if not approved:
             return ClaimResult(finding, ClaimStatus.NEEDS_APPROVAL)
-        url = f"{os.environ['PORTALS_URL'].rstrip('/')}/{self.site}"
+        url = f"{os.environ['PORTALS_URL'].rstrip('/')}/{self.path(finding)}"
         try:
             out = submit_form(url, self.form_values(finding, load()))
         except Exception as e:  # portal changed, timeout, etc.
@@ -60,7 +63,7 @@ class StateUnclaimed(PortalSource):
 
     def form_values(self, f, p):
         a = p.raw["addresses"][0]
-        return {"property_id": f.evidence.get("portal_id", ""), "name": p.name,
+        return {"property_id": f.evidence.get("portal_id") or "", "name": p.name,
                 "ssn_last4": p.raw["ssn_fake"][-4:], "address": f"{a['street']}, {a['city']} {a['state']} {a['zip']}",
                 "attest": "YES"}  # only after the user's one-tap approval
 
@@ -69,8 +72,27 @@ class DataBreach(PortalSource):
     key, site = "data_breach", "settlement"
 
     def form_values(self, f, p):
-        return {"claim_id": f.evidence.get("claim_id", "MT-88213"), "name": p.name, "email": p.raw["email"],
+        return {"claim_id": f.evidence.get("claim_id") or "MT-88213", "name": p.name, "email": p.raw["email"],
                 "attest": "YES"}  # user attested via one-tap approval
 
 
-REAL = [Airline(), CardTripDelay(), StateUnclaimed(), DataBreach()]
+class Settlement(PortalSource):
+    """Any matched settlement: files on that settlement's claim page."""
+    key = "class_actions"
+
+    def path(self, finding):
+        # matched from the catalog -> that settlement's page; known only from a notice email -> administrator form
+        sid = finding.evidence.get("settlement_id")
+        return f"settlements/{sid}/claim" if sid else "settlement"
+
+    def form_values(self, f, p):
+        if not f.evidence.get("settlement_id"):
+            return DataBreach().form_values(f, p)
+        a = p.raw["addresses"][0]
+        return {"name": p.name, "email": p.raw["email"],
+                "address": f"{a['street']}, {a['city']} {a['state']} {a['zip']}",
+                "proof": "; ".join(f.evidence.get("proof", []))[:200] or "See attached records",
+                "attest": "YES"}  # user attested via one-tap approval
+
+
+REAL = [Airline(), CardTripDelay(), StateUnclaimed(), DataBreach(), Settlement()]

@@ -1,0 +1,334 @@
+[
+ {
+  "id": "fitband-battery",
+  "name": "FitBand Battery Swelling Settlement",
+  "defendant": "FitBand Inc.",
+  "summary": "Defective batteries in FitBand 3 and FitBand 3 Pro trackers swelled and cracked cases.",
+  "eligibility": "US purchasers of a FitBand 3 or FitBand 3 Pro",
+  "class_period": "2021-01-01..2024-06-30",
+  "states": null,
+  "proof_required": "Order number or receipt",
+  "est_payment": 45.0,
+  "claim_deadline": "2027-02-20",
+  "status": "open"
+ },
+ {
+  "id": "streamplus-fees",
+  "name": "StreamPlus Hidden Service Fee Settlement",
+  "defendant": "StreamPlus Tickets LLC",
+  "summary": "Ticket buyers were charged undisclosed 'service fees' at checkout.",
+  "eligibility": "Anyone who bought event tickets on StreamPlus",
+  "class_period": "2022-01-01..2024-12-31",
+  "states": null,
+  "proof_required": "Email address used on StreamPlus",
+  "est_payment": 22.75,
+  "claim_deadline": "2027-03-10",
+  "status": "open"
+ },
+ {
+  "id": "airpure-hepa",
+  "name": "AirPure 'True HEPA' Filter Advertising Settlement",
+  "defendant": "AirPure Home Products",
+  "summary": "AirPure replacement filters were marketed as True HEPA but did not meet the standard.",
+  "eligibility": "US purchasers of AirPure replacement filters (models AP-F1, AP-F2)",
+  "class_period": "2020-06-01..2025-03-31",
+  "states": null,
+  "proof_required": "Receipt or order confirmation",
+  "est_payment": 28.0,
+  "claim_deadline": "2027-04-30",
+  "status": "open"
+ },
+ {
+  "id": "cloudvault-renewal",
+  "name": "CloudVault Automatic Renewal Settlement",
+  "defendant": "CloudVault Storage Inc.",
+  "summary": "CloudVault renewed paid storage plans without the clear disclosures California law requires.",
+  "eligibility": "California residents charged an automatic renewal by CloudVault",
+  "class_period": "2022-01-01..2025-06-30",
+  "states": [
+   "CA"
+  ],
+  "proof_required": "Account email",
+  "est_payment": 40.0,
+  "claim_deadline": "2027-01-31",
+  "status": "open"
+ },
+ {
+  "id": "ridenow-airport",
+  "name": "RideNow Airport Fee Overcharge Settlement",
+  "defendant": "RideNow Technologies",
+  "summary": "Riders were charged an airport surcharge on trips that did not start or end at an airport.",
+  "eligibility": "Riders charged an airport fee on a California trip",
+  "class_period": "2023-01-01..2025-08-31",
+  "states": [
+   "CA"
+  ],
+  "proof_required": "Rider account email",
+  "est_payment": 15.0,
+  "claim_deadline": "2027-02-28",
+  "status": "open"
+ },
+ {
+  "id": "carrierone-throttle",
+  "name": "CarrierOne Unlimited Data Throttling Settlement",
+  "defendant": "CarrierOne Wireless",
+  "summary": "Customers on 'Unlimited Plus' plans had data slowed after 22GB despite marketing as unlimited.",
+  "eligibility": "CarrierOne Unlimited Plus customers",
+  "class_period": "2021-01-01..2023-12-31",
+  "states": null,
+  "proof_required": "Account number or bill",
+  "est_payment": 60.0,
+  "claim_deadline": "2027-03-31",
+  "status": "open"
+ },
+ {
+  "id": "eggs-antitrust",
+  "name": "Egg Producers Indirect Purchaser Settlement",
+  "defendant": "Several egg producers",
+  "summary": "Producers allegedly conspired to raise egg prices.",
+  "eligibility": "Anyone in the US who bought eggs or egg products for personal use",
+  "class_period": "2019-01-01..2024-12-31",
+  "states": null,
+  "proof_required": "None required",
+  "est_payment": 18.5,
+  "claim_deadline": "2027-03-01",
+  "status": "open"
+ },
+ {
+  "id": "snaptag-bipa",
+  "name": "SnapTag Biometric Privacy (BIPA) Settlement",
+  "defendant": "SnapTag Photos Inc.",
+  "summary": "SnapTag's face grouping feature scanned faces without consent required by Illinois law.",
+  "eligibility": "SnapTag users who appeared in a photo while living in Illinois",
+  "class_period": "2015-06-01..2020-12-31",
+  "states": [
+   "IL"
+  ],
+  "proof_required": "SnapTag account email",
+  "est_payment": 310.0,
+  "claim_deadline": "2027-03-31",
+  "status": "open"
+ },
+ {
+  "id": "flexfit-cancel",
+  "name": "FlexFit Gym Cancellation Fee Settlement",
+  "defendant": "FlexFit Clubs LLC",
+  "summary": "FlexFit charged illegal cancellation fees to Illinois members.",
+  "eligibility": "Illinois FlexFit members charged a cancellation fee",
+  "class_period": "2016-01-01..2019-12-31",
+  "states": [
+   "IL"
+  ],
+  "proof_required": "Membership email or statement",
+  "est_payment": 79.0,
+  "claim_deadline": "2027-02-15",
+  "status": "open"
+ },
+ {
+  "id": "brewbox-pods",
+  "name": "BrewBox Recyclable Pods Settlement",
+  "defendant": "BrewBox Coffee Co.",
+  "summary": "Coffee pods were labeled recyclable but were not accepted by most programs.",
+  "eligibility": "US purchasers of BrewBox pods",
+  "class_period": "2018-01-01..2023-12-31",
+  "states": null,
+  "proof_required": "None required",
+  "est_payment": 12.0,
+  "claim_deadline": "2025-11-30",
+  "status": "closed"
+ },
+ {
+  "id": "voltphone-battery",
+  "name": "VoltPhone Android Battery Throttling Settlement",
+  "defendant": "VoltPhone Mobile",
+  "summary": "A software update slowed VoltPhone Android devices with older batteries.",
+  "eligibility": "Owners of VoltPhone V8, V9 or V10 Android phones",
+  "class_period": "2020-01-01..2023-12-31",
+  "states": null,
+  "proof_required": "Device serial number",
+  "est_payment": 35.0,
+  "claim_deadline": "2027-01-31",
+  "status": "open"
+ },
+ {
+  "id": "petplus-grainfree",
+  "name": "PetPlus Grain-Free Labeling Settlement",
+  "defendant": "PetPlus Foods",
+  "summary": "Dog food labeled grain-free contained grain.",
+  "eligibility": "US purchasers of PetPlus grain-free dog food",
+  "class_period": "2022-01-01..2024-12-31",
+  "states": null,
+  "proof_required": "Receipt",
+  "est_payment": 20.0,
+  "claim_deadline": "2027-02-28",
+  "status": "open"
+ },
+ {
+  "id": "lonestar-power",
+  "name": "Lone Star Power Winter Storm Billing Settlement",
+  "defendant": "Lone Star Power",
+  "summary": "Customers were billed surge rates during the winter storm.",
+  "eligibility": "Texas residential customers of Lone Star Power",
+  "class_period": "2021-02-01..2021-03-31",
+  "states": [
+   "TX"
+  ],
+  "proof_required": "Account number",
+  "est_payment": 95.0,
+  "claim_deadline": "2027-01-15",
+  "status": "open"
+ },
+ {
+  "id": "sunvalley-solar",
+  "name": "SunValley Solar Robocall (TCPA) Settlement",
+  "defendant": "SunValley Solar",
+  "summary": "Prerecorded sales calls placed without consent.",
+  "eligibility": "People who received a prerecorded call from SunValley Solar",
+  "class_period": "2022-01-01..2025-01-31",
+  "states": null,
+  "proof_required": "Phone number",
+  "est_payment": 90.0,
+  "claim_deadline": "2027-02-28",
+  "status": "open"
+ },
+ {
+  "id": "quickloan-fees",
+  "name": "QuickLoan Late Fee Settlement",
+  "defendant": "QuickLoan Financial",
+  "summary": "Late fees above state limits on personal loans.",
+  "eligibility": "QuickLoan borrowers in Florida and Georgia",
+  "class_period": "2019-01-01..2024-12-31",
+  "states": [
+   "FL",
+   "GA"
+  ],
+  "proof_required": "Loan number",
+  "est_payment": 55.0,
+  "claim_deadline": "2027-04-15",
+  "status": "open"
+ },
+ {
+  "id": "smartlock-recall",
+  "name": "HomeKey Smart Lock Refund Program",
+  "defendant": "HomeKey Labs",
+  "summary": "Defective smart locks could unlock during firmware updates.",
+  "eligibility": "Owners of HomeKey SL-200 locks",
+  "class_period": "2022-03-01..2024-02-28",
+  "states": null,
+  "proof_required": "Serial number",
+  "est_payment": 110.0,
+  "claim_deadline": "2027-05-01",
+  "status": "open"
+ },
+ {
+  "id": "cashmere-label",
+  "name": "Northline Cashmere Labeling Settlement",
+  "defendant": "Northline Apparel",
+  "summary": "Sweaters sold as 100% cashmere contained wool blends.",
+  "eligibility": "US purchasers of Northline cashmere sweaters",
+  "class_period": "2020-01-01..2023-12-31",
+  "states": null,
+  "proof_required": "Receipt",
+  "est_payment": 25.0,
+  "claim_deadline": "2027-01-31",
+  "status": "open"
+ },
+ {
+  "id": "autoloan-gap",
+  "name": "Meridian Auto Finance GAP Refund Settlement",
+  "defendant": "Meridian Auto Finance",
+  "summary": "Borrowers who paid off loans early did not receive GAP insurance refunds.",
+  "eligibility": "Meridian borrowers who paid off early",
+  "class_period": "2017-01-01..2024-12-31",
+  "states": null,
+  "proof_required": "Loan account",
+  "est_payment": 180.0,
+  "claim_deadline": "2027-03-31",
+  "status": "open"
+ },
+ {
+  "id": "vitaboost-claims",
+  "name": "VitaBoost Immunity Claims Settlement",
+  "defendant": "VitaBoost Nutrition",
+  "summary": "Supplements marketed with unsupported immunity claims.",
+  "eligibility": "US purchasers of VitaBoost Immune+",
+  "class_period": "2020-03-01..2023-06-30",
+  "states": null,
+  "proof_required": "None required",
+  "est_payment": 8.0,
+  "claim_deadline": "2027-02-01",
+  "status": "open"
+ },
+ {
+  "id": "hotelhub-resortfee",
+  "name": "HotelHub Resort Fee Settlement",
+  "defendant": "HotelHub Booking",
+  "summary": "Mandatory resort fees were hidden until checkout.",
+  "eligibility": "US customers who booked a stay with a resort fee on HotelHub",
+  "class_period": "2019-01-01..2024-06-30",
+  "states": null,
+  "proof_required": "Booking email",
+  "est_payment": 30.0,
+  "claim_deadline": "2027-03-15",
+  "status": "open"
+ },
+ {
+  "id": "kidsafe-seat",
+  "name": "KidSafe Car Seat Strap Recall Settlement",
+  "defendant": "KidSafe Products",
+  "summary": "Harness straps could loosen.",
+  "eligibility": "Purchasers of KidSafe Voyager car seats",
+  "class_period": "2021-01-01..2023-12-31",
+  "states": null,
+  "proof_required": "Receipt or serial",
+  "est_payment": 65.0,
+  "claim_deadline": "2027-02-28",
+  "status": "open"
+ },
+ {
+  "id": "dentaplan-billing",
+  "name": "DentaPlan Duplicate Billing Settlement",
+  "defendant": "DentaPlan Insurance",
+  "summary": "Members were billed twice for monthly premiums.",
+  "eligibility": "DentaPlan members in Arizona and Nevada",
+  "class_period": "2022-01-01..2024-12-31",
+  "states": [
+   "AZ",
+   "NV"
+  ],
+  "proof_required": "Member ID",
+  "est_payment": 48.0,
+  "claim_deadline": "2027-01-20",
+  "status": "open"
+ },
+ {
+  "id": "streamflix-price",
+  "name": "Streamflix Price Increase Notice Settlement",
+  "defendant": "Streamflix Media",
+  "summary": "Price increases were applied without required notice.",
+  "eligibility": "Streamflix subscribers in New York",
+  "class_period": "2023-01-01..2024-12-31",
+  "states": [
+   "NY"
+  ],
+  "proof_required": "Account email",
+  "est_payment": 12.0,
+  "claim_deadline": "2027-02-10",
+  "status": "open"
+ },
+ {
+  "id": "bikeshare-deposit",
+  "name": "CityCycle Deposit Settlement",
+  "defendant": "CityCycle Share",
+  "summary": "Membership deposits were not returned.",
+  "eligibility": "CityCycle members in Seattle",
+  "class_period": "2018-01-01..2022-12-31",
+  "states": [
+   "WA"
+  ],
+  "proof_required": "Member email",
+  "est_payment": 25.0,
+  "claim_deadline": "2027-01-31",
+  "status": "open"
+ }
+]

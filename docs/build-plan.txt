@@ -1,0 +1,46 @@
+BUILD PLAN: "money owed to you" agent, hackathon demo
+Drafted 2026-12-13. Status: DRAFT, awaiting user approval of open questions below.
+User decisions 2026-12-13: roles OK ("yes that works"), demo in ~5 hours, 3 people,
+fake data only, Python with uv, a teammate is adding a benchmark to the repo.
+
+DEMO STORY (target 3 min)
+1. Live: fake flight cancellation email lands in the fake inbox. Agent wakes in a smolmachine,
+   reads it, figures out what is owed (DOT refund, card trip-delay coverage), drives the fake
+   airline + card-benefits portals with Notte, pre-fills claims, asks for ONE tap approve, submits.
+2. Receipts: traceroot trace of every step shown next to the result.
+3. Sweep: dashboard scans every source on the long list for the fake persona in parallel
+   (smolmachines fan-out), shows found money, one batch approve, claims go out.
+
+ARCHITECTURE
+- persona/: fake person (name, addresses, SSN-like fake IDs, past employers, cards), fake inbox
+  (JSON emails), fake bank transactions, fake flight bookings.
+- portals/: fake claim websites (FastAPI + plain HTML forms): airline, card benefits, state
+  unclaimed property, settlement administrator, IRS-like, Treasury-like. One app, many routes.
+  Seeded so the persona has money to find.
+- sources/: one adapter per source on the long list. Interface:
+    scan(persona) -> list[Finding(source, amount_est, deadline, evidence, urgency)]
+    claim(finding, approval) -> ClaimResult(status, confirmation_id, trace_id)
+  A few adapters do real Notte browser claims on fake portals; the rest are simulated.
+- agent/: orchestrator (Claude via anthropic SDK). Live trigger (watch inbox) + Sweep (fan-out).
+  Each job runs in a smolmachine (smol SDK). traceroot.initialize() wraps everything.
+- ui/: small web dashboard: findings, approve button, claim status, link to trace.
+- bench/: teammate's benchmark. Should call sources/agent via the interfaces above.
+
+SPLIT (3 people)
+A: agent orchestrator, smolmachines jobs, traceroot, Live flow end to end.
+B: fake portals + Notte automation for airline, card benefits, unclaimed property.
+C: persona data, all simulated source adapters, dashboard UI + approve.
+Benchmark owner: TBD (one of A/B/C?).
+
+TIMELINE (hours from start)
+0:00-0:30 repo skeleton, uv project, interfaces, keys working for all 3 tools + LLM.
+0:30-3:00 parallel build.
+3:00-4:00 integrate, Live flow end to end first, then Sweep.
+4:00-4:30 rehearse demo, record backup video.
+4:30-5:00 buffer.
+
+OPEN QUESTIONS (blocking)
+- Notte browsers run in the cloud and cannot reach localhost. Where do fake portals live?
+- Missing keys: only SMOL_APIKEY in .env. Need LLM key, NOTTE_API_KEY, TRACEROOT_API_KEY.
+- Dashboard: web UI vs terminal.
+- Benchmark owner and what it measures.

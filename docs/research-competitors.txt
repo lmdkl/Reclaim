@@ -1,0 +1,51 @@
+COMPETITOR RESEARCH: "money owed to you" agent (US)
+Date: 2026-12-13. Source: web research by a subagent; mostly app-store and maker pages, largely unverified marketing.
+
+IDEA
+Personal agent that finds all money owed to one person and helps claim it: state unclaimed
+property, tax refunds/missed credits, savings bonds, PBGC pensions, lost 401(k)s, life
+insurance, FDIC, HUD/FHA refunds, foreclosure surplus, class action settlements, FTC/CFPB/SEC
+refunds, airline compensation, deposits, junk fee refunds. Scans, fills forms, tracks deadlines.
+
+VERDICT
+Full combined idea: not found as one product.
+Class action slice: saturated (dozens of cheap iOS apps, 2025-26).
+Broader "forgotten money" agents exist but focus on email/bank receipts, refunds, settlements.
+
+CLOSEST COMPETITORS
+Class action apps:
+- Settlemate (apps.apple.com/us/app/6737785495): $13.99/mo or $34.99/yr + cut over $50; often links out.
+- Payout (apps.apple.com/app/id6748968935): does not file for you.
+- OweYou (apps.apple.com/app/id6749025834): matches and files, subscription, money-back guarantee.
+- Rightfully (apps.apple.com/app/id6757329492): product-based settlements, $7.99/wk to $149.99 lifetime.
+- Many clones: Class Action Buddy, Claimly, Claimscout, ClassyAction, ClaimWise, Reclaimr, FreeClaim, ClaimBee.
+- Claim.Watch (Product Hunt, Nov 2025): multi-agent lawsuit scan matched to purchases. Unverified.
+- Claim Depot: settlement info subscription site, not an agent.
+Broader:
+- Pap / Serve AI (YC S24, ycombinator.com/companies/pap): inbox receipts -> agent gets refunds via
+  email/phone/chat; expanding to flights and class actions. Small traction.
+- FundScout (Product Hunt, Jul 2025): email+bank scan for refunds, warranties, unclaimed money.
+- Bon Credit: personal finance AI incl. unclaimed property, refunds, class actions. Coverage depth unknown.
+- Greptiles, small $4.99 50-state search sites, "Unclaimed Money Guy": minor.
+- Free official: MissingMoney.com, state treasurers, Treasury Hunt, PBGC, IRS. Single-slice, not agents.
+- Paid heir finders/locators: % of recovery, capped by state law.
+Not checked: Rocket Money, Trim, Cushion, AirHelp, DoNotPay current coverage.
+
+WHITE SPACE
+- Government/financial sources (bonds, PBGC, 401k, life insurance, FDIC, HUD, surplus, Fair Funds, tax) in one agent.
+- Unified deadline and payout tracking across all sources.
+- Proof-of-purchase matching from email/bank instead of self-report.
+- Trust: app reviews allege scams; transparent, no-percentage product could stand out.
+
+LEGAL / REGULATORY RISKS
+- Unclaimed property finder fee caps: CA 10%, TX 10%, IL 10% + licensing, NY 15%, WA 5%, IA 15%,
+  FL 5-20%, GA 10% (30% designated reps), AK tiered. Some states void contracts for recently
+  reported property, require registration, or bar locators filing for owners. Flat subscription
+  may sidestep or complicate caps: needs legal review. Safer: help the owner file directly.
+- Class action third-party filing: courts rejected bulk filings (Apple Siri case, money.com),
+  Kroll flags unauthorized third-party claims, sanctions for misleading solicitation. Many forms
+  require personal attestation under penalty of perjury: user must attest and submit.
+- DoNotPay FTC order (2025, ftc.gov/node/87474): $193k, banned unsubstantiated "robot lawyer"
+  claims. Lesson: substantiate earnings/capability claims; watch unauthorized practice of law.
+- Not yet researched: IRS Form 2848/preparer rules, Treasury Hunt terms, PBGC/DOL rules,
+  GLBA/CFPB 1033 for bank/email data, state portal ToS and anti-bot rules.

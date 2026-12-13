@@ -1,0 +1,26 @@
+SPONSOR TOOLS (hackathon hosts). Researched 2026-12-13 from sites/docs; marketing claims unverified.
+
+NOTTE (notte.cc, YC W25): cloud browsers for agents.
+- SDK: pip install notte-sdk / npm notte-sdk. NotteClient(), client.Session(), session.execute(type="goto"),
+  session.cdp_url() for Playwright connect_over_cdp. REST https://api.notte.cc. MCP https://api.notte.cc/mcp.
+- Secrets: NOTTE_API_KEY. Vaults fill EMAIL/PASSWORD placeholders so model never sees passwords.
+  Profiles persist cookies/localStorage. CAPTCHA solving on by default. Personas exist (docs unread). 2FA unverified.
+- Pricing: free starter credits; proxy $10/GB. Cloud; self-host unclear.
+
+SMOLMACHINES (smolmachines.com): sub-second Linux microVMs.
+- smolvm CLI (free, local, KVM) + smol SDK (Python/Node/Go/Rust, PyPI smolmachines) + paid cloud ($100 credit).
+- Network off by default, --allow-host egress allowlist, --credential secret substitution,
+  --branchable / machine branch (copy-on-write fork), checkpoint, OCI images, smolmachines-mcp.
+
+TRACEROOT (traceroot.ai): open-source (Apache-2.0) agent observability, OpenTelemetry based.
+- pip install traceroot; traceroot.initialize(integrations=[...]). Auto-instruments Claude Agent SDK,
+  OpenAI Agents SDK, LangGraph, Pydantic AI, etc. Detectors (LLM judges), failure "signals", eval runs.
+- Cloud free tier (50k events/mo, 15-day retention) or self-host via docker compose (make prod-lite).
+
+PROPOSED ROLES (not yet approved by user)
+- Notte = hands: drives airline, state treasurer, settlement admin portals; vault holds user logins.
+- smolmachines = isolation: one microVM per claim/job; parses untrusted email/PDFs offline; fast boot
+  for Live mode; fan-out for Sweep; credentials substituted outside the VM.
+- traceroot = audit trail + reliability: every action on the user's behalf is traced and shown to the
+  user ("receipts"); detectors flag failed/odd claims; doubles as legal substantiation.
+CONCERN: auto CAPTCHA solving on government portals may break their terms; check before using.

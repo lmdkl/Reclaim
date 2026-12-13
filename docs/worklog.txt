@@ -1,0 +1,21 @@
+WORK LOG (newest first)
+
+2026-12-13
+- User approved tool roles; demo in ~5h, 3 people, fake data, Python+uv, teammate adds benchmark.
+  Drafted docs/build-plan.txt (awaiting answers on portal hosting, keys, UI, benchmark).
+- Hosts are Notte, smolmachines, traceroot (user: "we have to use some combination of them").
+  Researched all three: docs/sponsor-tools.txt, with proposed roles awaiting approval.
+- DECISIONS (user, 2026-12-13): one-tap approve OK "when needed"; it is a hackathon demo but may
+  continue after ("might explore it outside the hackathon"). New requirement: time-sensitive claims,
+  e.g. airline cancellation "only hours after it happened and your still stuck at the airport".
+  Proposed two modes: background Sweep + real-time Live mode. Awaiting: deadline, smolmachines
+  requirement, business model.
+- DECISION (user, 2026-12-13): cover every source on the long list, fully on the user's behalf:
+  "Id want to do everything... an ai agent that finds and claims everything for you on your behalf.
+  you dont have to spend time once its found something to claim it yourself".
+  Open issue raised: attestation/ID/notary steps legally need the user; proposed one-tap approve model.
+- Pivoted from smolmachines compute ideas to a "money owed to you" agent (US). User: "I really like this idea."
+- Competitor research done: docs/research-competitors.txt. Verdict: full combined product not found;
+  class action apps saturated; gov/financial sources are the white space.
+- Earlier same day: explored smolmachines.com (fast microVMs) for personal agent ideas; consumer
+  burst-compute agent discussed, not pursued.

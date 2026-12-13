@@ -1,6 +1,12 @@
 WORK LOG (newest first)
 
 2026-12-13
+- Tester feedback (via traceroot sms_reply traces, the only record): "how much money is this" got "$0" and "what 5 steps do you need" got "paste the last text": the reply step only saw pending items. Fix: reply gets last 12 messages, every item with status (filed/pending/needs_user_step), totals by status. Replay of the same conversation now answers correctly. Filed confirmation text now top 5 + count + total. Chats now saved to data/runtime/chat.jsonl (gitignored). traceroot public API readable: GET https://app.traceroot.ai/api/v1/public/traces?name=sms_reply with the project key.
+- Bug (user saw "name CORPUS is not defined" in sweep): the live-triage rewrite deleted the sweep helpers in agent.py. Restored; sweep 44 findings again. Lesson: run `uv run --with pyflakes python -m pyflakes src/owed` after edits (now clean of undefined names).
+- Rehearsal with real Notte: alert 4s, 1 claim 6s, 13 real browser claims 14s, 0 failures. Live triage dropped one of the two flight items across runs; rebuilt as LLM fact extraction + code rules (DOT refund, card trip delay over 6h). Added booking departure time to persona. Now 3/3 stable. Demo script: docs/demo-script.txt (draft).
+- User: "yes you can do the demo". Writing docs/demo-script.txt and running a BROWSER=notte dress rehearsal.
+- User correction: Notte usage is $0.41 of $10 ("actually 41 cents") after ~30 sessions. Notte budget is not a real constraint; http default kept for speed and safety.
+- Lookups 9/9 after generic prompt fix. E2E bugs found and fixed (see docs/email-corpus.txt "LOOKUPS + END-TO-END"); a bad "yes" spent ~22 Notte sessions before the fix. BROWSER now defaults to http.
 - Fixes done: prompts generalized, sweep uses real agents, settlement claims via Notte verified. See docs/email-corpus.txt "FIXES + RERUN". Notte sessions used so far: about 7.
 - DECISION (user): "team decided on kaching" (replaces Run It Back). Renamed everywhere user-facing. User: "you decide on the fixes".
 - DECISION (user): name "Run It Back" ("I like run it back"). Renamed in UI, agent prompts, texts persona, README, AGENTS.md. Python package stays `owed`.

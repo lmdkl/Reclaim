@@ -1,9 +1,13 @@
-"""Fill and submit a claim form in a real browser.
+"""Fill and submit a claim form.
 
-BROWSER=notte (default) uses a Notte cloud browser over CDP; BROWSER=local uses local Playwright
-Chromium to save Notte credits while developing. Same code path for both.
+BROWSER=notte: real Notte cloud browser over CDP (costs Notte credit; use for the demo).
+BROWSER=local: local Playwright Chromium (needs system X libs this machine lacks).
+BROWSER=http (default): no browser, posts the form directly. Free, for development and tests.
 """
 import os
+import re
+import urllib.parse
+import urllib.request
 from contextlib import contextmanager
 
 from playwright.sync_api import sync_playwright
@@ -28,8 +32,24 @@ def _page():
             yield page, session.session_id
 
 
+def _submit_http(url: str, values: dict[str, str]) -> dict:
+    hdr = {"User-Agent": "Mozilla/5.0 (kaching agent)"}
+    page = urllib.request.urlopen(urllib.request.Request(url, headers=hdr), timeout=30).read().decode()
+    missing = [f for f in values if f'id="{f}"' not in page]
+    if missing:
+        raise RuntimeError(f"form fields not found: {missing}")
+    data = urllib.parse.urlencode(values).encode()
+    out = urllib.request.urlopen(urllib.request.Request(url, data=data, headers=hdr), timeout=30).read().decode()
+    conf = re.search(r'id="confirmation">([^<]+)<', out)
+    if not conf:
+        raise RuntimeError("no confirmation on result page")
+    return {"confirmation": conf.group(1), "browser_session": "http-no-browser"}
+
+
 def submit_form(url: str, values: dict[str, str]) -> dict:
     """Open url, fill inputs by id, submit, return confirmation number and browser session id."""
+    if os.environ.get("BROWSER", "http") == "http":
+        return _submit_http(url, values)
     with _page() as (page, session_id):
         page.goto(url, wait_until="domcontentloaded")
         for field, value in values.items():

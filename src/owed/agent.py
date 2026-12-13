@@ -1,7 +1,8 @@
 """Orchestrator: Live triage of incoming events and Sweep across every source."""
 import json
 import os
-from datetime import date
+import re
+from datetime import date, datetime
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 
@@ -19,17 +20,15 @@ llm = OpenAI()
 MODEL = os.environ.get("OPENAI_MODEL", "gpt-6.2-sol")
 SOURCES = {s.key: s for s in all_sources()}
 
-LIVE_PROMPT = """You protect a US consumer's money. Given one email and the user's profile, decide what
-money they are owed RIGHT NOW. Only use these keys: airline (DOT cash refund if the airline cancelled and
-the user declines rebooking), card_trip_delay (credit card trip delay coverage if the trip was paid with a
-card that has it), baggage, price_protection, chargeback. Return JSON:
-{"findings":[{"source":key,"title":str,"amount":number,"evidence":{...},"why":str}]}
-If the airline cancelled a flight, ALWAYS include the airline refund as an option: the user's approval
-counts as declining the rebooking. ALSO include card_trip_delay whenever the booking was paid with a
-card whose benefits include trip delay and the delay is over 6 hours: refunds and card coverage stack
-(the card covers hotel, meals and transport while stranded). Evidence keys, exactly: confirmation, flight, delay_hours (number,
-time from original departure to rebooked departure), card_last4. For card coverage use the coverage limit
-as amount. Return {"findings":[]} if nothing is owed."""
+LIVE_PROMPT = """Extract facts from this email for a consumer-protection agent. Use the user's profile to fill
+in fare, card and original departure time from their bookings. Return JSON:
+{"kind": "flight_cancelled"|"flight_delayed"|"other", "airline": str|null, "flight": str|null,
+ "confirmation": str|null, "original_departure": "YYYY-MM-DDTHH:MM"|null,
+ "new_departure": "YYYY-MM-DDTHH:MM"|null, "fare_paid": number|null, "card_last4": str|null}
+Use null for anything not stated or inferable. Do not guess."""
+
+# Rules applied in code, not by the model, so the same event always gives the same answer.
+TRIP_DELAY_MIN_HOURS = 6  # typical card trip delay trigger
 
 
 @traceroot.observe(name="live_triage", type="agent")
@@ -42,10 +41,31 @@ def live_triage(email: dict, persona: Persona | None = None) -> list[Finding]:
         messages=[{"role": "system", "content": LIVE_PROMPT},
                   {"role": "user", "content": json.dumps({"email": email, "profile": profile})}],
     )
-    out = json.loads(resp.choices[0].message.content)
-    return [Finding(source=f["source"], title=f["title"], amount_est=float(f["amount"]), urgency=Urgency.LIVE,
-                    evidence={**f.get("evidence", {}), "why": f.get("why", ""), "email": email.get("id")})
-            for f in out.get("findings", []) if f.get("source") in SOURCES]
+    facts = json.loads(resp.choices[0].message.content)
+    if facts.get("kind") not in ("flight_cancelled", "flight_delayed"):
+        return []
+    delay = None
+    if facts.get("original_departure") and facts.get("new_departure"):
+        t0 = datetime.fromisoformat(facts["original_departure"])
+        t1 = datetime.fromisoformat(facts["new_departure"])
+        delay = round((t1 - t0).total_seconds() / 3600, 1)
+    ev = {"confirmation": facts.get("confirmation"), "flight": facts.get("flight"), "delay_hours": delay,
+          "card_last4": facts.get("card_last4"), "email": email.get("id")}
+    out = []
+    if facts["kind"] == "flight_cancelled" and facts.get("fare_paid"):
+        out.append(Finding("airline", f"{facts.get('airline') or 'Airline'} refund for cancelled {facts.get('flight')}",
+                           float(facts["fare_paid"]), Urgency.LIVE, evidence={
+                               **ev, "why": "DOT rule: if the airline cancels and you decline the rebooking, "
+                                            "you are owed a full cash refund."}))
+    card = next((c for c in persona.raw.get("cards", []) if c["last4"] == facts.get("card_last4")), None)
+    benefit = next((b for b in (card or {}).get("benefits", []) if b.startswith("trip_delay_")), None)
+    if benefit and delay is not None and delay >= TRIP_DELAY_MIN_HOURS:
+        limit = float(benefit.rsplit("_", 1)[1])
+        out.append(Finding("card_trip_delay", f"{card['issuer']} trip delay coverage", limit, Urgency.LIVE, evidence={
+            **ev, "why": f"Paid with card {card['last4']}; a {delay:.0f} hour delay is over the "
+                         f"{TRIP_DELAY_MIN_HOURS} hour trigger, so hotel, meals and transport are covered "
+                         f"up to ${limit:.0f}. Stacks with the refund."}))
+    return out
 
 
 CORPUS = Path(__file__).resolve().parents[2] / "data" / "corpus"
@@ -70,12 +90,22 @@ def _from_settlement(m: dict, catalog: dict) -> Finding:
                    evidence={"settlement_id": m["settlement_id"], "proof": m["evidence"], "why": m["why"]})
 
 
-DB_SOURCE = {"unclaimed": "state_unclaimed", "treasury": "treasury_hunt", "pbgc": "pbgc", "lostfound": "retirement"}
+def _lookup_source(record_id: str) -> str:
+    rid = record_id.upper()
+    if rid.startswith("PBGC"):
+        return "pbgc"
+    if rid.startswith("DOL"):
+        return "retirement"
+    if re.match(r"^(EE|I|E|HH)-", rid):
+        return "treasury_hunt"
+    return "state_unclaimed"
 
 
 def _from_lookup(r: dict) -> Finding:
-    src = DB_SOURCE.get(r["database"].split("/")[-1].split("?")[0], "state_unclaimed")
-    return Finding(source=src, title=f"{SOURCES[src].name}: record {r['record_id']}", amount_est=float(r["amount"]),
+    src = _lookup_source(r["record_id"])
+    label = {"state_unclaimed": "Unclaimed property", "treasury_hunt": "Matured savings bond",
+             "pbgc": "Unclaimed pension", "retirement": "Lost retirement account"}[src]
+    return Finding(source=src, title=f"{label} {r['record_id']}", amount_est=float(r["amount"]),
                    urgency=Urgency.SWEEP, user_step=USER_STEP.get(src),
                    evidence={"portal_id": r["record_id"], "reference": r["record_id"], "why": r["why"]})
 
@@ -108,12 +138,11 @@ def sweep(live: bool = False) -> list[Finding]:
     notice_ids = {f["email_id"] for f in found}
     out += [_from_settlement(m, catalog) for m in matches
             if m["settlement_id"] in catalog and not notice_ids & set(m["evidence"])]
-    # a database record already announced by email (same reference id, or same source and amount) is a duplicate
-    known = {(f.evidence.get("reference") or "").upper() for f in out} | {(f.source, round(f.amount_est, 2)) for f in out}
+    # a database record already announced by email (same reference id, or the exact same amount) is a duplicate
+    known = {(f.evidence.get("reference") or "").upper() for f in out} | {round(f.amount_est, 2) for f in out}
     for r in records:
-        f = _from_lookup(r)
-        if r["record_id"].upper() not in known and (f.source, round(f.amount_est, 2)) not in known:
-            out.append(f)
+        if r["record_id"].upper() not in known and round(float(r["amount"]), 2) not in known:
+            out.append(_from_lookup(r))
     return out
 
 

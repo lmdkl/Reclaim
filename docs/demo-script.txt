@@ -1,0 +1,66 @@
+KACHING DEMO SCRIPT (3 minutes)            drafted 2026-12-13, not yet reviewed by the team
+Slogan: "They automated taking your money. We automate getting it back."
+
+BEFORE GOING ON STAGE
+- Portals up: curl $PORTALS_URL/settlements returns 200 (redeploy: uv run python scripts/deploy_portals.py,
+  then update PORTALS_URL in .env; it changes on every deploy).
+- Start: BROWSER=notte uv run uvicorn owed.server:app --app-dir src --port 8080, open http://127.0.0.1:8080
+- Press Reset in the presenter panel. Have the traceroot dashboard open in a second tab.
+- Sweep replays the saved agent runs (instant). Live rerun is /api/sweep?live=true (minutes): do not use on stage.
+- Measured in rehearsal: flight alert 4s, 1 Notte claim 6s, "file everything" (13 real browser claims) 14s.
+
+0:00 HOOK (talk, no clicks)
+  "Airlines, banks, subscriptions: companies automated taking your money. Fees, auto-renewals, refunds you
+  never chase. Americans leave billions unclaimed every year." [check a real figure before saying one]
+  "They automated taking your money. We automate getting it back. This is Kaching."
+
+0:20 LIVE: STUCK AT THE AIRPORT
+  Click "Simulate flight cancellation". The phone buzzes.
+  Read the text: refund $412.60 + $500 card trip delay coverage = $912.60.
+  "Riley is panicking about getting home. Kaching already knows the DOT refund rule and that the card that
+  paid has trip delay coverage. Most people never claim the second one."
+  Type "yes" in the phone. Point at the presenter panel: real browser claims (Notte) land with confirmation
+  numbers in seconds.
+
+1:00 SWEEP: EVERYTHING ELSE
+  Click "Run full sweep". Text arrives: about 43 finds worth about $34k.
+  "It searched 30,000 emails, Riley's documents, a settlement website and four government databases."
+  Three examples that show reasoning, not keyword matching:
+  - A $5 'airport fee' on a RideNow ride that never touched an airport -> open settlement.
+  - A 2022 phone bill PDF proves the CarrierOne throttling claim.
+  - Six people named Riley Park in unclaimed property databases; Kaching rebuilt Riley's past addresses
+    and employers from old email and kept only Riley's records.
+  And what it refused: a fake IRS refund phishing email, a 'pay $49 to release $8,900' scam, an expired
+  settlement.
+
+1:50 THE USER STAYS IN CONTROL
+  Type: "just do the FitBand one and the Illinois paycheck". It files exactly those two.
+  "Some claims need you under oath or need an ID check. Kaching does everything else and asks for one tap.
+  Five items wait on a quick step only Riley can do."
+
+2:15 HOW IT'S BUILT (one slide or the presenter panel)
+  - Notte: cloud browsers fill and submit the claim forms, credentials in a vault.
+  - smolmachines: the claim websites and databases run on sub-second microVMs. [Pitch: each claim job runs
+    in its own isolated VM. Not built yet, say "next" not "now".]
+  - traceroot: every action on your behalf is traced, so you get receipts. Open the trace tab.
+  - Photon: Kaching talks to you over iMessage. [Bridge built; real phone not shown on stage by choice.]
+  - Eval: injected 35 claims and 15 traps into a 30k-email inbox. Latest runs: inbox 34-35/35 with 0-1 traps,
+    settlements 10/10 with 0 wrong, government records 9/9 with 0 wrong.
+
+2:45 CLOSE
+  "There are dozens of claim apps. They hand you a list. Kaching finds the money nobody told you about,
+  across email, documents, settlement sites and government databases, and files it for you."
+  "They automated taking your money. We automate getting it back."
+
+FALLBACKS
+- Notte slow or down: restart the server with BROWSER=http. Claims still file on the same sites, no browser.
+- OpenAI slow on the flight alert: talk over it; it took 4s in rehearsal.
+- Portals down: redeploy (about 1 minute) and update PORTALS_URL.
+
+LIKELY QUESTIONS
+- "Is it legal to file for people?" User approves and attests; Kaching never signs an oath for them.
+  Unclaimed property finder fees are capped by state law, so we help owners file directly.
+- "How is this different from Settlemate / claim apps?" They cover class actions only and mostly link out.
+  We cover government money, documents and evidence matching, and file it.
+- "Business model?" NOT DECIDED by the team yet.
+- "Real data?" Demo uses a fake person and a rewritten public email corpus, no Enron, names replaced.

@@ -43,7 +43,8 @@
       "from": "SFO",
       "to": "JFK",
       "fare": 412.6,
-      "paid_with": "4821"
+      "paid_with": "4821",
+      "departure": "2026-12-13T15:40"
     }
   ],
   "inbox": [

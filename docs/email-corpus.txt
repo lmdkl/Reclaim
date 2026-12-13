@@ -105,3 +105,20 @@ VARIANCE 2026-12-13 (2 more sequential runs each, after fixes)
   first post-fix run.
 NEXT: redeploy portals (scripts/deploy_portals.py) so /lookup pages are live, run lookup_agent and
 score_lookups.py, then an end-to-end server test (sweep replay -> texts -> reply YES -> Notte claims).
+
+LOOKUPS + END-TO-END (2026-12-13)
+- Portals redeployed with /lookup pages. lookup_agent first run: 8/9, 0 wrong person, rejected IL-2020-71044
+  over a middle initial. Generic prompt fix (weigh address/employer matches over messy formatting; a city,
+  surname or employer the user never had is strong evidence against). Rerun: 9/9, 0 wrong, 4/4 records that
+  have no email.
+- First server end-to-end test found bugs: (1) a bare "yes" after the flight alert approved ALL 44 pending
+  items, about 22 of which ran real Notte sessions (Notte credit spent); (2) lookup records were mapped to
+  the wrong source, so the 401(k) and pension showed twice; (3) live alert duplicated sweep items, then
+  omitted them.
+- Fixes: sms.LAST_OFFER scopes a bare yes to the latest text's items ("everything" or naming items widens
+  it); lookup source from record id prefix and dedupe by reference or exact amount; live alert includes
+  matching items still pending; em dashes stripped from outgoing texts.
+- BROWSER modes: http (new default, posts forms directly, free), notte (demo), local (broken on this
+  machine: Chromium needs libXcomposite, no root to install).
+- Retest in http mode: selective reply filed exactly 2, flight alert shows $412.60 + $500, "yes" filed
+  exactly those 2, a question filed nothing. Sweep: 44 findings, $34,780.58.

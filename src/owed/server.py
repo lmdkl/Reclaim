@@ -28,10 +28,16 @@ LOG: list[str] = []
 BUSY = threading.Event()
 
 
-def _add(findings: list[Finding]) -> list[tuple[str, dict]]:
+def _add(findings: list[Finding], include_pending: bool = False) -> list[tuple[str, dict]]:
+    """Add new findings. include_pending also returns already-known items still awaiting approval
+    (e.g. the sweep found the flight refund before the live alert, which should still mention it)."""
     new = []
     for f in findings:
-        if any(i["finding"].source == f.source and i["finding"].title == f.title for i in ITEMS.values()):
+        same = [(id_, i) for id_, i in ITEMS.items() if i["finding"].source == f.source and (
+            i["finding"].title == f.title or round(i["finding"].amount_est, 2) == round(f.amount_est, 2))]
+        if same:
+            if include_pending:
+                new += [(id_, i) for id_, i in same if i["status"] == ClaimStatus.NEEDS_APPROVAL]
             continue
         status = ClaimStatus.NEEDS_USER_STEP if f.user_step else ClaimStatus.NEEDS_APPROVAL
         id_ = uuid.uuid4().hex[:8]
@@ -76,7 +82,7 @@ def state():
 @app.post("/api/trigger/flight")
 def trigger_flight():
     email = next(e for e in load().inbox if "cancelled" in e["subject"].lower())
-    return _bg("live: flight cancellation", lambda: sms.notify_live(_add(agent.live_triage(email))))
+    return _bg("live: flight cancellation", lambda: sms.notify_live(_add(agent.live_triage(email), include_pending=True)))
 
 
 @app.post("/api/sweep")
@@ -123,8 +129,7 @@ def inbound(body: Inbound):
         return {"ok": False, "error": "unknown sender"}  # only the account owner can approve claims
 
     def run():
-        pending = {i: it for i, it in ITEMS.items() if it["status"] == ClaimStatus.NEEDS_APPROVAL}
-        ids, reply = sms.handle_reply(body.text, pending)
+        ids, reply = sms.handle_reply(body.text, dict(ITEMS))
         if reply:
             sms.send(reply)
         _file(ids)
@@ -133,5 +138,5 @@ def inbound(body: Inbound):
 
 @app.post("/api/reset")
 def reset():
-    ITEMS.clear(); LOG.clear(); sms.THREAD.clear()
+    ITEMS.clear(); LOG.clear(); sms.THREAD.clear(); sms.LAST_OFFER.clear()
     return {"ok": True}

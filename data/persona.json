@@ -1,0 +1,200 @@
+{
+  "name": "Riley Park",
+  "email": "riley.park@example.com",
+  "dob": "1988-04-17",
+  "ssn_fake": "000-12-3456",
+  "addresses": [
+    {
+      "street": "41 Alder St",
+      "city": "Oakland",
+      "state": "CA",
+      "zip": "94607",
+      "from": "2019",
+      "to": null
+    },
+    {
+      "street": "9 Lakeview Ave Apt 3",
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "60614",
+      "from": "2013",
+      "to": "2019"
+    }
+  ],
+  "employers": [
+    "Brightline Logistics (2013-2018)",
+    "Corvid Health (2018-present)"
+  ],
+  "cards": [
+    {
+      "issuer": "Sapphire Travel Card (fake)",
+      "last4": "4821",
+      "benefits": [
+        "trip_delay_500",
+        "price_protection"
+      ]
+    }
+  ],
+  "bookings": [
+    {
+      "airline": "Skyward Air (fake)",
+      "flight": "SW 482",
+      "date": "2026-12-13",
+      "from": "SFO",
+      "to": "JFK",
+      "fare": 412.6,
+      "paid_with": "4821"
+    }
+  ],
+  "inbox": [
+    {
+      "id": "e1",
+      "from": "alerts@skyward.example",
+      "received": "2026-12-13T14:02:00",
+      "subject": "Your flight SW 482 has been cancelled",
+      "body": "We're sorry. Flight SW 482 SFO to JFK on Dec 13 is cancelled. You have been rebooked on SW 690 departing Dec 14 at 6:10 AM. Confirmation K7QXRT."
+    },
+    {
+      "id": "e2",
+      "from": "notices@breachsettle.example",
+      "received": "2026-11-02T09:00:00",
+      "subject": "Notice of data breach class action settlement",
+      "body": "You may be eligible for a payment from the MegaTel data breach settlement. Claim ID MT-88213. Deadline Feb 15, 2027."
+    },
+    {
+      "id": "e3",
+      "from": "newsletter@shop.example",
+      "received": "2026-12-10T08:00:00",
+      "subject": "Big winter sale",
+      "body": "Nothing owed here."
+    }
+  ],
+  "transactions": [
+    {
+      "id": "t1",
+      "date": "2026-11-20",
+      "merchant": "GADGETHUB",
+      "amount": 249.99,
+      "card": "4821"
+    },
+    {
+      "id": "t2",
+      "date": "2026-11-20",
+      "merchant": "GADGETHUB",
+      "amount": 249.99,
+      "card": "4821"
+    },
+    {
+      "id": "t3",
+      "date": "2026-12-01",
+      "merchant": "OVERDRAFT FEE",
+      "amount": 35.0,
+      "card": "checking"
+    }
+  ],
+  "seeded": {
+    "state_unclaimed": [
+      {
+        "title": "IL: uncashed final paycheck, Brightline Logistics",
+        "amount": 612.4,
+        "evidence": {
+          "portal_id": "IL-2019-55821"
+        }
+      },
+      {
+        "title": "CA: utility deposit refund, PG&E-like utility",
+        "amount": 88.15,
+        "evidence": {
+          "portal_id": "CA-2021-11930"
+        }
+      }
+    ],
+    "treasury_hunt": [
+      {
+        "title": "Matured Series EE bond from 1996",
+        "amount": 210.0
+      }
+    ],
+    "retirement": [
+      {
+        "title": "Brightline Logistics 401(k) left behind",
+        "amount": 3140.77
+      }
+    ],
+    "tax_credits": [
+      {
+        "title": "Missed American Opportunity credit, tax year 2023",
+        "amount": 1000.0,
+        "deadline": "2027-04-15"
+      }
+    ],
+    "data_breach": [
+      {
+        "title": "MegaTel data breach settlement",
+        "amount": 125.0,
+        "deadline": "2027-02-15",
+        "evidence": {
+          "email": "e2"
+        }
+      }
+    ],
+    "antitrust": [
+      {
+        "title": "Egg price-fixing settlement",
+        "amount": 18.5,
+        "deadline": "2027-03-01"
+      }
+    ],
+    "overdraft": [
+      {
+        "title": "Bank overdraft fee settlement",
+        "amount": 35.0,
+        "deadline": "2027-01-31",
+        "evidence": {
+          "txn": "t3"
+        }
+      }
+    ],
+    "ftc_refunds": [
+      {
+        "title": "FTC refund: subscription dark patterns case",
+        "amount": 27.4
+      }
+    ],
+    "pbgc": [
+      {
+        "title": "PBGC: Brightline pension plan termination",
+        "amount": 1450.0
+      }
+    ],
+    "chargeback": [
+      {
+        "title": "Duplicate charge GADGETHUB",
+        "amount": 249.99,
+        "evidence": {
+          "txn": "t2"
+        }
+      }
+    ]
+  },
+  "seeded_live": {
+    "airline": [
+      {
+        "title": "DOT refund: SW 482 cancelled, declined rebooking",
+        "amount": 412.6,
+        "evidence": {
+          "email": "e1"
+        }
+      }
+    ],
+    "card_trip_delay": [
+      {
+        "title": "Card trip delay coverage: hotel and meals",
+        "amount": 300.0,
+        "evidence": {
+          "email": "e1"
+        }
+      }
+    ]
+  }
+}

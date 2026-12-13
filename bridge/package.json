@@ -1,0 +1,8 @@
+{
+  "name": "owed-bridge",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "spectrum-ts": "^12.18.0"
+  }
+}

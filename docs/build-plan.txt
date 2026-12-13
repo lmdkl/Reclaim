@@ -1,5 +1,5 @@
 BUILD PLAN: "money owed to you" agent, hackathon demo
-Drafted 2026-12-13. Status: DRAFT, awaiting user approval of open questions below.
+Drafted 2026-12-13. Status: approved and in build (see docs/worklog.txt).
 User decisions 2026-12-13: roles OK ("yes that works"), demo in ~5 hours, 3 people,
 fake data only, Python with uv, a teammate is adding a benchmark to the repo.
 
@@ -39,8 +39,20 @@ TIMELINE (hours from start)
 4:00-4:30 rehearse demo, record backup video.
 4:30-5:00 buffer.
 
-OPEN QUESTIONS (blocking)
-- Notte browsers run in the cloud and cannot reach localhost. Where do fake portals live?
-- Missing keys: only SMOL_APIKEY in .env. Need LLM key, NOTTE_API_KEY, TRACEROOT_API_KEY.
-- Dashboard: web UI vs terminal.
-- Benchmark owner and what it measures.
+ANSWERS (user, 2026-12-13)
+- Fake portals: host on smolmachines cloud. Mechanism (docs, unverified in practice): publish port
+  8000 (listen 0.0.0.0), then machine.port_links() gives login-free https://p8000-<token>.<domain>
+  that Notte can open. Set auto_stop_seconds (idle stop otherwise). API key: pass SMOL_APIKEY
+  explicitly via ConnectOptions(target="cloud", api_key=...); docs name it SMOL_CLOUD_TOKEN.
+- LLM: OpenAI (user: "openai"). Need OPENAI_API_KEY, NOTTE_API_KEY, TRACEROOT_API_KEY in .env.
+  traceroot auto-instruments OpenAI (Integration.OPENAI).
+- UI: "Web page emulating an iphone": phone-frame web app with push-style notification + approve tap.
+- Benchmark: teammate owns it; keep sources/agent interfaces easy to call.
+
+BUDGET (user, 2026-12-13): Notte only $10 credit (could not claim hackathon credits).
+  traceroot has promo code (user has it; unclear where to apply). Free traceroot tier is enough.
+  Plan: develop browser flows with local Playwright, switch to Notte via CDP for real demo runs.
+
+STILL OPEN
+- Which part the user builds vs teammates; whether to scaffold repo now.
+- OpenAI model name (make it an env var OPENAI_MODEL).

@@ -24,3 +24,13 @@ PROPOSED ROLES (not yet approved by user)
 - traceroot = audit trail + reliability: every action on the user's behalf is traced and shown to the
   user ("receipts"); detectors flag failed/odd claims; doubles as legal substantiation.
 CONCERN: auto CAPTCHA solving on government portals may break their terms; check before using.
+
+PHOTON (photon.codes, added 2026-12-13; user: "real sms via photon, another sponsor giving credits. not a host")
+- Messaging API for agents: iMessage, SMS, WhatsApp, Telegram, email, voice. Beta 2.0 docs.
+- US SMS needs an approved 10DLC campaign (brand + campaign review, fee). iMessage does not mention this.
+- Keys: app.photon.codes, pho_sk_... as Bearer. SDK: Python `from photon_api import Photon` (PyPI name unverified),
+  TS @photon-ai/api. Send: createOrGetUser -> createOrGetSpace -> POST /v1/projects/{id}/messages
+  {spaceId, senderId, content:{type:"text",format:"plain",text}}; headers Idempotency-Key, Photon-Version: 2026-07-01.
+- Inbound: Socket.IO at https://api.photon.codes path /v1/projects/{PROJECT_ID}/events/ws (no public URL needed),
+  or signed webhook (needs public HTTPS). Event message.received.
+- Hackathon credits, rate limits, per-message price: unverified.

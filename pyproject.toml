@@ -1,0 +1,27 @@
+[project]
+name = "owed"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "mxdkl", email = "max@dekelnet.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.168.0",
+    "notte-sdk>=1.10.35",
+    "openai>=3.68.0",
+    "playwright>=1.66.0",
+    "python-dotenv>=1.2.4",
+    "python-multipart>=0.0.34",
+    "smolmachines>=1.40.5",
+    "traceroot>=0.5.2",
+    "uvicorn>=0.56.0",
+]
+
+[project.scripts]
+owed = "owed:main"
+
+[build-system]
+requires = ["uv_build>=0.13.4,<0.14.0"]
+build-backend = "uv_build"

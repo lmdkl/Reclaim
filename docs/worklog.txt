@@ -1,6 +1,29 @@
 WORK LOG (newest first)
 
 2026-12-13
+- Photon: user's keys are Spectrum (Stable 1.0): SPECTRUM_PROJECT_ID/SECRET, project "reclaim". Spectrum SDK is
+  TypeScript only and has iMessage (no SMS provider). Built bridge/bridge.mjs (Node, spectrum-ts via local npm in
+  .tools/) on 127.0.0.1:8790; connection verified, telemetry off. Not yet sent a real message (needs USER_PHONE).
+  Note: project reports imessageSynced=false; may need setup in Photon dashboard.
+  Gotcha: Spectrum REST returned 403 to Python urllib default User-Agent; set a User-Agent.
+- Built src/owed/sms.py: live alert, sweep digest, filed confirmation, LLM reply interpreter (approve ids + reply).
+  /api/inbound (only USER_PHONE may approve). Dry-run tested: digest + question reply worked.
+- gpt-6.2-sol card coverage miss fixed by prompt (refund and card coverage stack); now finds both.
+- persona.json: airline/card seeds moved to seeded_live so the sweep does not duplicate the live alert.
+- UI converted to iMessage-style thread mirror + presenter panel (Sonnet worker); served + JS checked, not viewed in a browser.
+- User: model -> gpt-6.2-sol (set in .env + default). It dropped card_trip_delay on first test; prompt fix pending.
+- User: switch to SMS ("feels more personal"), real SMS via Photon (sponsor credits). Researched Photon: US SMS needs 10DLC; iMessage path and websocket inbound look viable. Awaiting user choice + keys.
+- Phone UI built by Sonnet worker: src/owed/ui/index.html. JS syntax checked, served OK; approve and banner untested in browser. Receipts link not wired to traceroot URL yet.
+- User: "you can go ahead. dont touch anything outside this dir". Keys in .env (SMOL_CLOUD_TOKEN name, not SMOL_APIKEY).
+- Built: uv project, models/sources/persona, 42-source catalog, fake portals on smol cloud
+  (port_links public URL works), real Notte claim on fake airline portal (confirmation returned),
+  OpenAI live triage (first prompt missed airline refund; fixed by making refund an option the
+  approval accepts), server API, sweep+approve verified (real unclaimed claim via Notte).
+- OPENAI_MODEL not set; defaulting to gpt-5.5 (needs user confirmation).
+- Not yet: running agent jobs inside smolmachines (only portals run there now).
+- Notte budget only $10; traceroot promo code not yet applied. Proposed Playwright-for-dev, Notte-for-demo.
+- User answers: portals on smol cloud, OpenAI, iPhone-emulating web UI, teammate owns benchmark.
+  Verified in docs that smol cloud port_links() gives login-free public URL (not yet tested live).
 - User approved tool roles; demo in ~5h, 3 people, fake data, Python+uv, teammate adds benchmark.
   Drafted docs/build-plan.txt (awaiting answers on portal hosting, keys, UI, benchmark).
 - Hosts are Notte, smolmachines, traceroot (user: "we have to use some combination of them").

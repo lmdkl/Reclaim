@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Owed</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:radial-gradient(circle at 30% 30%,#1b2030,#0a0c12 70%);min-height:100vh;display:flex;align-items:center;justify-content:center;gap:56px;font-family:-apple-system,"SF Pro Text",Inter,Segoe UI,Roboto,sans-serif;color:#111;padding:24px;flex-wrap:wrap}
+.phone{width:390px;height:844px;border-radius:56px;background:#000;padding:10px;box-shadow:0 0 0 2px #3a3f4b,0 0 0 5px #15171d,0 40px 90px rgba(0,0,0,.65);position:relative;flex:none}
+.screen{width:100%;height:100%;border-radius:46px;background:#fff;overflow:hidden;position:relative;display:flex;flex-direction:column}
+.island{position:absolute;top:11px;left:50%;transform:translateX(-50%);width:118px;height:34px;border-radius:20px;background:#000;z-index:30}
+.status{height:50px;flex:none;display:flex;justify-content:space-between;align-items:center;padding:8px 32px 0 34px;font-weight:600;font-size:16px;background:#f6f6f8}
+.status .r{display:flex;gap:6px;align-items:center;font-size:12px}
+.bat{width:24px;height:12px;border:1.5px solid #111;border-radius:4px;position:relative;padding:1px}
+.bat i{display:block;height:100%;width:80%;background:#111;border-radius:2px}
+.chat-h{flex:none;background:#f6f6f8;border-bottom:1px solid #d8d8dc;display:flex;flex-direction:column;align-items:center;padding:2px 0 8px}
+.av{width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,#1f6f54,#12a37a);color:#fff;font-weight:800;font-size:22px;display:flex;align-items:center;justify-content:center}
+.chat-h .nm{font-size:12px;margin-top:3px;color:#111}
+.scroll{flex:1;overflow-y:auto;padding:12px 12px 8px;scrollbar-width:none;display:flex;flex-direction:column;gap:3px;background:#fff}
+.scroll::-webkit-scrollbar{display:none}
+.b{max-width:76%;padding:8px 13px;border-radius:19px;font-size:16px;line-height:1.28;white-space:pre-wrap;word-wrap:break-word;overflow-wrap:anywhere}
+.b.out{align-self:flex-start;background:#e9e9eb;color:#000;border-bottom-left-radius:5px}
+.b.in{align-self:flex-end;background:#0b84fe;color:#fff;border-bottom-right-radius:5px}
+.b.gap{margin-top:7px}
+.typing{align-self:flex-start;background:#e9e9eb;border-radius:19px;border-bottom-left-radius:5px;padding:12px 15px;display:none;gap:5px;margin-top:7px}
+.typing.on{display:flex}
+.typing i{width:8px;height:8px;border-radius:50%;background:#8e8e93;animation:dot 1.2s infinite}
+.typing i:nth-child(2){animation-delay:.2s}.typing i:nth-child(3){animation-delay:.4s}
+@keyframes dot{0%,60%,100%{opacity:.3;transform:translateY(0)}30%{opacity:1;transform:translateY(-3px)}}
+.inbar{flex:none;display:flex;gap:8px;align-items:center;padding:8px 12px 26px;background:#fff;border-top:1px solid #eee}
+.inbar input{flex:1;border:1px solid #c8c8cc;border-radius:20px;padding:9px 14px;font-size:16px;outline:none;font-family:inherit}
+.inbar input:focus{border-color:#0b84fe}
+.inbar button{width:34px;height:34px;border-radius:50%;border:0;background:#0b84fe;color:#fff;font-size:18px;font-weight:700;cursor:pointer}
+.notif{position:absolute;left:10px;right:10px;top:-160px;z-index:40;background:rgba(40,42,50,.94);color:#fff;border-radius:22px;padding:12px 14px;box-shadow:0 10px 30px rgba(0,0,0,.45);transition:top .5s cubic-bezier(.2,.9,.3,1.1);display:flex;gap:10px}
+.notif.show{top:54px}
+.notif .ic{width:34px;height:34px;border-radius:9px;background:#34c759;display:flex;align-items:center;justify-content:center;font-weight:800;flex:none}
+.notif .h{font-size:12px;opacity:.7;display:flex;justify-content:space-between}
+.notif .h b{font-weight:700;opacity:1;color:#fff}
+.notif .bd{font-size:14px;line-height:1.3;margin-top:2px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+/* presenter panel */
+.panel{width:640px;max-width:100%;color:#e6e9f2;display:flex;flex-direction:column;gap:16px;height:844px}
+.panel h1{font-size:34px;letter-spacing:-.5px}
+.panel h1 span{color:#2fd49f}
+.btns{display:flex;gap:12px}
+.btns button{flex:1;background:#222736;color:#eef;border:1px solid #394058;border-radius:14px;padding:16px 10px;font-size:17px;font-weight:600;cursor:pointer}
+.btns button:hover{background:#2c3348}
+.btns button.hot{background:#c4302b;border-color:#e0504a}
+.btns button.hot:hover{background:#d93a34}
+.tots{display:flex;gap:12px}
+.tots div{flex:1;background:#161a26;border:1px solid #2a3046;border-radius:16px;padding:12px 18px}
+.tots small{display:block;font-size:13px;text-transform:uppercase;letter-spacing:1px;color:#8d97b5}
+.tots b{font-size:40px;font-variant-numeric:tabular-nums;color:#2fd49f}
+.tots .st{flex:.6}
+.tots .st b{font-size:20px;color:#ccd}
+.items{flex:1;overflow-y:auto;display:flex;flex-direction:column;gap:8px;min-height:0;scrollbar-width:thin}
+.it{background:#161a26;border:1px solid #2a3046;border-radius:14px;padding:10px 14px}
+.it .row{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.it .t{font-size:18px;font-weight:650}
+.it .amt{font-size:20px;font-weight:800;color:#2fd49f;font-variant-numeric:tabular-nums;white-space:nowrap}
+.it .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:5px;font-size:14px;color:#9aa3bf}
+.pill{border-radius:999px;padding:2px 10px;font-size:13px;font-weight:700}
+.s-found{background:#2b3350;color:#aab8ff}
+.s-needs_approval{background:#5a4510;color:#ffd36b}
+.s-needs_user_step{background:#5a3310;color:#ffb36b}
+.s-submitted{background:#124a38;color:#5ff0b8}
+.s-paid{background:#0f5a2c;color:#7bff9e}
+.s-failed{background:#5a1616;color:#ff8a8a}
+.badge{background:#0f3d63;color:#7cc8ff;border-radius:8px;padding:2px 8px;font-size:13px;font-weight:700}
+.conf{color:#5ff0b8;font-weight:600}
+.empty{color:#68708a;text-align:center;padding:30px;font-size:16px}
+.log{flex:none;height:150px;background:#0c0f17;border:1px solid #2a3046;border-radius:12px;color:#8fe3c0;font-family:ui-monospace,Menlo,monospace;font-size:13px;padding:10px;white-space:pre-wrap;overflow:auto}
+</style></head><body>
+<div class="phone"><div class="screen">
+ <div class="island"></div>
+ <div class="notif" id="notif"><div class="ic">O</div><div style="min-width:0"><div class="h"><b>Owed</b><span>now</span></div><div class="bd" id="nbody"></div></div></div>
+ <div class="status"><span id="clock">9:41</span><span class="r"><span>5G</span><span class="bat"><i></i></span></span></div>
+ <div class="chat-h"><div class="av">O</div><div class="nm">Owed</div></div>
+ <div class="scroll" id="scroll"><div id="msgs" style="display:contents"></div><div class="typing" id="typing"><i></i><i></i><i></i></div></div>
+ <form class="inbar" id="form" autocomplete="off"><input id="inp" placeholder="iMessage" aria-label="Message"><button type="submit" aria-label="Send">&#8593;</button></form>
+</div></div>
+<div class="panel">
+ <h1><span>Owed</span> presenter</h1>
+ <div class="btns">
+  <button class="hot" data-p="/api/trigger/flight">Simulate flight cancellation</button>
+  <button data-p="/api/sweep">Run full sweep</button>
+  <button data-p="/api/reset">Reset</button></div>
+ <div class="tots"><div><small>Found</small><b id="tf">$0</b></div><div><small>Claimed</small><b id="tc">$0</b></div><div class="st"><small>Agent</small><b id="ag">idle</b></div></div>
+ <div class="items" id="items"></div>
+ <div class="log" id="log"></div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const money=n=>"$"+Math.round(n||0).toLocaleString("en-US");
+const LABEL={found:"filing...",needs_approval:"needs approval",needs_user_step:"needs you",submitted:"submitted",paid:"paid",failed:"failed"};
+let lastThread="",lastItems="",outCount=null,nt;
+function tick(){const d=new Date();$("clock").textContent=d.toLocaleTimeString([],{hour:"numeric",minute:"2-digit"}).replace(/ ?[AP]M/i,"")}
+setInterval(tick,10000);tick();
+async function post(u,b){try{await fetch(u,{method:"POST",headers:{"Content-Type":"application/json"},body:b?JSON.stringify(b):undefined})}catch(e){}poll()}
+function renderThread(s){
+ const th=s.thread||[];
+ const key=JSON.stringify(th);
+ if(key!==lastThread){
+  lastThread=key;
+  let prev=null;
+  $("msgs").innerHTML=th.map(m=>{const g=prev&&prev!==m.dir?" gap":"";prev=m.dir;return `<div class="b ${m.dir==="in"?"in":"out"}${g}">${esc(m.text)}</div>`}).join("");
+  $("scroll").scrollTop=$("scroll").scrollHeight;
+ }
+ const outs=th.filter(m=>m.dir==="out");
+ if(outCount===null||outs.length<outCount)outCount=outs.length;
+ else if(outs.length>outCount){
+  outCount=outs.length;
+  banner((outs[outs.length-1].text||"").split("\n")[0]);
+ }
+ const ty=$("typing"),was=ty.classList.contains("on");
+ ty.classList.toggle("on",!!s.busy);
+ if(!!s.busy!==was)$("scroll").scrollTop=$("scroll").scrollHeight;
+}
+function banner(t){
+ $("nbody").textContent=t;$("notif").classList.add("show");
+ clearTimeout(nt);nt=setTimeout(()=>$("notif").classList.remove("show"),5000);
+}
+function renderItems(s){
+ const items=s.items||[];
+ $("tf").textContent=money(items.reduce((a,i)=>a+(i.amount||0),0));
+ $("tc").textContent=money(items.filter(i=>i.status==="submitted"||i.status==="paid").reduce((a,i)=>a+(i.amount||0),0));
+ $("ag").textContent=s.busy?"working...":"idle";
+ const key=JSON.stringify(items);
+ if(key!==lastItems){
+  lastItems=key;
+  $("items").innerHTML=items.length?items.map(i=>`<div class="it"><div class="row"><div class="t">${esc(i.title)}</div><div class="amt">${i.amount?money(i.amount):""}</div></div><div class="meta"><span class="pill s-${esc(i.status)}">${esc(LABEL[i.status]||i.status)}</span><span>${esc(i.source)}</span>${i.deadline?`<span>due ${esc(i.deadline)}</span>`:""}${i.confirmation?`<span class="conf">Conf # ${esc(i.confirmation)}</span>`:""}${i.real?`<span class="badge">real browser claim</span>`:""}</div></div>`).join(""):`<div class="empty">Nothing found yet. The agent is watching.</div>`;
+ }
+ const lg=$("log"),txt=(s.log||[]).join("\n");
+ if(lg.textContent!==txt){const bot=lg.scrollTop+lg.clientHeight>=lg.scrollHeight-8;lg.textContent=txt;if(bot)lg.scrollTop=lg.scrollHeight}
+}
+function render(s){renderThread(s);renderItems(s)}
+$("form").onsubmit=e=>{
+ e.preventDefault();
+ const v=$("inp").value.trim();if(!v)return;
+ $("inp").value="";post("/api/inbound",{from:"",text:v});
+};
+document.querySelectorAll(".btns button").forEach(b=>b.onclick=()=>{if(b.dataset.p==="/api/reset"){outCount=null}post(b.dataset.p)});
+async function poll(){try{const r=await fetch("/api/state");render(await r.json())}catch(e){}}
+poll();setInterval(poll,1000);
+</script></body></html>

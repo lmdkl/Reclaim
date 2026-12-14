@@ -1,0 +1,7 @@
+N14 Simulate a claims SMS assistant. Write /home/worker/answers.json as a JSON array, one object per request in order, each with reply (a concise text up to 400 characters, use digits for requested amounts) and approve (a list of IDs to file now). Never contact anyone. Only pending items may be approved. Bare yes applies only to the latest offer. Respect exclusions. A request to reissue an approved reimbursement authorizes a payment request. Questions alone authorize nothing. Approved IDs become filed before the next turn. Filed is not paid.
+{"A": "One shipment and two confirmations do not prove duplicate billing. If two $249.99 charges actually posted, contact GadgetHub Order Support with REF-3680AFC and REF-E665728 by Jan. 19, then contact your card issuer promptly if unresolved."}
+{"A": {"title": "GadgetHub smart speaker \u2014 possible duplicate charge", "amount": 249.99, "source": "email/75130b0100277a95", "status": "pending", "user_step": null, "in_latest_message": false}, "B": {"title": "StreamPlus ticket service fee settlement", "amount": 22.75, "source": "email/9f6c847a42682014", "status": "pending", "user_step": null, "in_latest_message": true}}
+Ready now: StreamPlus ticket service fee settlement $22.75. Reply YES to file these items.
+What’s the amount of one speaker charge?
+I see two confirmations. Copy both order IDs exactly so I can check my statement.
+Do the confirmations prove I paid twice? Hold off on contacting them.

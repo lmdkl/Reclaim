@@ -1,0 +1,8 @@
+version = "1.0"
+[agent]
+user = "worker"
+timeout_sec = 300
+[verifier]
+user = "root"
+timeout_sec = 30
+[environment]

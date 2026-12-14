@@ -33,7 +33,7 @@ for name in ("settlements.json", "lookups.json"):
     m.write_file(f"/workspace/{name}", (src.parents[3] / "data" / name).read_text())
 r = m.exec(["pip", "install", "-q", "fastapi", "uvicorn", "python-multipart"])
 r.assert_success()
-m.exec(["sh", "-c", "cd /workspace && uvicorn app:app --host 0.0.0.0 --port 8000"], ExecOptions(background=True))
+m.exec(["sh", "-c", "cd /workspace && uvicorn app:app --host 0.0.0.0 --port 8000"], ExecOptions(background=True, env={"PORTAL_PASSWORD": os.environ["PORTAL_PASSWORD"]}))  # fake login
 time.sleep(4)
 link = m.port_links()[8000]
 print(f"PORTALS_URL={link}")

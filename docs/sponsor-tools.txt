@@ -34,3 +34,11 @@ PHOTON (photon.codes, added 2026-12-13; user: "real sms via photon, another spon
 - Inbound: Socket.IO at https://api.photon.codes path /v1/projects/{PROJECT_ID}/events/ws (no public URL needed),
   or signed webhook (needs public HTTPS). Event message.received.
 - Hackathon credits, rate limits, per-message price: unverified.
+
+NOTTE USAGE IN THE CODE (2026-12-13)
+- src/owed/browser.py: every approved claim on the portals runs in a Notte cloud browser (BROWSER=notte).
+- Login: state treasurer claims account (portal /account/login on smolmachines). Credentials live in the
+  Notte vault "kaching-riley" (vaults.create / add_or_update_credentials); at sign-in they are read with
+  vaults.get_credentials and passed to session.act("type {{password}} ...", variables=...).
+- act() is not allowed on sessions started with vault_id (HTTP 409), so the session starts without it.
+- Proof: Notte dashboard session list; portal /api/submissions shows confirmation numbers.

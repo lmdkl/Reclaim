@@ -39,7 +39,8 @@ BEFORE GOING ON STAGE
   Five items wait on a quick step only Riley can do."
 
 2:15 HOW IT'S BUILT (one slide or the presenter panel)
-  - Notte: cloud browsers fill and submit the claim forms, credentials in a vault.
+  - Notte: cloud browsers sign in to the claims account (password kept in a Notte vault, filled by Notte
+    AI steps without reaching a model) and fill and submit the claim forms.
   - smolmachines: the claim websites and databases run on sub-second microVMs. [Pitch: each claim job runs
     in its own isolated VM. Not built yet, say "next" not "now".]
   - traceroot: every action on your behalf is traced, so you get receipts. Open the trace tab.

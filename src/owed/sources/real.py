@@ -15,6 +15,7 @@ class PortalSource(SimulatedSource):
     """Scan from seeded data (or the agent), claim by filling a portal form."""
     site = ""
     simulated = False
+    needs_login = False  # site requires the user's account (credentials come from the Notte vault)
 
     def __init__(self):
         super().__init__(*ROW[self.key])
@@ -31,7 +32,8 @@ class PortalSource(SimulatedSource):
             return ClaimResult(finding, ClaimStatus.NEEDS_APPROVAL)
         url = f"{os.environ['PORTALS_URL'].rstrip('/')}/{self.path(finding)}"
         try:
-            out = submit_form(url, self.form_values(finding, load()))
+            login = f"{os.environ['PORTALS_URL'].rstrip('/')}/account/login" if self.needs_login else None
+            out = submit_form(url, self.form_values(finding, load()), login_url=login)
         except Exception as e:  # portal changed, timeout, etc.
             return ClaimResult(finding, ClaimStatus.FAILED, detail=str(e)[:300])
         return ClaimResult(finding, ClaimStatus.SUBMITTED, confirmation_id=out["confirmation"],
@@ -60,6 +62,7 @@ class CardTripDelay(PortalSource):
 
 class StateUnclaimed(PortalSource):
     key, site = "state_unclaimed", "unclaimed"
+    needs_login = True
 
     def form_values(self, f, p):
         a = p.raw["addresses"][0]

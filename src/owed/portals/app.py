@@ -4,15 +4,27 @@ Routes per site: GET form page, POST submit -> confirmation page. /api/submissio
 received, so the agent and the benchmark can verify a claim actually landed.
 """
 import json
+import os
+import secrets
 import uuid
 from datetime import datetime
 from pathlib import Path
 
 from fastapi import FastAPI, Form, Request
-from fastapi.responses import HTMLResponse
+from fastapi.responses import HTMLResponse, RedirectResponse
 
 app = FastAPI()
 SUBMISSIONS: list[dict] = []
+
+# State treasurer claim portal requires an account login, like the real ones.
+ACCOUNT_EMAIL = "riley.park@gmail.com"
+ACCOUNT_PASSWORD = os.environ.get("PORTAL_PASSWORD", "")
+SESSIONS: set[str] = set()
+LOGIN_REQUIRED = {"unclaimed"}
+
+
+def _logged_in(request: Request) -> bool:
+    return request.cookies.get("sid") in SESSIONS
 
 PAGE = """<!doctype html><html><head><meta charset="utf-8"><title>{title}</title>
 <style>body{{font-family:sans-serif;max-width:560px;margin:40px auto;padding:0 16px}}
@@ -131,6 +143,40 @@ def lookup(db: str, request: Request):
     return PAGE.format(title=title, body=body)
 
 
+@app.get("/account/login", response_class=HTMLResponse)
+def login_form(next: str = "/account"):
+    body = (f'<form method="post" action="/account/login?next={next}">'
+            '<label>Email<input name="email" id="email" type="email"></label>'
+            '<label>Password<input name="password" id="password" type="password"></label>'
+            '<button type="submit">Sign in</button></form>')
+    return PAGE.format(title="State Treasurer: Sign in to your claims account", body=body)
+
+
+@app.post("/account/login")
+async def login(request: Request, next: str = "/account"):
+    form = dict(await request.form())
+    if not ACCOUNT_PASSWORD or form.get("email", "").lower() != ACCOUNT_EMAIL or form.get("password") != ACCOUNT_PASSWORD:
+        return HTMLResponse(PAGE.format(title="Sign in failed", body='<p id="error">Wrong email or password.</p>'
+                                        f'<p><a href="/account/login?next={next}">Try again</a></p>'), status_code=401)
+    sid = secrets.token_hex(16)
+    SESSIONS.add(sid)
+    resp = RedirectResponse(next if next.startswith("/") else "/account", status_code=303)
+    resp.set_cookie("sid", sid, httponly=True, samesite="lax")
+    return resp
+
+
+@app.get("/account", response_class=HTMLResponse)
+def account(request: Request):
+    if not _logged_in(request):
+        return RedirectResponse("/account/login?next=/account", status_code=303)
+    mine = [x for x in SUBMISSIONS if x["site"] in LOGIN_REQUIRED]
+    rows = "".join(f'<li>{x["data"].get("property_id", "")}: confirmation <b class="conf">{x["confirmation"]}</b> '
+                   f'(received {x["at"][:16]})</li>' for x in mine)
+    body = (f"<p>Signed in as {ACCOUNT_EMAIL}</p><p><a href=\"/unclaimed\">File a new claim</a></p>"
+            f"<h2>Your claims</h2><ul id=\"claims\">{rows or '<li>No claims yet</li>'}</ul>")
+    return PAGE.format(title="Your claims account", body=body)
+
+
 @app.get("/", response_class=HTMLResponse)
 def index():
     links = "".join(f'<li><a href="/{k}">{t}</a></li>' for k, (t, _) in SITES.items())
@@ -140,7 +186,9 @@ def index():
 
 
 @app.get("/{site}", response_class=HTMLResponse)
-def form(site: str):
+def form(site: str, request: Request):
+    if site in LOGIN_REQUIRED and not _logged_in(request):
+        return RedirectResponse(f"/account/login?next=/{site}", status_code=303)
     title, fields = SITES[site]
     inputs = "".join(f'<label>{lbl}<input name="{n}" id="{n}"></label>' for n, lbl in fields)
     return PAGE.format(title=title, body=f'<form method="post">{inputs}<button type="submit">Submit claim</button></form>')
@@ -148,6 +196,8 @@ def form(site: str):
 
 @app.post("/{site}", response_class=HTMLResponse)
 async def submit(site: str, request: Request):
+    if site in LOGIN_REQUIRED and not _logged_in(request):
+        return HTMLResponse(PAGE.format(title="Not signed in", body="<p>Sign in first.</p>"), status_code=401)
     data = dict(await request.form())
     conf = f"{site[:3].upper()}-{uuid.uuid4().hex[:8].upper()}"
     SUBMISSIONS.append({"site": site, "confirmation": conf, "data": data, "at": datetime.now().isoformat()})

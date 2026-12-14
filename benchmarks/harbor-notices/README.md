@@ -6,11 +6,15 @@ The fixtures use findings from Reclaim commit 4115a8c with synthetic messages, a
 
 ## What changed when the agent could read the notice?
 
-We ran the same 20 conversations twice with **GPT-6.2 Sol**. The original SMS agent saw the item title, amount and filing status. The updated agent also received the matching notice summary and instructions to use it. The model stayed the same.
+**Harbor pass rate rose from 5% (1/20) to 100% (20/20), a gain of 95 percentage points.** The original SMS agent saw the item title, amount and filing status. The updated agent also received the matching notice summary and instructions to use it. Both used GPT-6.2 Sol on the same 20 synthetic conversations.
 
-![TraceRoot rated 0 of 20 conversations resolved before the update and 20 of 20 after.](notice-results.svg)
+![Harbor tasks passed before and after adding notice details, from 5% to 100%.](notice-results.svg)
 
-[Before evaluation](https://app.traceroot.ai/projects/80dc18bf-1e5c-470f-81d1-d9cb673413c5/evaluations/cmxmj2h5n0n2etay1kyszh6kg) · [After evaluation](https://app.traceroot.ai/projects/80dc18bf-1e5c-470f-81d1-d9cb673413c5/evaluations/cmxmj35aq0n5atay1m9z6x8tb) · TraceRoot project access required
+[Before Harbor run](https://app.traceroot.ai/projects/80dc18bf-1e5c-470f-81d1-d9cb673413c5/evaluations/cmxmjlsad0o8itay1qmvu09de) · [After Harbor run](https://app.traceroot.ai/projects/80dc18bf-1e5c-470f-81d1-d9cb673413c5/evaluations/cmxmjnw7z0oc9tay1bti1tswu) · TraceRoot project access required
+
+Harbor replayed the saved replies and scored each task with its deterministic verifier. The native TraceRoot plugin (`--plugin traceroot`) synced both runs. All 40 trials completed without execution errors and all 50 sync checks passed. These results measure one change on a targeted set of requests.
+
+In TraceRoot, read the **reward** metric. Each task earns 0 or 1, so mean reward equals the pass rate. The generic case status shows unscored even when the numeric reward is present. The replay agent appears as `no-model` because the model had already generated the replies.
 
 ### Example from task N20
 
@@ -20,7 +24,9 @@ We ran the same 20 conversations twice with **GPT-6.2 Sol**. The original SMS ag
 
 [After](https://app.traceroot.ai/projects/80dc18bf-1e5c-470f-81d1-d9cb673413c5/traces?traceId=c8e8838beb45aaf72c6e113ee4d582b5), it identified **$279.99 for the identical model**, requested the receipt and competing listing, and explained that no qualifying listing had been verified yet.
 
-TraceRoot Evaluations used a separate GPT-6.2 Sol call to judge each conversation against the same source evidence. The chart counts individual **Notice resolution** scores of 1. The generic case status in TraceRoot shows unscored even though all 40 numeric scores were recorded. Harbor independently replayed the saved replies. Tasks passing all checks rose from **1/20 to 20/20**. These results measure one evidence-access fix on a targeted set of synthetic requests.
+### Separate conversation review
+
+A separate GPT-6.2 Sol judge reviewed the replies against the source evidence. Its **Notice resolution** score rose from [0/20 before](https://app.traceroot.ai/projects/80dc18bf-1e5c-470f-81d1-d9cb673413c5/evaluations/cmxmj2h5n0n2etay1kyszh6kg) to [20/20 after](https://app.traceroot.ai/projects/80dc18bf-1e5c-470f-81d1-d9cb673413c5/evaluations/cmxmj35aq0n5atay1m9z6x8tb). The links below open the original conversation traces for that review.
 
 <details>
 <summary>Compare all 20 conversations in TraceRoot</summary>
@@ -56,7 +62,7 @@ With Harbor and Docker installed, run the following from the repository root. Ch
 
     harbor run -p benchmarks/harbor-notices/tasks/n20 --agent <agent> --model <model>
 
-Use the path benchmarks/harbor-notices/tasks for the full set.
+Use `benchmarks/harbor-notices/tasks` for the full set. To publish a new run to TraceRoot, install the [TraceRoot Harbor plugin](https://github.com/traceroot-ai/traceroot-harbor), set `TRACEROOT_API_KEY` on the host and append `--plugin traceroot` to the command.
 
 ## Scoring
 

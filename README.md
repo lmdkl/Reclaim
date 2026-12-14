@@ -11,3 +11,5 @@ Browser: BROWSER=http (default, free, no browser) for dev/tests; BROWSER=notte f
 Demo:    BROWSER=notte uv run uvicorn owed.server:app --app-dir src --port 8080
 Agents:  uv run python -m owed.inbox_agent | owed.settlement_agent | owed.lookup_agent (then scripts/score_*.py)
 Docs:    AGENTS.md, docs/build-plan.txt
+
+[ReclaimBench notice tasks](benchmarks/harbor-notices/README.md) compares saved GPT-6.2 Sol replies on 20 synthetic conversations. Harbor pass rate rose from 5% to 100% after the agent received notice details. The benchmark includes the chart and both TraceRoot runs.

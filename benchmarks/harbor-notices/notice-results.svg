@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 322" role="img" aria-labelledby="title desc">
+<title id="title">GPT-6.2 Sol with and without notice details</title>
+<desc id="desc">Out of 20 tasks, TraceRoot resolution scores of one rose from zero to twenty. Harbor passes rose from one to twenty.</desc>
+<rect width="820" height="322" rx="16" fill="#f5f8f7"/>
+<g font-family="Arial, sans-serif" font-size="16" fill="#153934">
+<text x="26" y="38" font-size="21" font-weight="bold">GPT-6.2 Sol · 20 conversations</text>
+<rect x="565" y="25" width="14" height="14" rx="3" fill="#647b96"/>
+<text x="588" y="38">Before</text>
+<rect x="686" y="25" width="14" height="14" rx="3" fill="#087657"/>
+<text x="709" y="38">After</text>
+<path d="M210 65V253" stroke="#c8d7d5"/><text x="210" y="276" text-anchor="middle">0</text>
+<path d="M340 65V253" stroke="#c8d7d5"/><text x="340" y="276" text-anchor="middle">5</text>
+<path d="M470 65V253" stroke="#c8d7d5"/><text x="470" y="276" text-anchor="middle">10</text>
+<path d="M600 65V253" stroke="#c8d7d5"/><text x="600" y="276" text-anchor="middle">15</text>
+<path d="M730 65V253" stroke="#c8d7d5"/><text x="730" y="276" text-anchor="middle">20</text>
+<text x="26" y="107" font-size="19" font-weight="bold">TraceRoot</text><text x="26" y="129" fill="#45605a">Resolution score of 1</text>
+<rect x="210" y="75" width="0" height="28" rx="4" fill="#647b96"/><text x="220" y="95" font-weight="bold">0/20</text>
+<rect x="210" y="111" width="520" height="28" rx="4" fill="#087657"/><text x="740" y="131" font-weight="bold">20/20</text>
+<text x="26" y="209" font-size="19" font-weight="bold">Harbor</text><text x="26" y="231" fill="#45605a">All checks passed</text>
+<rect x="210" y="177" width="26" height="28" rx="4" fill="#647b96"/><text x="246" y="197" font-weight="bold">1/20</text>
+<rect x="210" y="213" width="520" height="28" rx="4" fill="#087657"/><text x="740" y="233" font-weight="bold">20/20</text>
+<text x="470" y="304" text-anchor="middle">Number of tasks</text></g></svg>

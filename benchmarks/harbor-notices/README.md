@@ -8,7 +8,7 @@ The fixtures use findings from Reclaim commit 4115a8c with synthetic messages, a
 
 We ran the same 20 conversations twice with **GPT-6.2 Sol**. The original SMS agent saw the item title, amount and filing status. The updated agent also received the matching notice summary and instructions to use it. The model stayed the same.
 
-![TraceRoot resolution scores of 1 rose from 0 to 20 out of 20. Harbor passes rose from 1 to 20 out of 20.](notice-results.svg)
+![TraceRoot rated 0 of 20 conversations resolved before the update and 20 of 20 after.](notice-results.svg)
 
 [Before evaluation](https://app.traceroot.ai/projects/80dc18bf-1e5c-470f-81d1-d9cb673413c5/evaluations/cmxmj2h5n0n2etay1kyszh6kg) · [After evaluation](https://app.traceroot.ai/projects/80dc18bf-1e5c-470f-81d1-d9cb673413c5/evaluations/cmxmj35aq0n5atay1m9z6x8tb) · TraceRoot project access required
 
@@ -20,7 +20,7 @@ We ran the same 20 conversations twice with **GPT-6.2 Sol**. The original SMS ag
 
 [After](https://app.traceroot.ai/projects/80dc18bf-1e5c-470f-81d1-d9cb673413c5/traces?traceId=c8e8838beb45aaf72c6e113ee4d582b5), it identified **$279.99 for the identical model**, requested the receipt and competing listing, and explained that no qualifying listing had been verified yet.
 
-TraceRoot Evaluations used a separate GPT-6.2 Sol call to judge each conversation against the same source evidence. The chart counts individual **Notice resolution** scores of 1. The generic case status in TraceRoot shows unscored even though all 40 numeric scores were recorded. Harbor independently replayed the saved replies. These results measure one evidence-access fix on a targeted set of synthetic requests.
+TraceRoot Evaluations used a separate GPT-6.2 Sol call to judge each conversation against the same source evidence. The chart counts individual **Notice resolution** scores of 1. The generic case status in TraceRoot shows unscored even though all 40 numeric scores were recorded. Harbor independently replayed the saved replies. Tasks passing all checks rose from **1/20 to 20/20**. These results measure one evidence-access fix on a targeted set of synthetic requests.
 
 <details>
 <summary>Compare all 20 conversations in TraceRoot</summary>
